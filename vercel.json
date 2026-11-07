@@ -1,0 +1,38 @@
+{
+    "$schema": "https://openapi.vercel.sh/vercel.json",
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "redirects": [
+        { "source": "/enfermeira", "destination": "/", "permanent": false },
+        { "source": "/enfermeira-aprovada", "destination": "/", "permanent": false },
+        { "source": "/enfermeira-aprova", "destination": "/", "permanent": false },
+        { "source": "/enf", "destination": "/", "permanent": false },
+        { "source": "/sms", "destination": "/", "permanent": false },
+        { "source": "/app", "destination": "/", "permanent": false },
+        { "source": "/instalar", "destination": "/#inicio", "permanent": false },
+        { "source": "/podcast", "destination": "/#audio", "permanent": false },
+        { "source": "/audio", "destination": "/#audio", "permanent": false },
+        { "source": "/simulado", "destination": "/#simulado", "permanent": false },
+        { "source": "/conteudo", "destination": "/#conteudo", "permanent": false },
+        { "source": "/roteiros", "destination": "/#conteudo", "permanent": false },
+        { "source": "/prova", "destination": "/#prova", "permanent": false },
+        { "source": "/edital", "destination": "/pdfs/Edital_03_2026_VUNESP.pdf", "permanent": false },
+        { "source": "/edital-2023", "destination": "/pdfs/Edital_001_2023.pdf", "permanent": false },
+        { "source": "/privacidade", "destination": "/#privacidade", "permanent": false }
+    ],
+    "headers": [
+        {
+            "source": "/sw.js",
+            "headers": [
+                { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" },
+                { "key": "Service-Worker-Allowed", "value": "/" }
+            ]
+        },
+        {
+            "source": "/manifest.json",
+            "headers": [
+                { "key": "Content-Type", "value": "application/manifest+json" }
+            ]
+        }
+    ]
+}
