@@ -1,0 +1,27 @@
+# Observação: o áudio em assets/ faz parte do site e DEVE ser versionado.
+# Se o repositório for publicado (GitHub Pages etc.), o MP3 precisa subir junto.
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependências
+node_modules/
+.pnpm-store/
+
+# Build
+dist/
+build/
+*.css.map
+*.js.map
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
