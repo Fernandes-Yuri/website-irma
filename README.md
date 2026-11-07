@@ -23,7 +23,7 @@ Tudo o que o visitante faz (responder o simulado, gerar roteiros) existe **apena
 ## 📁 Estrutura
 
 ```
-website/
+.
 ├── index.html              # Página única (HTML semântico, conteúdo em pt-BR)
 ├── css/
 │   └── style.css           # Design system (tokens, componentes, responsivo, print)
@@ -43,9 +43,9 @@ website/
 
 ## 🚀 Como usar
 
-1. Abra `website/index.html` em qualquer navegador moderno (Chrome, Firefox, Edge, Safari).
+1. Abra o `index.html` em qualquer navegador moderno (Chrome, Firefox, Edge, Safari).
 2. Funciona por **duplo clique** (protocolo `file://`) — não é necessário servidor.
-3. Se quiser publicar, basta enviar a pasta `website/` para GitHub Pages, Netlify, Vercel ou qualquer hospedagem estática.
+3. Se quiser publicar, basta enviar o conteúdo deste repositório para GitHub Pages, Netlify, Vercel ou qualquer hospedagem estática.
 
 > O áudio tem duas narrações: `assets/audio_francisca.mp3` e `assets/audio_thalita.mp3`. A troca é feita no player, sem sair da página.
 > Para trocar os PDFs, mantenha os nomes de arquivo usados no `index.html` ou ajuste os links.
@@ -164,7 +164,7 @@ Para adicionar questões, basta acrescentar objetos ao array e manter a distribu
 - **Benefícios:** Lei Municipal 1.638/2007 (alterada pela 2.225/2018), Lei Municipal 1.775/2009, Lei Municipal 919/1993 e Lei Municipal 152/1968, conforme citadas no edital.
 - **Documentos oficiais:** página do concurso na VUNESP (vunesp.com.br/PJAN2603) e portal da Prefeitura de Jandira (portal.jandira.sp.gov.br).
 - **Salário mínimo 2026:** R$ 1.621,00 — Decreto nº 12.797/2025.
-- Conteúdo programático transcrito dos arquivos-fonte do projeto (`01_` a `05_` no diretório superior).
+- Conteúdo programático transcrito do Anexo II do edital 03/2026 e conferido com os arquivos-fonte da produção.
 
 > Material de estudo independente, sem vínculo com a Prefeitura de Jandira ou com a VUNESP. O edital oficial e suas retificações prevalecem sempre.
 
