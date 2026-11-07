@@ -61,6 +61,27 @@ Tudo o que a visitante faz (responder o simulado, gerar roteiros) existe **apena
 
 ---
 
+## 🔗 Atalhos do Vercel
+
+O arquivo `vercel.json` cria rotas curtas e estáveis (sem banco de dados, só redirects):
+
+| Atalho | Vai para |
+|--------|----------|
+| `/enfermeira`, `/enf`, `/app` | página inicial |
+| `/simulado` | seção do simulado |
+| `/podcast`, `/audio` | player do podcast |
+| `/conteudo`, `/roteiros` | conteúdo programático / roteiros |
+| `/prova` | histórico da prova de 2023 |
+| `/privacidade` | seção de privacidade |
+| `/edital` | Edital 03/2026 em PDF |
+| `/edital-2023` | Edital 001/2023 em PDF |
+
+Exemplo: `https://website-irma-indol.vercel.app/enfermeira`.
+
+> Para um link ainda menor (`enfermeira-aprova.vercel.app`), renomeie o projeto no painel do Vercel. Para `enfermeira.aprova.com.br` (ou similar), é necessário ter um domínio próprio e adicioná-lo em **Vercel → Project → Settings → Domains**. Redirects internos continuam funcionando em qualquer domínio.
+
+---
+
 ## 🎯 O que o site tem
 
 | Seção | Conteúdo |
