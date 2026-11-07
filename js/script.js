@@ -20,6 +20,12 @@
     const LETRAS = ['A', 'B', 'C', 'D', 'E', 'F'];
     const META_PERCENTUAL = 60;
 
+    const CORES_DISCIPLINAS_PDF = {
+        LP: [15, 118, 110],
+        PS: [29, 78, 216],
+        CE: [124, 45, 18]
+    };
+
     const estado = {
         banco: [],
         simulado: {
@@ -436,13 +442,39 @@
             </div>`;
     }
 
+    function dadosRoteiroPDF(escolha) {
+        const siglas = escolha === 'todos' ? ['LP', 'PS', 'CE'] : [escolha];
+        const data = new Date();
+        return {
+            titulo: escolha === 'todos'
+                ? 'Roteiro completo de estudo'
+                : `Roteiro de estudo — ${ROTEIRO_DADOS[escolha].nome}`,
+            subtitulo: 'Enfermeira SMS · Jandira/SP · Concurso 03/2026 (VUNESP)',
+            geradoEm: formatarDataHora(data),
+            plano: PLANO_SEMANAS,
+            blocos: siglas.map((sigla) => ({
+                nome: ROTEIRO_DADOS[sigla].nome,
+                questoes: ROTEIRO_DADOS[sigla].questoes,
+                meta: ROTEIRO_DADOS[sigla].meta,
+                objetivo: ROTEIRO_DADOS[sigla].objetivo,
+                checklist: topicosDoBloco(sigla),
+                pontos: ROTEIRO_DADOS[sigla].pontos,
+                como: ROTEIRO_DADOS[sigla].como
+            })),
+            arquivo: `roteiro-estudo-enfermeira-${escolha.toLowerCase()}-${window.GeradorPDF.carimbo(data)}.pdf`
+        };
+    }
+
+
     function iniciarRoteiros() {
         document.addEventListener('click', (evento) => {
             const botao = evento.target.closest('[data-roteiro]');
             if (!botao) return;
             const escolha = botao.dataset.roteiro;
             if (!escolha) return;
-            imprimirHTML(gerarHTMLRoteiro(escolha));
+            const temGerador = window.GeradorPDF && window.GeradorPDF.disponivel();
+            const gerou = temGerador && window.GeradorPDF.roteiro(dadosRoteiroPDF(escolha));
+            if (!gerou) imprimirHTML(gerarHTMLRoteiro(escolha));
         });
     }
 
@@ -1631,6 +1663,45 @@
             imprimirHTML(gerarHTMLImpressao(resultado));
         }
 
+        function dadosRelatorioPDF(resultado) {
+            const data = resultado.data instanceof Date ? resultado.data : new Date();
+            const destaques = linhasDestaques(resultado).map((linha) => linha.replace(/<[^>]+>/g, ''));
+            return {
+                subtitulo: 'Enfermeira SMS · Jandira/SP · Concurso 03/2026 (VUNESP)',
+                geradoEm: formatarDataHora(data),
+                filtro: descreverFiltro(resultado.filtro),
+                modo: resultado.corrigir ? 'estudo (correção imediata)' : 'prova (correção ao final)',
+                tempo: formatarTempo(resultado.tempo),
+                total: resultado.total,
+                acertos: resultado.acertos,
+                erros: resultado.erros,
+                brancos: resultado.brancos,
+                pct: resultado.pct,
+                meta: resultado.meta,
+                disciplinas: resultado.porDisciplina.map((item) => ({
+                    nome: item.nome,
+                    sigla: item.sigla,
+                    acertos: item.acertos,
+                    total: item.total,
+                    pct: pctDisciplina(item),
+                    cor: CORES_DISCIPLINAS_PDF[item.sigla] || CORES_DISCIPLINAS_PDF.LP
+                })),
+                destaques,
+                questoes: resultado.detalhes.map((detalhe, indice) => ({
+                    numero: indice + 1,
+                    id: detalhe.id || '',
+                    disciplina: textoDisc(detalhe),
+                    enunciado: detalhe.enunciado,
+                    alternativas: detalhe.alternativas,
+                    correta: detalhe.correta,
+                    resposta: detalhe.resposta,
+                    acertou: detalhe.acertou,
+                    explicacao: detalhe.explicacao || ''
+                })),
+                arquivo: `relatorio-simulado-enfermeira-${window.GeradorPDF.carimbo(data)}.pdf`
+            };
+        }
+
         function exportar(tipo) {
             const resultado = resultadoParaExportar();
             if (!resultado) return;
@@ -1640,7 +1711,9 @@
             } else if (tipo === 'csv') {
                 baixarArquivo(nomeBase(resultado) + '.csv', 'text/csv;charset=utf-8', gerarCSV(resultado));
             } else if (tipo === 'pdf') {
-                imprimirResultado(resultado);
+                const temGerador = window.GeradorPDF && window.GeradorPDF.disponivel();
+                const gerou = temGerador && window.GeradorPDF.relatorio(dadosRelatorioPDF(resultado));
+                if (!gerou) imprimirResultado(resultado);
             }
         }
 
@@ -1737,6 +1810,118 @@
     }
 
     /* ============================================================
+       INSTALAÇÃO NO CELULAR (PWA)
+       ============================================================ */
+    function iniciarInstalacao() {
+        const banner = $('#install-banner');
+        const titulo = $('#install-title');
+        const descricao = $('#install-desc');
+        const aceitar = $('#install-accept');
+        const fechar = $('#install-close');
+        const botoes = $$('[data-instalar]');
+
+        let eventoPrompt = null;
+        let dispensado = false;
+
+        const protocoloValido = location.protocol === 'https:'
+            || location.hostname === 'localhost'
+            || location.hostname === '127.0.0.1';
+        const emApp = () => {
+            const porMedia = typeof window.matchMedia === 'function'
+                && window.matchMedia('(display-mode: standalone)').matches;
+            return porMedia || window.navigator.standalone === true;
+        };
+        const ehIOS = /iphone|ipad|ipod/i.test(navigator.userAgent)
+            || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        // O aviso automático é voltado ao celular; no desktop o botão do rodapé continua disponível.
+        const alvoMobile = (typeof window.matchMedia === 'function'
+            && window.matchMedia('(max-width: 820px)').matches) || 'ontouchstart' in window;
+
+        function esconderBanner() {
+            if (banner) banner.hidden = true;
+        }
+
+        function mostrarBanner() {
+            if (!banner || dispensado || emApp()) return;
+            banner.hidden = false;
+        }
+
+        function mostrarInstrucoes() {
+            if (titulo) titulo.textContent = ehIOS ? 'Adicione à Tela de Início' : 'Adicione à tela inicial';
+            if (descricao) {
+                descricao.innerHTML = ehIOS
+                    ? 'No Safari, toque em <strong>Compartilhar</strong> e escolha <strong>Adicionar à Tela de Início</strong>.'
+                    : 'Abra o menu do navegador e escolha <strong>Adicionar à tela inicial</strong> (ou “Instalar app”).';
+            }
+            if (aceitar) aceitar.hidden = true;
+            mostrarBanner();
+        }
+
+        function restaurarBanner() {
+            if (titulo) titulo.textContent = 'Instale o site no seu celular';
+            if (descricao) descricao.textContent = 'Adicione à tela de início e abra com um toque, como um app — sem procurar no navegador.';
+            if (aceitar) aceitar.hidden = false;
+        }
+
+        async function acionarInstalacao() {
+            if (emApp()) {
+                esconderBanner();
+                return;
+            }
+            dispensado = false;
+            if (eventoPrompt) {
+                eventoPrompt.prompt();
+                const escolha = await eventoPrompt.userChoice;
+                eventoPrompt = null;
+                esconderBanner();
+                if (escolha && escolha.outcome === 'dismissed') restaurarBanner();
+                return;
+            }
+            mostrarInstrucoes();
+        }
+
+        window.addEventListener('beforeinstallprompt', (evento) => {
+            evento.preventDefault();
+            eventoPrompt = evento;
+            dispensado = false;
+            restaurarBanner();
+            if (alvoMobile) mostrarBanner();
+        });
+
+        window.addEventListener('appinstalled', () => {
+            esconderBanner();
+            botoes.forEach((botao) => { botao.hidden = true; });
+        });
+
+        if (aceitar) aceitar.addEventListener('click', acionarInstalacao);
+        if (fechar) {
+            fechar.addEventListener('click', () => {
+                dispensado = true;
+                esconderBanner();
+            });
+        }
+        botoes.forEach((botao) => botao.addEventListener('click', acionarInstalacao));
+
+        if (!protocoloValido) {
+            botoes.forEach((botao) => { botao.hidden = true; });
+            return;
+        }
+
+        if (emApp()) {
+            botoes.forEach((botao) => { botao.hidden = true; });
+            return;
+        }
+
+        if (alvoMobile) window.setTimeout(mostrarBanner, 4000);
+
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('./sw.js').catch(() => {
+                // Sem service worker (ex.: ambiente local sem HTTPS) o site segue funcionando normalmente.
+            });
+        }
+    }
+
+    /* ============================================================
        INICIALIZAÇÃO
        ============================================================ */
     function iniciar() {
@@ -1745,6 +1930,7 @@
         iniciarRoteiros();
         iniciarAudio();
         iniciarSimulado();
+        iniciarInstalacao();
     }
 
     if (document.readyState === 'loading') {

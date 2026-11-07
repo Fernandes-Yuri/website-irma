@@ -2834,6 +2834,93 @@ input[type="range"]::-moz-range-thumb {
 
 .footer__badges .icon { width: 14px; height: 14px; color: #6ee7d7; }
 
+/* ---------- Instalação (PWA) ---------- */
+.navbar__install { display: none; }
+
+.footer__install {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: rgba(233, 251, 247, .78);
+    font: inherit;
+    font-size: .85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.footer__install:hover { color: #fff; text-decoration: underline; }
+
+.footer__install .icon { width: 15px; height: 15px; color: #6ee7d7; }
+
+.install {
+    position: fixed;
+    left: 50%;
+    bottom: 18px;
+    z-index: 960;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: min(600px, calc(100vw - 20px));
+    padding: 13px 16px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--surface);
+    box-shadow: var(--shadow-lg);
+    animation: installIn .4s var(--ease);
+}
+
+.install[hidden] { display: none; }
+
+.install__icon img { display: block; border-radius: 12px; }
+
+.install__text { flex: 1; min-width: 0; }
+
+.install__text strong { display: block; font-size: .92rem; color: var(--ink); }
+
+.install__text p { margin-top: 2px; font-size: .79rem; line-height: 1.4; color: var(--muted); }
+
+.install__actions { display: flex; align-items: center; gap: 8px; flex: none; }
+
+.install__close {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--muted);
+    cursor: pointer;
+}
+
+.install__close .icon { width: 15px; height: 15px; }
+
+.install__close:hover { background: var(--surface-2); color: var(--ink); }
+
+@keyframes installIn {
+    from { opacity: 0; transform: translate(-50%, 12px); }
+    to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+@media (max-width: 1023px) {
+    .navbar__nav.is-open .navbar__install {
+        display: inline-flex;
+        width: 100%;
+        margin-top: 8px;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 620px) {
+    .install { flex-wrap: wrap; bottom: 12px; padding: 14px; gap: 10px 12px; }
+    .install__text { flex: 1 1 180px; }
+    .install__actions { width: 100%; justify-content: flex-end; }
+}
+
 /* ---------- Voltar ao topo ---------- */
 .back-to-top {
     position: fixed;
@@ -2858,7 +2945,8 @@ input[type="range"]::-moz-range-thumb {
 .back-to-top .icon { width: 20px; height: 20px; }
 
 /* O atalho flutuante não deve cobrir os controles do simulado */
-body.sim-em-andamento .back-to-top { display: none; }
+body.sim-em-andamento .back-to-top,
+body.sim-em-andamento .install { display: none; }
 
 /* ---------- Sem JavaScript ---------- */
 .noscript {

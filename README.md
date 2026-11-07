@@ -14,9 +14,10 @@ Este site foi feito para **não guardar nada**:
 - **Sem login, cadastro ou cookies.**
 - **Sem localStorage / sessionStorage** — nenhuma resposta é persistida no navegador.
 - **Sem analytics, pixels ou scripts de terceiros** — todas as fontes, ícones e estilos são locais ou nativos do sistema.
-- **Sem requisições externas** — o áudio e os PDFs são arquivos da própria pasta.
+- **Sem requisições externas** — o áudio, os PDFs e o gerador de PDF usam apenas arquivos da própria pasta.
+- **Sem dados pessoais em cache.** O site pode ser instalado como app (PWA); nesse caso o navegador guarda apenas os arquivos estáticos para abrir offline. Respostas, placar e roteiros não são armazenados.
 
-Tudo o que o visitante faz (responder o simulado, gerar roteiros) existe **apenas na memória da aba** e desaparece ao fechá-la. Por isso a exportação do resultado é sempre oferecida: ela é a única forma de guardar algo.
+Tudo o que a visitante faz (responder o simulado, gerar roteiros) existe **apenas na memória da aba** e desaparece ao fechá-la. Por isso a exportação do resultado é sempre oferecida: ela é a única forma de guardar algo.
 
 ---
 
@@ -29,13 +30,20 @@ Tudo o que o visitante faz (responder o simulado, gerar roteiros) existe **apena
 │   └── style.css           # Design system (tokens, componentes, responsivo, print)
 ├── js/
 │   ├── questoes.js         # Banco de 50 questões (15 LP, 10 PS, 25 CE)
-│   └── script.js           # Simulado, exportação, áudio, acordeões, navegação
+│   ├── script.js           # Simulado, exportação, áudio, acordeões, navegação, instalação
+│   ├── pdf.js              # Gerador de PDF local (relatório e roteiros)
+│   └── vendor/
+│       ├── jspdf.umd.min.js
+│       └── jspdf.LICENSE.txt
 ├── assets/
 │   ├── audio_francisca.mp3  # Narração — voz Francisca (≈ 9 min, 3,2 MB)
-│   └── audio_thalita.mp3    # Narração — voz Talita (≈ 6 min, 2,1 MB)
+│   ├── audio_thalita.mp3    # Narração — voz Talita (≈ 6 min, 2,1 MB)
+│   └── icons/               # Ícones do app (192, 512, maskable e Apple)
 ├── pdfs/
 │   ├── Edital_03_2026_VUNESP.pdf  # Edital vigente (85 páginas)
 │   └── Edital_001_2023.pdf        # Edital da última prova (70 páginas)
+├── manifest.json     # Manifesto do app (PWA)
+├── sw.js                    # Service worker: arquivos em cache para abrir offline
 └── README.md
 ```
 
@@ -46,6 +54,7 @@ Tudo o que o visitante faz (responder o simulado, gerar roteiros) existe **apena
 1. Abra o `index.html` em qualquer navegador moderno (Chrome, Firefox, Edge, Safari).
 2. Funciona por **duplo clique** (protocolo `file://`) — não é necessário servidor.
 3. Se quiser publicar, basta enviar o conteúdo deste repositório para GitHub Pages, Netlify, Vercel ou qualquer hospedagem estática.
+4. No celular, o site pode ser **instalado na tela de início** (PWA): aparece um aviso para adicionar o atalho. A instalação e o modo offline exigem **HTTPS** (GitHub Pages funciona).
 
 > O áudio tem duas narrações: `assets/audio_francisca.mp3` e `assets/audio_thalita.mp3`. A troca é feita no player, sem sair da página.
 > Para trocar os PDFs, mantenha os nomes de arquivo usados no `index.html` ou ajuste os links.
@@ -58,6 +67,7 @@ Tudo o que o visitante faz (responder o simulado, gerar roteiros) existe **apena
 |-------|----------|
 | **Início** | Ficha do concurso: banca, 46 vagas, remuneração total, jornada, requisito, inscrições e taxa |
 | **Podcast** | Player em destaque, logo abaixo do topo, com visual de rádio, VU, duas vozes selecionáveis, ±15 s, velocidade, volume e roteiro do episódio |
+| **Instalação** | Aviso para adicionar o site à tela de início, botões no menu/rodapé e funcionamento offline após a primeira visita |
 | **Aviso de privacidade** | Faixa fixa avisando que nada é salvo e que não há banco de dados |
 | **Concurso** | Resumo em números, o cargo em 4 pontos, composição da remuneração e benefícios, e o que **não** faz parte da prova |
 | **Conteúdo programático** | 49 tópicos do Anexo II em 3 acordeões, com roteiros de estudo em PDF por bloco e completos |
@@ -69,7 +79,7 @@ Tudo o que o visitante faz (responder o simulado, gerar roteiros) existe **apena
 
 - Duas narrações neurais (**Francisca** e **Talita**) no mesmo player; a escolha é feita por botões no painel.
 - O roteiro do episódio fica disponível em `<details>`, para leitura e acessibilidade.
-- Na seção de conteúdo, cada bloco tem um **roteiro de estudo em PDF** com ordem sugerida, pontos-chave, base legal, checklist e meta de acertos; há também o roteiro completo com plano de 4 semanas. O PDF é gerado pela janela de impressão (“Salvar como PDF”).
+- Na seção de conteúdo, cada bloco tem um **roteiro de estudo em PDF** com ordem sugerida, pontos-chave, base legal, checklist e meta de acertos; há também o roteiro completo com plano de 4 semanas. O PDF é gerado no aparelho, na hora, e baixa direto.
 
 ### Simulado
 
@@ -78,10 +88,19 @@ Tudo o que o visitante faz (responder o simulado, gerar roteiros) existe **apena
 - **Modo estudo** (corrige na hora, com comentário) ou **modo prova** (correção só no final, permite trocar respostas).
 - Mapa de questões, navegação livre, contador de respondidas/em branco e cronômetro.
 - Resultado com aproveitamento, nota por disciplina, meta de 60% e correção comentada completa.
-- **Exportação sempre disponível**: `.txt` (relatório legível), `.csv` (planilha, compatível com Excel) e PDF (via impressão — escolha “Salvar como PDF”).
-- **O PDF sai com gráficos**: barras de aproveitamento por disciplina, rosca de acertos/erros/em branco, destaque de ponto forte e prioridade de estudo.
+- **Exportação sempre disponível**: `.txt` (relatório legível), `.csv` (planilha, compatível com Excel) e **PDF gerado no próprio navegador** — sem passar pela impressão e sem cabeçalho/rodapé do navegador.
+- **O PDF sai com gráficos**: barras de aproveitamento por disciplina, barra de acertos/erros/em branco, destaque de ponto forte e prioridade de estudo. Os números de página ficam no rodapé.
 - O último resultado permanece exportável e consultável enquanto a aba estiver aberta, mesmo depois de iniciar outro simulado (botão “Ver último resultado”).
 - A impressão do relatório usa uma área dedicada; imprimir a página normalmente (Ctrl+P) também funciona, com estilos próprios.
+
+---
+
+## 📲 Instalação no celular (PWA)
+
+- Ao abrir o site publicado em HTTPS, aparece um **aviso/notificação** para adicionar o atalho à tela de início.
+- Há também um botão **“Instalar no celular”** no rodapé e no menu mobile.
+- Android/Chrome usa o prompt nativo de instalação; iPhone/iPad mostra o caminho do Safari (Compartilhar → Adicionar à Tela de Início).
+- Depois da primeira visita, o service worker guarda os arquivos do site para abrir mesmo sem internet. **Nenhum dado pessoal é guardado** — apenas HTML, CSS, JS, ícones e, quando usados, áudio/PDFs em cache.
 
 ---
 
@@ -177,10 +196,13 @@ Para adicionar questões, basta acrescentar objetos ao array e manter a distribu
 - Link de PDFs deve continuar com `target="_blank"`: abrir o PDF na mesma aba encerraria a sessão do simulado (não há persistência).
 - Os valores de remuneração usam o salário mínimo de **R$ 1.621,00** como referência. Se o mínimo mudar, atualize o total em `index.html` e no README.
 - Os gráficos do relatório são SVG gerados em `js/script.js` (`gerarGraficoBarras`, `gerarGraficoDonut`); não dependem de bibliotecas.
-- O relatório impresso depende da classe `is-printing` no `<body>` (aplicada apenas durante a exportação). Sem ela, o Ctrl+P imprime a página normalmente.
+- O modo de impressão (fallback e Ctrl+P) depende da classe `is-printing` no `<body>`; sem ela, o Ctrl+P imprime a página normalmente.
+- A instalação como app exige HTTPS; em `file://` o aviso e os botões de instalação são ocultados automaticamente.
 - Fontes visuais: `--primary`, `--accent`, `--radius`, `--shadow` etc. ficam no topo de `css/style.css`.
-- O JavaScript não depende de bibliotecas; `js/script.js` é carregado após `js/questoes.js` (ambos com `defer`).
+- O JavaScript não depende de bibliotecas, exceto **jsPDF vendorizado** (`js/vendor/jspdf.umd.min.js`, licença MIT em `jspdf.LICENSE.txt`) para gerar os PDFs localmente. Ordem de carregamento: jsPDF → `pdf.js` → `questoes.js` → `script.js` (todos com `defer`).
 - O player de rádio usa os IDs `audio-el`, `audio-play`, `audio-seek` etc.; o visual fica em `.radio__*` no CSS. As vozes ficam em `js/script.js` (`vozes`) e nos botões `.radio__voice`.
+- O PDF é gerado por `js/pdf.js` (`GeradorPDF.relatorio` e `GeradorPDF.roteiro`); se o jsPDF não carregar, o site cai no modo impressão como reserva.
+- O PWA usa `manifest.json`, `icons/` e `sw.js`. Ao publicar uma atualização, o service worker busca HTML/JS/CSS na rede primeiro; o cache guarda áudio, PDFs e imagens.
 - Os roteiros de estudo são gerados no navegador por `gerarHTMLRoteiro()` e impressos pela classe `is-printing`; o conteúdo fica em `ROTEIRO_DADOS` e `PLANO_SEMANAS`.
 
 ---

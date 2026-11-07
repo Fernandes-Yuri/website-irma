@@ -9,6 +9,11 @@
     <title>Enfermeira SMS Jandira/SP · Guia e simulado do concurso 03/2026</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230b6b62'/%3E%3Cpath d='M50 28v44M28 50h44' stroke='%23ccfbf1' stroke-width='12' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Enfermeira SMS">
 </head>
 <body>
 
@@ -81,6 +86,7 @@
                 <a class="nav-link" href="#prova">Prova 2023</a>
                 <a class="nav-link" href="#simulado">Simulado</a>
                 <a class="nav-link" href="#privacidade">Privacidade</a>
+                <button type="button" class="btn btn--primary navbar__install" data-instalar>Instalar app no celular</button>
             </nav>
 
             <div class="navbar__actions">
@@ -251,7 +257,7 @@
         <div class="privacy-strip" role="note">
             <div class="container privacy-strip__inner">
                 <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>
-                <p><strong>Nada é salvo.</strong> Este site não tem login, cookies nem banco de dados: suas respostas existem apenas nesta aba. <a href="#privacidade">Entenda como funciona</a> e exporte o resultado antes de sair.</p>
+                <p><strong>Seus dados não são salvos.</strong> Sem login, cookies ou banco de dados: suas respostas existem apenas nesta aba. <a href="#privacidade">Entenda como funciona</a> e exporte o resultado antes de sair.</p>
             </div>
         </div>
 
@@ -383,7 +389,7 @@
                 <div class="study-actions">
                     <div class="study-actions__text">
                         <h3>Roteiro de estudo em PDF</h3>
-                        <p class="micro">Ordem sugerida, pontos-chave de cada bloco, base legal e checklist para imprimir. O arquivo é gerado pela janela de impressão — escolha “Salvar como PDF”.</p>
+                        <p class="micro">Ordem sugerida, pontos-chave de cada bloco, base legal e checklist para imprimir. O PDF é gerado no seu dispositivo, na hora.</p>
                     </div>
                     <div class="study-actions__buttons">
                         <button type="button" class="btn btn--primary" data-roteiro="todos">
@@ -802,10 +808,10 @@
                                     </button>
                                     <button type="button" class="btn btn--outline export-btn" data-export="pdf">
                                         <svg class="icon" aria-hidden="true"><use href="#i-printer"/></svg>
-                                        PDF / Imprimir
+                                        PDF
                                     </button>
                                 </div>
-                                <p class="micro">Dica: no diálogo de impressão, escolha “Salvar como PDF” para guardar o relatório completo.</p>
+                                <p class="micro">O PDF é gerado no seu dispositivo, com gráficos e correção comentada — sem passar pela impressão.</p>
                             </div>
 
                             <details class="review" id="sim-review-box">
@@ -881,8 +887,8 @@
                     </article>
                     <article class="card card--privacy">
                         <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
-                        <h3>Nada é salvo no navegador</h3>
-                        <p>Não usamos cookies, localStorage ou qualquer forma de persistência. Suas respostas e o resultado do simulado existem apenas na memória desta aba e desaparecem ao fechá-la.</p>
+                        <h3>Nenhum dado seu é salvo</h3>
+                        <p>Não usamos cookies, analytics ou armazenamento de respostas. Suas respostas e o resultado existem apenas na memória desta aba e desaparecem ao fechá-la. Se você instalar o app, o navegador cacheia apenas os arquivos do site para abrir offline.</p>
                     </article>
                     <article class="card card--privacy">
                         <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></span>
@@ -897,7 +903,8 @@
                         <strong>Na prática</strong>
                         <ul class="plain-list">
                             <li>Você pode estudar sem conta, sem senha e sem informar qualquer dado pessoal.</li>
-                            <li>O placar do simulado existe só nesta sessão; os roteiros são gerados no seu dispositivo.</li>
+                            <li>O placar do simulado existe só nesta sessão; os roteiros e relatórios são gerados no seu dispositivo.</li>
+                            <li>Se você instalar o app, só os arquivos do site ficam em cache no aparelho — nenhuma resposta ou dado pessoal é guardado.</li>
                             <li>Os PDFs e o áudio são arquivos locais da pasta do site — não geram requisições a terceiros.</li>
                         </ul>
                     </div>
@@ -924,6 +931,10 @@
                     <a href="#prova">Prova de 2023</a>
                     <a href="#simulado">Simulado</a>
                     <a href="#privacidade">Privacidade</a>
+                    <button type="button" class="footer__install" data-instalar>
+                        <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                        Instalar no celular
+                    </button>
                 </nav>
             </div>
 
@@ -942,6 +953,20 @@
         <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
     </button>
 
+    <div class="install" id="install-banner" role="region" aria-label="Instalar o site no celular" hidden>
+        <span class="install__icon"><img src="assets/icons/icon-192.png" alt="" width="44" height="44"></span>
+        <div class="install__text">
+            <strong id="install-title">Instale o site no seu celular</strong>
+            <p id="install-desc">Adicione à tela de início e abra com um toque, como um app — sem procurar no navegador.</p>
+        </div>
+        <div class="install__actions">
+            <button type="button" class="btn btn--primary btn--sm" id="install-accept">Adicionar atalho</button>
+            <button type="button" class="install__close" id="install-close" aria-label="Fechar aviso">
+                <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+            </button>
+        </div>
+    </div>
+
     <div id="print-area" aria-hidden="true"></div>
 
     <noscript>
@@ -953,6 +978,8 @@
         </div>
     </noscript>
 
+    <script src="js/vendor/jspdf.umd.min.js" defer></script>
+    <script src="js/pdf.js" defer></script>
     <script src="js/questoes.js" defer></script>
     <script src="js/script.js" defer></script>
 </body>
