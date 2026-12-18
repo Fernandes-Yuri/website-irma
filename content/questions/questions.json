@@ -998,5 +998,485 @@
     "explanation": "O registro correto da administração integra os certos da terapia medicamentosa, garantindo rastreabilidade e continuidade do cuidado.",
     "legal_ref": "",
     "active": true
+  },
+  {
+    "id": "CE-26",
+    "discipline": "CE",
+    "topic_id": "CE-13",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao conferir as vacinas de rotina de um recém-nascido a termo, saudável e com 3.200 g, a enfermeira deve procurar o registro de",
+    "options": [
+      "BCG e pentavalente.",
+      "hepatite B e VIP.",
+      "BCG e hepatite B.",
+      "BCG e rotavírus.",
+      "hepatite B e pneumocócica 10."
+    ],
+    "correct_index": 2,
+    "explanation": "A dupla neonatal inclui BCG e hepatite B. A penta contém componente contra hepatite B, mas começa aos dois meses.",
+    "legal_ref": "MS, Calendário Nacional da Criança 2026, ao nascer.",
+    "active": true
+  },
+  {
+    "id": "CE-27",
+    "discipline": "CE",
+    "topic_id": "CE-13",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um lactente de dois meses receberá pentavalente e rotavírus. As vias de administração, nessa ordem, são",
+    "options": [
+      "intramuscular e oral.",
+      "subcutânea e oral.",
+      "intradérmica e oral.",
+      "intramuscular e subcutânea.",
+      "oral e intramuscular."
+    ],
+    "correct_index": 0,
+    "explanation": "A penta é intramuscular e o rotavírus é oral. A via intradérmica lembrada na infância corresponde à BCG.",
+    "legal_ref": "MS, Manual de Normas e Procedimentos para Vacinação 2024, vias de administração.",
+    "active": true
+  },
+  {
+    "id": "CE-28",
+    "discipline": "CE",
+    "topic_id": "CE-13",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um menino imunocompetente de 12 anos recebeu meningocócica C na infância e nunca recebeu ACWY. Segundo a SS 105/2026, cabe",
+    "options": [
+      "adiar a ACWY até completar 15 anos de idade.",
+      "dispensar ACWY pelo registro prévio da C.",
+      "aplicar dois reforços da C em lugar da ACWY.",
+      "indicar ACWY somente se faltar registro da C.",
+      "aplicar uma dose de ACWY aos 12 anos."
+    ],
+    "correct_index": 4,
+    "explanation": "A ACWY está indicada dos 11 aos 14 anos independentemente da C anterior. O registro da C não dispensa a dose da adolescência.",
+    "legal_ref": "SS-SP 105/2026, Anexo I, adolescente, nota 5.",
+    "active": true
+  },
+  {
+    "id": "CE-29",
+    "discipline": "CE",
+    "topic_id": "CE-13",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Menina de 13 anos sem imunossupressão e sem dose de HPV comparece à UBS. Pelo esquema paulista de rotina, indica-se",
+    "options": [
+      "duas doses com seis meses de intervalo.",
+      "uma dose na visita atual.",
+      "três doses em seis meses.",
+      "uma dose apenas aos 15 anos.",
+      "duas doses separadas por quatro semanas."
+    ],
+    "correct_index": 1,
+    "explanation": "Na rotina dos 9 aos 14 anos, basta uma dose. A preferência pelos 9 anos não impede vacinar aos 13.",
+    "legal_ref": "SS-SP 105/2026, Anexo I, quadro do adolescente e nota 6.",
+    "active": true
+  },
+  {
+    "id": "CE-30",
+    "discipline": "CE",
+    "topic_id": "CE-13",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Adolescente elegível recebeu a primeira dose da vacina dengue atenuada da Takeda há 16 semanas. Sem contraindicações, qual orientação segue o calendário paulista?",
+    "options": [
+      "Recomeçar hoje e repetir após 12 semanas.",
+      "Esperar seis meses a partir da primeira dose.",
+      "Considerar a primeira dose como esquema completo.",
+      "Completar hoje a segunda dose, sem reiniciar.",
+      "Repetir a primeira e completar após quatro semanas."
+    ],
+    "correct_index": 3,
+    "explanation": "O intervalo previsto é de 12 semanas. O atraso de quatro semanas não invalida a primeira dose e não exige reinício.",
+    "legal_ref": "SS-SP 105/2026, Anexo I, adolescente, nota 9.",
+    "active": true
+  },
+  {
+    "id": "CE-31",
+    "discipline": "CE",
+    "topic_id": "CE-13",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma puérpera de 26 anos sem registro de tríplice viral recebe a primeira dose na maternidade. Pelo quadro paulista, qual o intervalo mínimo até a segunda?",
+    "options": [
+      "Quatro semanas a partir da primeira dose.",
+      "Duas semanas a partir da primeira dose.",
+      "Oito semanas a partir da primeira dose.",
+      "Doze semanas a partir da primeira dose.",
+      "Seis meses a partir da primeira dose."
+    ],
+    "correct_index": 0,
+    "explanation": "Até 29 anos o quadro prevê duas doses com mínimo de quatro semanas. Doze semanas é o intervalo apresentado para outro produto, a vacina dengue da Takeda.",
+    "legal_ref": "SS-SP 105/2026, Anexo I, puerpério, nota 10.",
+    "active": true
+  },
+  {
+    "id": "CE-32",
+    "discipline": "CE",
+    "topic_id": "CE-14",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Para uma vacina de rotina cuja bula prescreve conservação de +2 °C a +8 °C, qual par de mínima e máxima está dentro da faixa?",
+    "options": [
+      "+1 °C e +5 °C.",
+      "+4 °C e +9 °C.",
+      "0 °C e +8 °C.",
+      "+3 °C e +7 °C.",
+      "−2 °C e +6 °C."
+    ],
+    "correct_index": 3,
+    "explanation": "Os dois extremos devem respeitar a faixa. Uma máxima de +8 °C não compensa a mínima de 0 °C.",
+    "legal_ref": "MS, Manual de Rede de Frio do PNI, conservação refrigerada.",
+    "active": true
+  },
+  {
+    "id": "CE-33",
+    "discipline": "CE",
+    "topic_id": "CE-14",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na abertura, uma câmara marca +5 °C, com máxima noturna de +13 °C para produtos de +2 °C a +8 °C. A primeira medida quanto ao estoque é",
+    "options": [
+      "liberar os frascos fechados e separar somente os abertos.",
+      "descartar os frascos com base apenas na máxima registrada.",
+      "identificar e segregar os lotes sob refrigeração adequada.",
+      "liberar os lotes após uma segunda leitura atual normal.",
+      "reiniciar o sensor e aplicar primeiro os lotes expostos."
+    ],
+    "correct_index": 2,
+    "explanation": "A máxima indica excursão e exige avaliação dos lotes sob suspeita. A leitura atual normal não comprova estabilidade durante a noite.",
+    "legal_ref": "SS-SP 199/2024, art. 30, e Manual de Rede de Frio do PNI, excursão.",
+    "active": true
+  },
+  {
+    "id": "CE-34",
+    "discipline": "CE",
+    "topic_id": "CE-14",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em auditoria da sala de vacinas, qual registro mínimo diário atende à norma paulista para os equipamentos de refrigeração?",
+    "options": [
+      "Momento e média no início e no fim da rotina.",
+      "Atual, máxima e mínima na abertura e no fim.",
+      "Máxima e mínima somente ao fechar a sala.",
+      "Temperatura do momento em cada troca de equipe.",
+      "Média e máxima somente ao iniciar a rotina."
+    ],
+    "correct_index": 1,
+    "explanation": "A norma requer as três leituras nos dois momentos. Anotar apenas os extremos ao fechar omite a leitura inicial e a atual.",
+    "legal_ref": "SS-SP 199/2024, art. 17, II.",
+    "active": true
+  },
+  {
+    "id": "CE-35",
+    "discipline": "CE",
+    "topic_id": "CE-14",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A equipe detecta aplicação por via incorreta. A pessoa está assintomática e já foi avaliada. Quanto à notificação, o serviço deve",
+    "options": [
+      "aguardar manifestação clínica para comunicar o erro.",
+      "registrar apenas uma queixa de qualidade do produto.",
+      "limitar o registro à caderneta do usuário.",
+      "comunicar apenas se houver internação posterior.",
+      "notificar o erro no sistema adotado pelo PEI."
+    ],
+    "correct_index": 4,
+    "explanation": "O art. 27 inclui erros de imunização. Via incorreta é falha na aplicação e não demonstra defeito de fabricação que justifique apenas queixa técnica.",
+    "legal_ref": "SS-SP 199/2024, arts. 27 e 28.",
+    "active": true
+  },
+  {
+    "id": "CE-36",
+    "discipline": "CE",
+    "topic_id": "CE-14",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma clínica privada participa de campanha de interesse público com doses fornecidas pela rede pública. Ocorre excursão térmica. A quem a clínica deve notificar o episódio segundo a regra específica?",
+    "options": [
+      "Ao fabricante que produziu os lotes envolvidos.",
+      "Ao conselho profissional do responsável técnico.",
+      "Ao serviço público fornecedor das doses.",
+      "Ao distribuidor que transportou as caixas térmicas.",
+      "À unidade de saúde mais próxima da campanha."
+    ],
+    "correct_index": 2,
+    "explanation": "Na parceria, o destinatário é o serviço público fornecedor. A unidade mais próxima pode ser outra e não satisfaz a regra pelo critério geográfico.",
+    "legal_ref": "SS-SP 199/2024, art. 30, parágrafo único.",
+    "active": true
+  },
+  {
+    "id": "CE-37",
+    "discipline": "CE",
+    "topic_id": "CE-14",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao receber uma remessa na UBS, o lacre está íntegro e o transportador apresenta registro de saída a +5 °C. Qual ação documenta a condição térmica na entrega?",
+    "options": [
+      "Transcrever a temperatura informada na expedição.",
+      "Anotar a leitura da câmara duas horas depois.",
+      "Registrar apenas a temperatura ambiente da sala.",
+      "Medir e registrar a temperatura na entrega.",
+      "Medir a caixa vazia após guardar os produtos."
+    ],
+    "correct_index": 3,
+    "explanation": "A medição exigida é a do recebimento. O dado de saída não documenta o que ocorreu no percurso.",
+    "legal_ref": "SS-SP 199/2024, art. 17, § 2º.",
+    "active": true
+  },
+  {
+    "id": "CE-38",
+    "discipline": "CE",
+    "topic_id": "CE-16",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao reconhecer um caso suspeito de sarampo na UBS, o prazo máximo para comunicar a suspeita à vigilância é de",
+    "options": [
+      "48 horas.",
+      "24 horas.",
+      "72 horas.",
+      "cinco dias.",
+      "sete dias."
+    ],
+    "correct_index": 1,
+    "explanation": "Sarampo exige comunicação imediata em até 24 horas. Sete dias é o limite da modalidade semanal.",
+    "legal_ref": "SS-SP 119/2026, art. 1º, e PRC GM/MS 4/2017, Anexo V, art. 2º.",
+    "active": true
+  },
+  {
+    "id": "CE-39",
+    "discipline": "CE",
+    "topic_id": "CE-16",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um paciente com suspeita de dengue é atendido em situação isolada, sem óbito nem indício de surto. A modalidade e o prazo máximo de rotina são",
+    "options": [
+      "imediata, em até 24 horas do conhecimento.",
+      "semanal, em até sete dias da sorologia positiva.",
+      "imediata, em até 24 horas da alta.",
+      "mensal, até o fechamento epidemiológico.",
+      "semanal, em até sete dias do conhecimento."
+    ],
+    "correct_index": 4,
+    "explanation": "O caso isolado segue notificação semanal desde o conhecimento. O óbito suspeito por dengue, ausente no caso, exige comunicação imediata.",
+    "legal_ref": "PRC GM/MS 4/2017, Anexo V, art. 2º e Anexo 1, dengue.",
+    "active": true
+  },
+  {
+    "id": "CE-40",
+    "discipline": "CE",
+    "topic_id": "CE-16",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma jovem apresenta febre, exantema e linfonodos retroauriculares. A equipe suspeita de rubéola. Para iniciar a vigilância, cabe",
+    "options": [
+      "alertar de imediato e investigar contatos.",
+      "aguardar o laudo antes de comunicar a ocorrência.",
+      "notificar semanalmente se não houver gestantes expostas.",
+      "notificar apenas se houver síndrome congênita associada.",
+      "aguardar outro caso para caracterizar transmissão."
+    ],
+    "correct_index": 0,
+    "explanation": "A suspeita de rubéola já aciona notificação imediata. A exposição de gestantes é importante na investigação, mas não condiciona o alerta.",
+    "legal_ref": "SS-SP 119/2026, art. 1º, doenças exantemáticas.",
+    "active": true
+  },
+  {
+    "id": "CE-41",
+    "discipline": "CE",
+    "topic_id": "CE-16",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em escola com aluno suspeito de sarampo, qual conduta favorece o bloqueio vacinal oportuno?",
+    "options": [
+      "Aguardar a confirmação para começar a listar os contatos escolares.",
+      "Aplicar a vacina em todos os presentes sem consultar a situação vacinal.",
+      "Restringir a busca aos contatos que já apresentam exantema.",
+      "Avaliar desde já os contatos para vacinação seletiva.",
+      "Adiar a busca escolar até terminar a investigação domiciliar."
+    ],
+    "correct_index": 3,
+    "explanation": "O bloqueio considera contatos suscetíveis elegíveis e começa com a suspeita. Esperar pelo laboratório atrasa a proteção e a busca ativa.",
+    "legal_ref": "MS, Guia de Vigilância em Saúde, Sarampo, medidas de controle.",
+    "active": true
+  },
+  {
+    "id": "CE-42",
+    "discipline": "CE",
+    "topic_id": "CE-16",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Sexta-feira às 16h, a vigilância recebe a primeira informação de óbito suspeito por dengue em caso já registrado como semanal. Qual limite vale para o alerta de óbito pela equipe que tomou ciência nesse horário?",
+    "options": [
+      "Segunda às 16h, após o fim de semana.",
+      "Sexta seguinte às 16h, no fluxo semanal.",
+      "Sábado às 16h, mesmo sem confirmação.",
+      "Domingo às 16h, após 48 horas de investigação.",
+      "Até 24 horas após o resultado conclusivo."
+    ],
+    "correct_index": 2,
+    "explanation": "O óbito suspeito muda a urgência. As 24 horas correm desde a ciência do evento, inclusive no fim de semana. O registro semanal anterior não substitui o alerta.",
+    "legal_ref": "SS-SP 119/2026, art. 1º, dengue, e PRC 4/2017, Anexo V, art. 4º.",
+    "active": true
+  },
+  {
+    "id": "CE-43",
+    "discipline": "CE",
+    "topic_id": "CE-16",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Após uma festa, vários convidados apresentam quadro semelhante. O agente é desconhecido e a equipe identifica um surto. Qual regra paulista se aplica?",
+    "options": [
+      "Usar o prazo semanal até identificar a fonte comum.",
+      "Alertar de imediato sobre o surto identificado.",
+      "Esperar a inclusão do agente na lista municipal.",
+      "Comunicar somente após confirmar dois casos no laboratório.",
+      "Restringir a comunicação a unidades sentinelas."
+    ],
+    "correct_index": 1,
+    "explanation": "O art. 3º abrange qualquer surto. A identificação da fonte integra a investigação e não é requisito para o alerta.",
+    "legal_ref": "SS-SP 119/2026, art. 3º.",
+    "active": true
+  },
+  {
+    "id": "CE-44",
+    "discipline": "CE",
+    "topic_id": "CE-17",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na organização das ações de imunização, a Lei 6.259/1975 atribui a elaboração do PNI ao",
+    "options": [
+      "Conselho Nacional de Saúde.",
+      "Conselho Federal de Enfermagem.",
+      "Conselho de Secretários Municipais.",
+      "Centro de Vigilância Epidemiológica paulista.",
+      "Ministério da Saúde."
+    ],
+    "correct_index": 4,
+    "explanation": "A elaboração nacional cabe ao Ministério da Saúde. O CVE paulista participa da política estadual, sem assumir a atribuição federal.",
+    "legal_ref": "Lei 6.259/1975, art. 3º, e Decreto 78.231/1976, art. 26.",
+    "active": true
+  },
+  {
+    "id": "CE-45",
+    "discipline": "CE",
+    "topic_id": "CE-17",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao atualizar a lista estadual de notificação compulsória, qual ato revogou expressamente a SS 88/2024?",
+    "options": [
+      "SS 199/2024.",
+      "SS 119/2026.",
+      "SS 131/2025.",
+      "SS 105/2026.",
+      "Decreto 78.231/1976."
+    ],
+    "correct_index": 1,
+    "explanation": "O art. 6º da SS 119 revoga a SS 88. A SS 105, também de 2026, trata de calendários de vacinação.",
+    "legal_ref": "SS-SP 119/2026, art. 6º.",
+    "active": true
+  },
+  {
+    "id": "CE-46",
+    "discipline": "CE",
+    "topic_id": "CE-17",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em uma clínica particular, a enfermeira identifica suspeita de doença de notificação compulsória. Quanto ao dever profissional, ela deve",
+    "options": [
+      "encaminhar ao SUS para que só a rede pública notifique.",
+      "aguardar autorização familiar para comunicar a suspeita.",
+      "reservar a comunicação ao médico responsável pelo caso.",
+      "notificar a autoridade sob sigilo profissional.",
+      "divulgar a identificação em comunicado geral à comunidade."
+    ],
+    "correct_index": 3,
+    "explanation": "A obrigação alcança profissionais de saúde e serviços privados. O sigilo protege os dados e não impede a comunicação à autoridade.",
+    "legal_ref": "Lei 6.259/1975, arts. 7º, 8º e 10.",
+    "active": true
+  },
+  {
+    "id": "CE-47",
+    "discipline": "CE",
+    "topic_id": "CE-17",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma equipe detecta mudança nos fatores de risco de uma comunidade e recomenda medidas de controle. Pelo art. 61 do Código Sanitário paulista, essa finalidade caracteriza",
+    "options": [
+      "vigilância epidemiológica.",
+      "licenciamento sanitário.",
+      "fiscalização de produtos.",
+      "auditoria de prontuários.",
+      "regulação de leitos."
+    ],
+    "correct_index": 0,
+    "explanation": "A vigilância epidemiológica usa o conhecimento das mudanças para orientar prevenção e controle. Licenciar estabelecimentos tem objeto administrativo distinto.",
+    "legal_ref": "Lei estadual 10.083/1998, art. 61.",
+    "active": true
+  },
+  {
+    "id": "CE-48",
+    "discipline": "CE",
+    "topic_id": "CE-17",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "O município reconhece um agravo relevante no território que não integra o elenco estadual. Pela SS 119/2026, o gestor municipal do SUS pode",
+    "options": [
+      "substituir um agravo estadual de baixa frequência pelo novo agravo.",
+      "incluí-lo apenas após alteração da lista nacional pelo Ministério.",
+      "incluí-lo localmente sem comunicação à esfera estadual.",
+      "alterar diretamente a lista aplicável aos demais municípios.",
+      "incluí-lo e avisar a vigilância estadual em tempo oportuno."
+    ],
+    "correct_index": 4,
+    "explanation": "O art. 5º permite inclusão municipal conforme a epidemiologia local e prevê comunicação estadual. Acrescentar um item não autoriza excluir outro.",
+    "legal_ref": "SS-SP 119/2026, art. 5º.",
+    "active": true
+  },
+  {
+    "id": "CE-49",
+    "discipline": "CE",
+    "topic_id": "CE-17",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao revisar os calendários estaduais, uma enfermeira encontra as SS 131/2025 e 105/2026. Qual leitura corresponde aos arts. 1º e 2º da norma mais recente?",
+    "options": [
+      "Substitui todos os calendários e revoga integralmente a SS 131.",
+      "Atualiza a lista de agravos e mantém o calendário anterior intacto.",
+      "Aprova calendários de adolescente e gestante e mantém a SS 131.",
+      "Regulamenta serviços privados e revoga a norma de contingência.",
+      "Aprova apenas o calendário infantil e suspende o de gestantes."
+    ],
+    "correct_index": 2,
+    "explanation": "A SS 105 delimita os dois públicos e preserva expressamente a SS 131. A revogação integral sugerida contraria o art. 2º.",
+    "legal_ref": "SS-SP 105/2026, arts. 1º e 2º.",
+    "active": true
   }
 ]

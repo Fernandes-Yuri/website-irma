@@ -481,3 +481,16 @@ input:focus, textarea:focus, .select-input:focus {
 .review-item.is-ok { border-left: 4px solid var(--ok); }
 .review-item.is-err { border-left: 4px solid var(--danger); }
 .score-circle { width: 88px; height: 88px; border-radius: 50%; background: var(--primary); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.45rem; font-weight: 900; flex-shrink: 0; }
+
+#ts-panel-ficha, #ts-panel-ficha .card { min-width: 0; overflow-wrap: anywhere; }
+.study-points { list-style: none; padding: 0; }
+.study-points li { padding: .3rem 0 .3rem 1.4rem; }
+.study-points li::before { content: "✓"; color: #128269; margin-left: -1.4rem; display: inline-block; width: 1.4rem; }
+.study-table { overflow-x: auto; max-width: 100%; margin: 1rem 0; }
+.study-table table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+.study-table caption { font-weight: 700; text-align: left; padding-bottom: .5rem; }
+.study-table :is(th, td) { padding: .4rem .28rem; overflow-wrap: normal; hyphens: auto; border: 1px solid #8996a555; text-align: left; vertical-align: top; min-width: 4rem; }
+.study-table th { background: #12826918; }
+.attempt-review { width: 100%; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.attempt-review small { display: block; }
+.attempt-review:disabled { opacity: .7; cursor: default; }

@@ -298,7 +298,7 @@
     const acc = summary.accuracy_by_discipline || {};
     $('#disc-bars').innerHTML = ['CE', 'LP', 'PS'].map((d) => {
       const it = acc[d] || { answered: 0, correct: 0, pct: 0 };
-      const cls = it.answered === 0 ? '' : (it.pct >= 60 ? '' : (it.pct >= 45 ? 'progress-fill--warn' : 'progress-fill--danger'));
+      const cls = it.answered === 0 ? '' : (it.pct >= 70 ? '' : (it.pct >= 45 ? 'progress-fill--warn' : 'progress-fill--danger'));
       const lbl = it.answered > 0 ? `${it.correct}/${it.answered} (${it.pct}%)` : 'Sem respostas';
       return `
         <div>
@@ -403,6 +403,15 @@
       ficha.innerHTML = `
         <div class="card">
           <div style="white-space:pre-line;font-size:0.95rem;">${esc(t.summary_md)}</div>
+          ${t.key_points?.length ? `<h4>Para memorizar</h4><ul class="study-points">${t.key_points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
+          ${(t.quick_tables || []).map(table => `
+            <div class="study-table" tabindex="0" role="region" aria-label="${esc(table.title)}">
+              <table>
+                <caption>${esc(table.title)}</caption>
+                <thead><tr>${table.headers.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead>
+                <tbody>${table.rows.map(row => `<tr>${row.map(cell => `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
+              </table>
+            </div>`).join('')}
           ${legal ? `<h4 style="margin:1rem 0 0.4rem;">Base legal</h4><ul style="margin:0;padding-left:1.2rem;">${legal}</ul>` : ''}
           ${traps ? `<h4 style="margin:1rem 0 0.4rem;">Pegadinhas VUNESP</h4><ul style="margin:0;padding-left:1.2rem;">${traps}</ul>` : ''}
         </div>`;
@@ -730,7 +739,7 @@
     $('#quiz-setup-wrap').hidden = false;
   });
 
-  function computeLocalScore(qz) {
+  function computeLocalScore(qz, updateBank = true) {
     let correct = 0, wrong = 0, blank = 0;
     const byDisc = {}, byTopic = {};
     const topicTitles = Object.fromEntries((state.snapshot.topics || []).map((t) => [t.id, t.title]));
@@ -746,7 +755,7 @@
 
       // Update local question bank last_correct for offline "erros" mode
       const bq = (state.snapshot.questions || []).find((x) => x.id === q.id);
-      if (bq && sel !== null) bq.last_correct = sel === q.correct_index;
+      if (updateBank && bq && sel !== null) bq.last_correct = sel === q.correct_index;
     });
     const total = qz.questions.length;
     Object.values(byDisc).forEach((b) => { b.pct = Math.round((b.correct / b.total) * 1000) / 10; });
@@ -804,20 +813,20 @@
     $('#quiz-runner').hidden = true;
     $('#quiz-result').hidden = false;
     $('#res-pct').textContent = `${Math.round(saved.score_pct)}%`;
-    $('#res-title').textContent = saved.score_pct >= 60 ? 'Meta atingida!' : 'Hora de revisar os erros!';
+    $('#res-title').textContent = saved.score_pct >= 70 ? 'Meta atingida!' : 'Hora de revisar os erros!';
     $('#res-summary').textContent = `${saved.correct_count} acertos · ${saved.wrong_count} erros · ${saved.blank_count} em branco${synced ? ' · salvo na nuvem' : ' · salvo offline (sincronizará depois)'}.`;
     $('#btn-retry-wrong').hidden = saved.wrong_count === 0;
 
     $('#res-by-disc').innerHTML = Object.entries(saved.by_discipline || {}).map(([d, b]) => `
       <div>
         <div class="bar-row__top"><span>${esc(DISC_NAMES[d] || d)}</span><span>${b.correct}/${b.total} (${b.pct}%)</span></div>
-        <div class="progress-track"><div class="progress-fill ${b.pct < 60 ? 'progress-fill--warn' : ''}" style="width:${b.pct}%"></div></div>
+        <div class="progress-track"><div class="progress-fill ${b.pct < 70 ? 'progress-fill--warn' : ''}" style="width:${b.pct}%"></div></div>
       </div>`).join('');
 
     $('#res-by-topic').innerHTML = (saved.by_topic || []).sort((a, b) => a.pct - b.pct).map((t) => `
       <div>
         <div class="bar-row__top"><span>${esc(t.topic_id)} · ${esc(t.title)}</span><span>${t.correct}/${t.total} (${t.pct}%)</span></div>
-        <div class="progress-track"><div class="progress-fill ${t.pct < 60 ? 'progress-fill--danger' : ''}" style="width:${t.pct}%"></div></div>
+        <div class="progress-track"><div class="progress-fill ${t.pct < 70 ? 'progress-fill--danger' : ''}" style="width:${t.pct}%"></div></div>
       </div>`).join('');
 
     $('#res-review-list').innerHTML = qz.questions.map((q, i) => {
@@ -825,11 +834,13 @@
       const ok = sel === q.correct_index;
       return `
         <div class="review-item ${ok ? 'is-ok' : 'is-err'}">
-          <div><span class="badge badge--${q.discipline.toLowerCase()}">${esc(q.topic_id)}</span> <strong>Q${i + 1}</strong> · ${ok ? 'Acerto' : 'Erro'}</div>
+          <div><span class="badge badge--${q.discipline.toLowerCase()}">${esc(q.topic_id)}</span> <strong>Q${i + 1}</strong> · ${ok ? 'Acerto' : sel === null ? 'Em branco' : 'Erro'}</div>
+          ${q.context_text ? `<p>${esc(q.context_text)}</p>` : ''}
           <p style="margin:0.35rem 0;font-size:0.93rem;">${esc(q.stem)}</p>
           <p class="small" style="margin:0.2rem 0;"><strong>Sua resposta:</strong> ${sel === null ? 'Em branco' : esc(`${LETTERS[sel]}) ${q.options[sel]}`)}</p>
           <p class="small" style="margin:0.2rem 0;"><strong>Gabarito:</strong> ${esc(`${LETTERS[q.correct_index]}) ${q.options[q.correct_index]}`)}</p>
           <p class="small muted" style="margin:0.2rem 0;">${esc(q.explanation)}</p>
+          ${q.legal_ref ? `<small>${esc(q.legal_ref)}</small>` : ''}
         </div>`;
     }).join('');
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -837,6 +848,30 @@
 
   $('#btn-new-quiz').addEventListener('click', () => { $('#quiz-result').hidden = true; $('#quiz-setup-wrap').hidden = false; });
   $('#btn-retry-wrong').addEventListener('click', () => { setQuizMode('erros'); state.quizConfig.topicId = ''; startQuiz(); });
+
+  $('#attempts-history').addEventListener('click', async (event) => {
+    const button = event.target.closest('[data-attempt]');
+    if (!button || button.disabled) return;
+    const error = $('#quiz-setup-error');
+    error.hidden = true;
+    button.disabled = true;
+    try {
+      const saved = await API.request('GET', '/v1/quizzes/attempts/' + encodeURIComponent(button.dataset.attempt));
+      if ($('#quiz-setup-wrap').hidden || !state.snapshot) return;
+      const bank = new Map(state.snapshot.questions.map(q => [q.id, q]));
+      const quiz = {
+        questions: saved.answers.map(a => ({ ...a, context_text: bank.get(a.question_id)?.context_text })),
+        answers: saved.answers.map(a => a.selected_index)
+      };
+      renderQuizResult({ ...computeLocalScore(quiz, false), ...saved }, quiz, true);
+      $('#quiz-setup-wrap').hidden = true;
+    } catch {
+      error.textContent = 'Não foi possível abrir a correção. Verifique a conexão e tente novamente.';
+      error.hidden = false;
+    } finally {
+      button.disabled = false;
+    }
+  });
 
   function renderAttemptsHistory() {
     const list = (state.snapshot && state.snapshot.attempts) || [];
@@ -848,13 +883,13 @@
     el.innerHTML = list.slice(0, 8).map((a) => {
       const dt = new Date(a.finished_at).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
       return `
-        <div class="list-row">
-          <div>
+        <button type="button" class="list-row attempt-review" data-attempt="${esc(a.id)}" ${a.id.startsWith('local-') ? 'disabled' : ''}>
+          <span>
             <strong>${Math.round(a.score_pct)}% (${a.correct_count}/${a.total_questions})</strong>
             <small class="muted">${esc(dt)} · ${esc(a.mode)} · ${esc(a.discipline_filter)}</small>
-          </div>
+          <small>${a.id.startsWith('local-') ? 'Aguardando sincronização' : 'Ver correção'}</small></span>
           <span class="badge">${fmtDur(a.duration_seconds)}</span>
-        </div>`;
+        </button>`;
     }).join('');
   }
 
