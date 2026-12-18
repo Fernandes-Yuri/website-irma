@@ -165,7 +165,36 @@
   window.addEventListener('offline', () => { updateSyncPill(); });
 
   /* ================= AUTH ================= */
+  let result, review;
+  const guide = StudyGuide({ esc, openTopicSheet, switchTab });
+  const isAdmin = () => state.snapshot?.user.role === 'admin';
+  const admin = StudyAdmin({ $, esc, API, isAdmin });
+  let planDate;
+  function updatePlan() {
+    planDate = guide.today();
+    guide.weekly(state.snapshot, planDate);
+    if (state.snapshot) $('#stat-days').textContent = Math.max(0, (Date.parse(state.snapshot.user.exam_date || '2027-02-21') - Date.parse(planDate)) / 86400000);
+  }
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) updatePlan();
+  });
+  setInterval(() => { if (planDate !== guide.today()) updatePlan(); }, 60000);
+
   function showLogin(msg = '') {
+    admin.close();
+    closeReview();
+    result = null;
+    if (state.quiz?.timerId) clearInterval(state.quiz.timerId);
+    state.quiz = null;
+    $('#quiz-runner').hidden = true;
+    $('#map-sheet').hidden = true;
+    $('#res-review-list').replaceChildren();
+    $('#attempts-history').replaceChildren();
+    $('#admin-open').hidden = true;
+    $('#quiz-result').hidden = true;
+    $('#quiz-setup-wrap').hidden = false;
+    $('#topic-sheet').hidden = true;
+    $('#account-sheet').hidden = true;
     $('#view-login').hidden = false;
     $('#view-app').hidden = true;
     const errEl = $('#login-error');
@@ -276,10 +305,12 @@
 
   function renderDashboard() {
     const { user, summary, weak_topics } = state.snapshot;
+    updatePlan();
+    $('#admin-open').hidden = !isAdmin();
+    if (!isAdmin()) admin.close();
     $('#welcome-title').textContent = `Olá, ${user.display_name}!`;
     $('#sb-user-name').textContent = user.display_name;
     $('#acc-name').textContent = user.display_name + (user.role === 'admin' ? ' · Admin' : '');
-    $('#stat-days').textContent = user.days_until_exam;
     $('#stat-topics').textContent = `${summary.topics_completed} / ${summary.topics_total}`;
     $('#stat-topics-sub').textContent = `${summary.topics_in_progress} estudando`;
     $('#stat-fc-due').textContent = summary.flashcards_due_today;
@@ -397,24 +428,11 @@
     $('#ts-minutes').textContent = `${t.progress.study_minutes || 0} min`;
 
     const ficha = $('#ts-panel-ficha');
+    $('#ts-pdf').hidden = !t.summary_md;
+    $('#ts-pdf').onclick = () => StudyReports.topic(t);
+    $('#topic-sheet .sheet__body').scrollTop = 0;
     if (t.summary_md) {
-      const legal = (t.legal_refs || []).map((x) => `<li>${esc(x)}</li>`).join('');
-      const traps = (t.vunesp_traps || []).map((x) => `<li>${esc(x)}</li>`).join('');
-      ficha.innerHTML = `
-        <div class="card">
-          <div style="white-space:pre-line;font-size:0.95rem;">${esc(t.summary_md)}</div>
-          ${t.key_points?.length ? `<h4>Para memorizar</h4><ul class="study-points">${t.key_points.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
-          ${(t.quick_tables || []).map(table => `
-            <div class="study-table" tabindex="0" role="region" aria-label="${esc(table.title)}">
-              <table>
-                <caption>${esc(table.title)}</caption>
-                <thead><tr>${table.headers.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead>
-                <tbody>${table.rows.map(row => `<tr>${row.map(cell => `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody>
-              </table>
-            </div>`).join('')}
-          ${legal ? `<h4 style="margin:1rem 0 0.4rem;">Base legal</h4><ul style="margin:0;padding-left:1.2rem;">${legal}</ul>` : ''}
-          ${traps ? `<h4 style="margin:1rem 0 0.4rem;">Pegadinhas VUNESP</h4><ul style="margin:0;padding-left:1.2rem;">${traps}</ul>` : ''}
-        </div>`;
+      ficha.innerHTML = guide.sheet(t);
     } else {
       ficha.innerHTML = `
         <div class="card">
@@ -574,6 +592,15 @@
   async function startQuiz() {
     const errEl = $('#quiz-setup-error');
     errEl.hidden = true;
+    const cfg = state.quizConfig;
+    if (cfg.mode === 'prova' && cfg.count === 50 && cfg.disc === 'todas' && !cfg.topicId) {
+      const exam = [['LP', 15], ['PS', 10], ['CE', 25]].flatMap(([disc, count]) =>
+        pickQuestionsLocally({ ...cfg, disc, count }));
+      if (exam.length === 50) {
+        runQuiz(exam, cfg);
+        return;
+      }
+    }
     let questions = [];
     try {
       if (navigator.onLine) {
@@ -600,11 +627,15 @@
       return;
     }
 
+    runQuiz(questions, state.quizConfig);
+  }
+
+  function runQuiz(questions, config) {
     if (state.quiz && state.quiz.timerId) clearInterval(state.quiz.timerId);
     state.quiz = {
-      mode: state.quizConfig.mode,
-      disc: state.quizConfig.disc,
-      topicId: state.quizConfig.topicId || null,
+      mode: config.mode,
+      disc: config.disc,
+      topicId: config.topicId || null,
       questions,
       answers: new Array(questions.length).fill(null),
       struck: questions.map(() => new Set()),
@@ -617,7 +648,7 @@
     const isExam = state.quiz.mode === 'prova';
     const limit = 3 * 3600;
     state.quiz.timerId = setInterval(() => {
-      state.quiz.elapsed++;
+      state.quiz.elapsed = Math.floor((Date.now() - state.quiz.startedAt.getTime()) / 1000);
       $('#q-timer').textContent = isExam ? fmtDur(Math.max(0, limit - state.quiz.elapsed)) : fmtDur(state.quiz.elapsed);
     }, 1000);
     $('#q-timer').textContent = isExam ? '3:00:00' : '00:00';
@@ -739,7 +770,7 @@
     $('#quiz-setup-wrap').hidden = false;
   });
 
-  function computeLocalScore(qz, updateBank = true) {
+  function computeLocalScore(qz) {
     let correct = 0, wrong = 0, blank = 0;
     const byDisc = {}, byTopic = {};
     const topicTitles = Object.fromEntries((state.snapshot.topics || []).map((t) => [t.id, t.title]));
@@ -755,7 +786,7 @@
 
       // Update local question bank last_correct for offline "erros" mode
       const bq = (state.snapshot.questions || []).find((x) => x.id === q.id);
-      if (updateBank && bq && sel !== null) bq.last_correct = sel === q.correct_index;
+      if (bq && sel !== null) bq.last_correct = sel === q.correct_index;
     });
     const total = qz.questions.length;
     Object.values(byDisc).forEach((b) => { b.pct = Math.round((b.correct / b.total) * 1000) / 10; });
@@ -811,6 +842,11 @@
 
   function renderQuizResult(saved, qz, synced) {
     $('#quiz-runner').hidden = true;
+    result = {
+      ...state.snapshot.attempts[0],
+      answers: qz.questions.map((q, i) => ({ ...q, question_id: q.id, selected_index: qz.answers[i] }))
+    };
+    Store.setKV('review:' + state.snapshot.user.id + ':' + result.id, result).catch(() => {});
     $('#quiz-result').hidden = false;
     $('#res-pct').textContent = `${Math.round(saved.score_pct)}%`;
     $('#res-title').textContent = saved.score_pct >= 70 ? 'Meta atingida!' : 'Hora de revisar os erros!';
@@ -847,26 +883,99 @@
   }
 
   $('#btn-new-quiz').addEventListener('click', () => { $('#quiz-result').hidden = true; $('#quiz-setup-wrap').hidden = false; });
-  $('#btn-retry-wrong').addEventListener('click', () => { setQuizMode('erros'); state.quizConfig.topicId = ''; startQuiz(); });
+  function wrong(q) {
+    return q.selected_index != null && q.selected_index !== q.correct_index;
+  }
 
-  $('#attempts-history').addEventListener('click', async (event) => {
-    const button = event.target.closest('[data-attempt]');
+  function retry(attempt) {
+    const questions = attempt.answers.filter(wrong).map(q => ({ ...q, id: q.question_id }));
+    if (!questions.length) return;
+    closeReview();
+    switchTab('simulado');
+    runQuiz(questions, { mode: 'erros', disc: 'todas', topicId: '' });
+  }
+
+  function closeReview() {
+    review = null;
+    $('#review-sheet').hidden = true;
+    $('#review-list').replaceChildren();
+    $('#review-summary').replaceChildren();
+  }
+
+  function filterReview(kind) {
+    $$('#review-tabs button').forEach(b => {
+      b.classList.toggle('is-active', b.dataset.kind === kind);
+      b.setAttribute('aria-pressed', String(b.dataset.kind === kind));
+    });
+    $('#review-list').innerHTML = review.answers.map((q, i) => {
+      const ok = q.selected_index === q.correct_index;
+      if ((kind === 'wrong' && !wrong(q)) || (kind === 'right' && !ok)) return '';
+      const option = n => n == null ? 'Em branco' : esc(LETTERS[n] + ') ' + q.options[n]);
+      return `<article class="review-item ${ok ? 'is-ok' : 'is-err'}">
+        <b>Q${i + 1} · ${esc(q.topic_id)} · ${ok ? 'Acerto' : wrong(q) ? 'Erro' : 'Em branco'}</b>
+        ${q.context_text ? `<p class="reading">${esc(q.context_text)}</p>` : ''}
+        <p>${esc(q.stem)}</p>
+        <p>Sua resposta · ${option(q.selected_index)}</p>
+        <p><strong>Gabarito · ${option(q.correct_index)}</strong></p>
+        <p>${esc(q.explanation)}</p><small>${esc(q.legal_ref || '')}</small></article>`;
+    }).join('') || '<p>Nenhuma questão neste filtro.</p>';
+    $('#review-sheet .sheet__body').scrollTop = 0;
+  }
+
+  function openReview(saved) {
+    review = saved;
+    const counts = [saved.correct_count + (saved.correct_count === 1 ? ' acerto' : ' acertos'),
+      saved.wrong_count + (saved.wrong_count === 1 ? ' erro' : ' erros'), saved.blank_count + ' em branco'];
+    $('#review-summary').textContent = [new Date(saved.finished_at).toLocaleString('pt-BR'),
+      fmtDur(saved.duration_seconds), saved.score_pct + '%', ...counts].join(' · ');
+    $('#review-retry').hidden = !saved.answers.some(wrong);
+    $('#review-sheet').hidden = false;
+    filterReview('all');
+    $('#review-close').focus();
+  }
+
+  $('#review-close').onclick = closeReview;
+  $('#review-retry').onclick = () => retry(review);
+  $('#review-pdf').onclick = () => StudyReports.attempt(review);
+  $('#result-pdf').onclick = () => StudyReports.attempt(result);
+  $('#btn-retry-wrong').onclick = () => retry(result);
+  $$('#review-tabs button').forEach(b => b.onclick = () => filterReview(b.dataset.kind));
+
+  $('#attempts-history').addEventListener('click', async event => {
+    const button = event.target.closest('button');
     if (!button || button.disabled) return;
     const error = $('#quiz-setup-error');
+    const owner = state.snapshot.user.id;
     error.hidden = true;
     button.disabled = true;
     try {
-      const saved = await API.request('GET', '/v1/quizzes/attempts/' + encodeURIComponent(button.dataset.attempt));
-      if ($('#quiz-setup-wrap').hidden || !state.snapshot) return;
-      const bank = new Map(state.snapshot.questions.map(q => [q.id, q]));
-      const quiz = {
-        questions: saved.answers.map(a => ({ ...a, context_text: bank.get(a.question_id)?.context_text })),
-        answers: saved.answers.map(a => a.selected_index)
-      };
-      renderQuizResult({ ...computeLocalScore(quiz, false), ...saved }, quiz, true);
-      $('#quiz-setup-wrap').hidden = true;
+      if (button.hasAttribute('data-more')) {
+        const offset = Number(button.dataset.more);
+        const page = await API.request('GET', '/v1/quizzes/attempts?limit=15&offset=' + offset);
+        if (state.snapshot?.user.id !== owner || !button.isConnected) return;
+        button.remove();
+        appendHistory(page.attempts, offset + page.count);
+        return;
+      }
+      const id = button.dataset.attempt;
+      const key = 'review:' + owner + ':' + id;
+      let saved;
+      if (id.startsWith('local-')) {
+        saved = await Store.getKV(key);
+      } else {
+        try {
+          saved = await API.request('GET', '/v1/quizzes/attempts/' + encodeURIComponent(id));
+          if (state.snapshot?.user.id === owner) Store.setKV(key, saved).catch(() => {});
+        } catch (error) {
+          if (!error.isNetwork) throw error;
+          saved = await Store.getKV(key);
+        }
+      }
+      if (!saved) throw new Error('Correção não disponível offline.');
+      if (state.snapshot?.user.id !== owner || $('#quiz-setup-wrap').hidden) return;
+      openReview(saved);
     } catch {
-      error.textContent = 'Não foi possível abrir a correção. Verifique a conexão e tente novamente.';
+      error.textContent = 'Não foi possível abrir o histórico. Verifique a conexão e tente novamente.';
       error.hidden = false;
     } finally {
       button.disabled = false;
@@ -874,23 +983,25 @@
   });
 
   function renderAttemptsHistory() {
-    const list = (state.snapshot && state.snapshot.attempts) || [];
+    const list = state.snapshot.attempts || [];
+    $('#attempts-history').innerHTML = list.length ? '' : '<p class="muted small">Nenhum simulado concluído ainda.</p>';
+    appendHistory(list, list.filter(a => !a.id.startsWith('local-')).length);
+  }
+
+  function appendHistory(list, offset) {
     const el = $('#attempts-history');
-    if (!list.length) {
-      el.innerHTML = '<p class="muted small" style="margin:0;">Nenhum simulado concluído ainda.</p>';
-      return;
-    }
-    el.innerHTML = list.slice(0, 8).map((a) => {
+    el.insertAdjacentHTML('beforeend', list.map(a => {
+      const local = a.id.startsWith('local-');
       const dt = new Date(a.finished_at).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
-      return `
-        <button type="button" class="list-row attempt-review" data-attempt="${esc(a.id)}" ${a.id.startsWith('local-') ? 'disabled' : ''}>
-          <span>
-            <strong>${Math.round(a.score_pct)}% (${a.correct_count}/${a.total_questions})</strong>
-            <small class="muted">${esc(dt)} · ${esc(a.mode)} · ${esc(a.discipline_filter)}</small>
-          <small>${a.id.startsWith('local-') ? 'Aguardando sincronização' : 'Ver correção'}</small></span>
-          <span class="badge">${fmtDur(a.duration_seconds)}</span>
-        </button>`;
-    }).join('');
+      return `<button type="button" class="list-row attempt-review" data-attempt="${esc(a.id)}">
+        <span><strong>${Math.round(a.score_pct)}% (${a.correct_count}/${a.total_questions})</strong>
+        <small class="muted">${esc(dt)} · ${esc(a.mode)} · ${esc(a.discipline_filter)}</small>
+        <small>${local ? 'Ver correção · aguardando sincronização' : 'Ver correção'}</small></span>
+        <span class="badge">${fmtDur(a.duration_seconds)}</span></button>`;
+    }).join(''));
+    if (list.length && offset < state.snapshot.summary.attempts_count) {
+      el.insertAdjacentHTML('beforeend', `<button class="btn btn--outline" data-more="${offset}">Mostrar anteriores</button>`);
+    }
   }
 
   /* ================= FLASHCARDS SM-2 ================= */

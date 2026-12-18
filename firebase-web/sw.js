@@ -1,10 +1,10 @@
-/* Service Worker v2 - Enfermeira SMS PWA
+/* Service Worker v4 - Enfermeira SMS PWA
  * - App shell offline-first com update controlado (toast, sem interromper simulado)
  * - Cache de MP3 com suporte completo a HTTP Range (206 Partial Content) para iOS/Android
  * - Nunca intercepta chamadas cross-origin da API
  */
 
-const CACHE_SHELL = 'enf-pwa-shell-v3';
+const CACHE_SHELL = 'enf-pwa-shell-v4';
 const CACHE_MEDIA = 'enf-pwa-media-v2';
 const EXPECTED_CACHES = new Set([CACHE_SHELL, CACHE_MEDIA]);
 
@@ -19,6 +19,11 @@ const SHELL_ASSETS = [
   '/js/store.js',
   '/js/pwa.js',
   '/js/audio.js',
+  '/js/vendor/jspdf.umd.min.js',
+  '/js/study.js',
+  '/js/reports.js',
+  '/js/admin.js',
+  '/css/study.css',
   '/js/app.js',
   '/assets/icons/favicon-32.png',
   '/assets/icons/apple-touch-icon.png',

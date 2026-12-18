@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/study.css">
 </head>
 <body>
 
@@ -149,7 +150,7 @@
           <div>
             <p class="eyebrow">Concurso 03/2026 · VUNESP</p>
             <h1 id="welcome-title">Olá!</h1>
-            <p class="hero-sub">46 vagas · 50 questões objetivas · Inscrições até <strong>04/01/2027</strong>.</p>
+            <p class="hero-sub">50 questões objetivas · Meta de 35 acertos</p>
           </div>
           <div class="countdown-box">
             <span class="countdown-box__num" id="stat-days">—</span>
@@ -166,6 +167,7 @@
           </button>
         </div>
 
+        <section class="card" id="weekly-plan"></section>
         <div class="stats-grid">
           <article class="stat-card">
             <span class="stat-card__label">Tópicos revisados</span>
@@ -349,6 +351,7 @@
               <p id="res-summary" class="muted small" style="margin:0 0 0.7rem;"></p>
               <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
                 <button type="button" class="btn btn--accent btn--sm" id="btn-retry-wrong" hidden>Refazer só erradas</button>
+                <button class="btn btn--outline btn--sm" id="result-pdf">Baixar PDF</button>
                 <button type="button" class="btn btn--primary btn--sm" id="btn-new-quiz">Novo simulado</button>
               </div>
             </div>
@@ -431,7 +434,7 @@
             <div class="list-stack">
               <a class="doc-link" href="https://www.vunesp.com.br/PJAN2603" target="_blank" rel="noopener noreferrer">
                 <strong>Concurso na VUNESP (PJAN2603)</strong>
-                <small class="muted">Inscrições até 04/01/2027, retificações e avisos</small>
+                <small class="muted">Inscrições, retificações e avisos</small>
               </a>
               <a class="doc-link" href="https://portal.jandira.sp.gov.br/" target="_blank" rel="noopener noreferrer">
                 <strong>Portal da Prefeitura de Jandira/SP</strong>
@@ -547,6 +550,7 @@
 
       <div class="sheet__foot">
         <button type="button" class="btn btn--primary" id="ts-save" style="flex:1;">Salvar progresso</button>
+        <button class="btn btn--outline" id="ts-pdf">Baixar PDF</button>
         <button type="button" class="btn btn--outline" id="ts-practice">Questões</button>
         <button type="button" class="btn btn--outline" id="ts-flashcards">Cards</button>
       </div>
@@ -570,6 +574,31 @@
   </div>
 
   <!-- BOTTOM SHEET: CONTA & CONFIGURAÇÕES -->
+  <div class="sheet-backdrop" id="review-sheet" hidden>
+    <section class="sheet sheet--fullscreen" role="dialog" aria-modal="true" aria-label="Correção do simulado">
+      <header class="sheet__head"><strong>Correção do simulado</strong><button class="btn btn--outline btn--sm" id="review-close">Fechar</button></header>
+      <div class="sheet__body">
+        <div id="review-summary"></div>
+        <div class="seg-tabs" id="review-tabs">
+          <button data-kind="all">Todas</button><button data-kind="wrong">Só erros</button><button data-kind="right">Só acertos</button>
+        </div>
+        <div id="review-list"></div>
+      </div>
+      <footer class="sheet__foot">
+        <button class="btn btn--primary" id="review-retry">Refazer só as erradas deste simulado</button>
+        <button class="btn btn--outline" id="review-pdf">Baixar PDF</button>
+      </footer>
+    </section>
+  </div>
+  <div class="sheet-backdrop" id="admin-sheet" hidden>
+    <section class="sheet sheet--fullscreen" role="dialog" aria-modal="true" aria-label="Painel Admin">
+      <header class="sheet__head"><strong>Painel Admin</strong>
+        <button class="btn btn--outline btn--sm" id="admin-refresh">Atualizar</button>
+        <button class="btn btn--outline btn--sm" id="admin-close">Fechar</button>
+      </header>
+      <div class="sheet__body" id="admin-body" aria-live="polite"></div>
+    </section>
+  </div>
   <div class="sheet-backdrop" id="account-sheet" hidden>
     <div class="sheet" role="dialog" aria-modal="true" aria-label="Conta e configurações">
       <div class="sheet__head">
@@ -580,6 +609,7 @@
         <button type="button" class="icon-btn icon-btn--ghost" id="acc-close" aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
       </div>
       <div class="sheet__body form-stack">
+        <button class="btn btn--primary btn--block" id="admin-open" hidden>Painel Admin</button>
         <button type="button" class="btn btn--outline btn--block" id="btn-toggle-theme">
           <svg class="icon"><use href="#i-moon"/></svg>
           <span id="theme-label">Alternar modo escuro</span>
@@ -617,6 +647,10 @@
   <script src="js/api.js" defer></script>
   <script src="js/pwa.js" defer></script>
   <script src="js/audio.js" defer></script>
+  <script src="js/vendor/jspdf.umd.min.js" defer></script>
+  <script src="js/study.js" defer></script>
+  <script src="js/reports.js" defer></script>
+  <script src="js/admin.js" defer></script>
   <script src="js/app.js" defer></script>
 </body>
 </html>

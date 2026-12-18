@@ -1,0 +1,38 @@
+#weekly-plan { margin-block: 1rem; }
+#weekly-plan h2 { margin: .25rem 0; }
+#weekly-plan small { font-weight: 700; color: var(--primary-ink); }
+.registration, .study-block { display: block; border-radius: var(--radius); padding: .9rem; margin-bottom: .9rem; }
+.registration, .traps { background: var(--accent-soft); color: var(--accent-ink); }
+.registration { font-weight: 650; font-size: .9rem; }
+.week-links { display: flex; flex-wrap: wrap; gap: .4rem; }
+.week-chip { display: flex; text-align: left; align-items: center; gap: .55rem; max-width: 100%; padding: .6rem; min-height: 44px; font-size: .85rem; background: var(--surface-2); color: var(--text); border-radius: var(--radius-sm); border: 1px solid var(--border); cursor: pointer; }
+.week-chip b { white-space: nowrap; color: var(--primary-ink); }
+.week-chip.completed, .week-chip.completed b { background: var(--ok-soft); color: var(--ok); }
+.study-copy, #review-list, #admin-body { overflow-wrap: anywhere; line-height: 1.55; }
+.study-copy h3, #admin-body h3 { font-size: 1rem; margin: .75rem 0 .45rem; }
+.study-copy p { margin: .7rem 0; }
+.study-copy ul { padding-left: 1.25rem; }
+.study-block h3, .study-block ul { margin: 0; }
+.study-block ul { margin-top: .4rem; }
+.study-points { color: var(--primary-ink); background: var(--primary-soft); }
+.study-points ul, .laws ul { list-style: none; padding: 0; }
+.laws { padding: 0; }
+.laws li { padding: .6rem; background: var(--surface-2); margin-bottom: .35rem; border-radius: var(--radius-sm); font-size: .88rem; }
+.table-scroll { max-height: 62dvh; overflow: auto; -webkit-overflow-scrolling: touch; }
+.table-scroll th { position: sticky; top: 0; color: white; background: #08675f; }
+.table-scroll tr:nth-child(even) { background: var(--surface-2); }
+.table-scroll td { border-color: var(--border); }
+#topic-sheet .sheet__foot { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+#review-sheet .sheet__foot .btn { flex: auto; white-space: normal; }
+#review-summary { padding: .85rem; background: var(--primary-soft); color: var(--primary-ink); border-radius: var(--radius); margin-bottom: .8rem; }
+.reading { white-space: pre-line; }
+#admin-body .card { margin-bottom: 1rem; }
+#admin-body svg { width: 100%; }
+#admin-body form { display: flex; flex-wrap: wrap; align-items: end; gap: .5rem; }
+#admin-body input { display: block; width: 8rem; }
+.daily { display: grid; grid-template-columns: repeat(7,1fr); background: var(--primary-soft); padding: .6rem .1rem; border-radius: var(--radius); }
+.daily span { font-size: .68rem; text-align: center; }
+.daily b { display: block; font-size: .85rem; color: var(--primary-ink); }
+#review-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#review-tabs button { padding-inline: .15rem; }
+#review-list { display: grid; gap: .75rem; }
