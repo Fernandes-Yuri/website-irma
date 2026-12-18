@@ -58,6 +58,7 @@ func (s *Server) routes() {
 	// Authenticated routes
 	s.mux.Handle("DELETE /v1/auth/session", s.requireAuth(http.HandlerFunc(s.handleLogout)))
 	s.mux.Handle("GET /v1/me", s.requireAuth(http.HandlerFunc(s.handleMe)))
+	s.mux.Handle("GET /v1/sync/bootstrap", s.requireAuth(http.HandlerFunc(s.handleSyncBootstrap)))
 
 	s.mux.Handle("GET /v1/topics", s.requireAuth(http.HandlerFunc(s.handleListTopics)))
 	s.mux.Handle("GET /v1/topics/{topicId}", s.requireAuth(http.HandlerFunc(s.handleGetTopic)))
