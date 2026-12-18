@@ -75,6 +75,9 @@ func (s *Server) routes() {
 
 	s.mux.Handle("GET /v1/flashcards/due", s.requireAuth(http.HandlerFunc(s.handleDueFlashcards)))
 	s.mux.Handle("POST /v1/flashcards/{id}/review", s.requireAuth(http.HandlerFunc(s.handleReviewFlashcard)))
+
+	s.mux.Handle("GET /v1/audios", s.requireAuth(http.HandlerFunc(s.handleListAudios)))
+	s.mux.HandleFunc("GET /v1/audios/{id}/stream", s.handleStreamAudio)
 }
 
 func (s *Server) Handler() http.Handler {

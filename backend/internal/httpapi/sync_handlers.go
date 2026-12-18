@@ -355,6 +355,12 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 		wRows.Close()
 	}
 
+	// 7. Audio episodes (playlist + signed stream paths)
+	audios, _ := s.listAudioEpisodes(ctx, "", "")
+	if audios == nil {
+		audios = []map[string]any{}
+	}
+
 	s.writeJSON(w, http.StatusOK, map[string]any{
 		"synced_at": now.Format(time.RFC3339),
 		"user": map[string]any{
@@ -381,5 +387,6 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 		"flashcards":  flashcards,
 		"attempts":    attempts,
 		"weak_topics": weakTopics,
+		"audios":      audios,
 	})
 }

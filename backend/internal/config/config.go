@@ -8,10 +8,12 @@ import (
 )
 
 type Config struct {
-	DatabaseURL    string
-	ListenAddr     string
-	CORSOrigins    []string
-	SessionTTLDays int
+	DatabaseURL     string
+	ListenAddr      string
+	CORSOrigins     []string
+	SessionTTLDays  int
+	AudioDir        string
+	MediaSignSecret string
 }
 
 func Load() (Config, error) {
@@ -48,10 +50,23 @@ func Load() (Config, error) {
 		}
 	}
 
+	audioDir := strings.TrimSpace(os.Getenv("AUDIO_DIR"))
+	if audioDir == "" {
+		audioDir = "/var/lib/estudos-irma/audios"
+	}
+
+	mediaSecret := strings.TrimSpace(os.Getenv("MEDIA_SIGN_SECRET"))
+	if mediaSecret == "" {
+		// Deterministic fallback derived from DATABASE_URL if env not explicitly set
+		mediaSecret = dbURL
+	}
+
 	return Config{
-		DatabaseURL:    dbURL,
-		ListenAddr:     addr,
-		CORSOrigins:    origins,
-		SessionTTLDays: ttlDays,
+		DatabaseURL:     dbURL,
+		ListenAddr:      addr,
+		CORSOrigins:     origins,
+		SessionTTLDays:  ttlDays,
+		AudioDir:        audioDir,
+		MediaSignSecret: mediaSecret,
 	}, nil
 }
