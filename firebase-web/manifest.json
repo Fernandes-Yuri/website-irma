@@ -1,15 +1,42 @@
 {
-  "name": "Enfermeira SMS · Memória de Estudos",
+  "id": "/",
+  "name": "Enfermeira SMS · Estudos",
   "short_name": "Enfermeira SMS",
-  "description": "Plataforma de estudos para o concurso de Enfermeira SMS Jandira/SP (03/2026 · VUNESP) com progresso, simulados e flashcards.",
-  "start_url": "/",
+  "description": "Aplicativo de estudos para o concurso de Enfermeira SMS Jandira/SP (VUNESP 03/2026) com progresso offline, simulados, flashcards e podcast.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#f6f9f9",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f8f8",
   "theme_color": "#0b6b62",
   "lang": "pt-BR",
+  "categories": ["education", "medical"],
   "icons": [
-    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
     { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Fazer Simulado",
+      "short_name": "Simulado",
+      "description": "Abrir treino e simulados no formato VUNESP",
+      "url": "/?tab=simulado",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Flashcards de Hoje",
+      "short_name": "Flashcards",
+      "description": "Revisar cartoes agendados para hoje",
+      "url": "/?tab=flashcards",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Ouvir Podcast",
+      "short_name": "Podcast",
+      "description": "Ouvir o resumo do edital em audio",
+      "url": "/?tab=recursos",
+      "icons": [{ "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
   ]
 }
