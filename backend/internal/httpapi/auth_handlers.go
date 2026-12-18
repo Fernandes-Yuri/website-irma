@@ -16,6 +16,7 @@ type loginRequest struct {
 	Slug        string `json:"slug"`
 	Name        string `json:"name"`
 	AccessCode  string `json:"access_code"`
+	Password    string `json:"password"`
 	DeviceLabel string `json:"device_label"`
 }
 
@@ -38,8 +39,11 @@ func (s *Server) handleLogin(w http.ResponseWriter, r *http.Request) {
 	}
 	slug := auth.NormalizeSlug(identifier)
 	code := strings.TrimSpace(req.AccessCode)
+	if code == "" {
+		code = strings.TrimSpace(req.Password)
+	}
 	if slug == "" || code == "" {
-		s.writeError(w, http.StatusBadRequest, "MISSING_FIELDS", "Informe o nome/ID e o codigo de acesso.")
+		s.writeError(w, http.StatusBadRequest, "MISSING_FIELDS", "Informe o nome/ID e a senha.")
 		return
 	}
 
@@ -47,16 +51,17 @@ func (s *Server) handleLogin(w http.ResponseWriter, r *http.Request) {
 		userID      string
 		userSlug    string
 		displayName string
+		role        string
 		codeHash    string
 		examDate    time.Time
 		dailyGoal   int
 	)
 	err := s.pool.QueryRow(r.Context(), `
-		SELECT id::text, slug, display_name, access_code_hash, exam_date, daily_goal_minutes
+		SELECT id::text, slug, display_name, role, access_code_hash, exam_date, daily_goal_minutes
 		FROM users
 		WHERE slug = $1 OR lower(display_name) = lower($2)
 		LIMIT 1
-	`, slug, identifier).Scan(&userID, &userSlug, &displayName, &codeHash, &examDate, &dailyGoal)
+	`, slug, identifier).Scan(&userID, &userSlug, &displayName, &role, &codeHash, &examDate, &dailyGoal)
 	if errors.Is(err, pgx.ErrNoRows) || (err == nil && !auth.VerifyAccessCode(code, codeHash)) {
 		s.writeError(w, http.StatusUnauthorized, "INVALID_CREDENTIALS", "Nome ou codigo de acesso incorreto.")
 		return
@@ -94,6 +99,7 @@ func (s *Server) handleLogin(w http.ResponseWriter, r *http.Request) {
 			"id":                 userID,
 			"slug":               userSlug,
 			"display_name":       displayName,
+			"role":               role,
 			"exam_date":          examDate.Format("2006-01-02"),
 			"daily_goal_minutes": dailyGoal,
 		},
@@ -113,13 +119,14 @@ func (s *Server) handleMe(w http.ResponseWriter, r *http.Request) {
 	var (
 		userSlug    string
 		displayName string
+		role        string
 		examDate    time.Time
 		dailyGoal   int
 	)
 	if err := s.pool.QueryRow(ctx, `
-		SELECT slug, display_name, exam_date, daily_goal_minutes
+		SELECT slug, display_name, role, exam_date, daily_goal_minutes
 		FROM users WHERE id = $1::uuid
-	`, uid).Scan(&userSlug, &displayName, &examDate, &dailyGoal); err != nil {
+	`, uid).Scan(&userSlug, &displayName, &role, &examDate, &dailyGoal); err != nil {
 		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao carregar perfil.")
 		return
 	}
@@ -215,6 +222,7 @@ func (s *Server) handleMe(w http.ResponseWriter, r *http.Request) {
 			"id":                 uid,
 			"slug":               userSlug,
 			"display_name":       displayName,
+			"role":               role,
 			"exam_date":          examDate.Format("2006-01-02"),
 			"days_until_exam":    daysUntil,
 			"daily_goal_minutes": dailyGoal,

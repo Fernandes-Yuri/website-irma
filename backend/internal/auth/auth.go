@@ -13,32 +13,28 @@ import (
 	"unicode"
 
 	"golang.org/x/crypto/argon2"
+	"golang.org/x/crypto/bcrypt"
 	"golang.org/x/text/runes"
 	"golang.org/x/text/transform"
 	"golang.org/x/text/unicode/norm"
 )
 
-const (
-	argonTime    uint32 = 2
-	argonMemory  uint32 = 32 * 1024 // 32 MiB (friendly for 1 GB RAM t4g.micro)
-	argonThreads uint8  = 1
-	argonKeyLen  uint32 = 32
-)
+const bcryptCost = 12
 
+// HashAccessCode hashes a password/access code using bcrypt (cost 12).
 func HashAccessCode(code string) (string, error) {
-	salt := make([]byte, 16)
-	if _, err := rand.Read(salt); err != nil {
+	b, err := bcrypt.GenerateFromPassword([]byte(code), bcryptCost)
+	if err != nil {
 		return "", err
 	}
-	hash := argon2.IDKey([]byte(code), salt, argonTime, argonMemory, argonThreads, argonKeyLen)
-	return fmt.Sprintf("argon2id$%d$%d$%d$%s$%s",
-		argonTime, argonMemory, argonThreads,
-		base64.RawStdEncoding.EncodeToString(salt),
-		base64.RawStdEncoding.EncodeToString(hash),
-	), nil
+	return string(b), nil
 }
 
+// VerifyAccessCode verifies bcrypt ($2a$/$2b$/$2y$) and legacy argon2id$ hashes.
 func VerifyAccessCode(code, encoded string) bool {
+	if strings.HasPrefix(encoded, "$2a$") || strings.HasPrefix(encoded, "$2b$") || strings.HasPrefix(encoded, "$2y$") {
+		return bcrypt.CompareHashAndPassword([]byte(encoded), []byte(code)) == nil
+	}
 	parts := strings.Split(encoded, "$")
 	if len(parts) != 6 || parts[0] != "argon2id" {
 		return false
@@ -74,7 +70,7 @@ func HashToken(plain string) string {
 	return hex.EncodeToString(sum[:])
 }
 
-// NormalizeSlug turns a display name or slug ("Maria Silva", "Irmã") into a clean lowercase slug ("maria-silva", "irma").
+// NormalizeSlug turns a display name or slug ("Ingrid", "Irmã") into a clean lowercase slug.
 func NormalizeSlug(raw string) string {
 	t := transform.Chain(norm.NFD, runes.Remove(runes.In(unicode.Mn)), norm.NFC)
 	cleaned, _, err := transform.String(t, strings.TrimSpace(strings.ToLower(raw)))

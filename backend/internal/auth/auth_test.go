@@ -1,6 +1,7 @@
 package auth
 
 import (
+	"strings"
 	"testing"
 	"time"
 )
@@ -9,6 +10,9 @@ func TestHashAndVerifyAccessCode(t *testing.T) {
 	hash, err := HashAccessCode("enfermeira2027")
 	if err != nil {
 		t.Fatalf("hash failed: %v", err)
+	}
+	if !strings.HasPrefix(hash, "$2a$") {
+		t.Fatalf("expected bcrypt hash prefix, got %q", hash[:8])
 	}
 	if !VerifyAccessCode("enfermeira2027", hash) {
 		t.Fatal("expected valid access code to verify")

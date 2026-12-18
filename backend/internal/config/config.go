@@ -31,7 +31,7 @@ func Load() (Config, error) {
 
 	originsEnv := strings.TrimSpace(os.Getenv("CORS_ORIGINS"))
 	if originsEnv == "" {
-		originsEnv = "https://website-irma-indol.vercel.app,http://localhost:3000,http://localhost:8000,http://127.0.0.1:8000"
+		originsEnv = "https://enfermeira.web.app,https://enfermeira.firebaseapp.com,https://enfermeira-sms-jandira.web.app,https://website-irma-indol.vercel.app,http://localhost:3000,http://localhost:8000,http://127.0.0.1:8000"
 	}
 	var origins []string
 	for _, o := range strings.Split(originsEnv, ",") {
