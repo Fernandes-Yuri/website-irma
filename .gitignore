@@ -26,7 +26,8 @@ Thumbs.db
 *.swp
 *.swo
 
-# Backend Go e segredos locais
+# Backend Go, Firebase cache e segredos locais
 .env
 *.env
+.firebase/
 backend/estudos-api*
