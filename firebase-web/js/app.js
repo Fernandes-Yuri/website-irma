@@ -300,6 +300,7 @@
     populateQuizTopicSelect();
     renderAttemptsHistory();
     rebuildFlashcardQueue();
+    Audio.setPlaylist(state.snapshot.audios || [], API.API_BASE);
     updateSyncPill();
   }
 
@@ -430,6 +431,11 @@
     const ficha = $('#ts-panel-ficha');
     $('#ts-pdf').hidden = !t.summary_md;
     $('#ts-pdf').onclick = () => StudyReports.topic(t);
+    const audioBtn = $('#ts-audio');
+    if (audioBtn) {
+      audioBtn.hidden = !Audio.hasTopicAudio(t.id);
+      audioBtn.onclick = () => { closeTopicSheet(); Audio.playByTopic(t.id); };
+    }
     $('#topic-sheet .sheet__body').scrollTop = 0;
     if (t.summary_md) {
       ficha.innerHTML = guide.sheet(t);

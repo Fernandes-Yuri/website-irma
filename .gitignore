@@ -32,3 +32,5 @@ Thumbs.db
 .firebase/
 backend/estudos-api*
 content/audios/out/
+__pycache__/
+*.pyc

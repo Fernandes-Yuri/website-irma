@@ -401,14 +401,9 @@
       <!-- ABA 5: PODCAST & EDITAIS -->
       <section class="panel-view" id="tab-recursos" hidden>
         <section class="card" style="margin-bottom:1rem;">
-          <p class="eyebrow">Áudio offline + tela de bloqueio</p>
-          <h2 style="margin:0 0 0.35rem;font-size:1.2rem;">Podcast: O edital em poucos minutos</h2>
-          <p class="muted small" style="margin:0 0 0.85rem;">Continue ouvindo mesmo navegando pelos tópicos ou com a tela do celular bloqueada.</p>
-
-          <div class="chips" id="voice-chips" style="margin-bottom:0.8rem;">
-            <button type="button" class="chip is-active" data-voice="francisca">Voz Francisca (~9 min)</button>
-            <button type="button" class="chip" data-voice="thalita">Voz Talita (~6 min)</button>
-          </div>
+          <p class="eyebrow">Áudio sob demanda + tela de bloqueio</p>
+          <h2 id="aud-now-title" style="margin:0 0 0.3rem;font-size:1.18rem;">Podcast de Revisão</h2>
+          <p id="aud-now-desc" class="muted small" style="margin:0 0 0.85rem;">Áudios hospedados no servidor para manter o app leve — continue ouvindo mesmo navegando ou com a tela bloqueada.</p>
 
           <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.75rem;">
             <button type="button" class="btn btn--outline btn--sm" id="aud-back">-15s</button>
@@ -420,7 +415,28 @@
             <span class="muted small" id="aud-time" style="margin-left:auto;">00:00 / --:--</span>
           </div>
           <input type="range" id="aud-seek" min="0" max="1000" value="0" style="width:100%;" aria-label="Posição do áudio">
-          <audio id="podcast-audio" preload="metadata" src="assets/audio_francisca.mp3"></audio>
+          <audio id="podcast-audio" preload="metadata"></audio>
+
+          <details id="aud-refs-box" style="margin-top:0.85rem;" hidden>
+            <summary style="cursor:pointer;font-weight:700;font-size:0.88rem;color:var(--primary);">Ver referências oficiais e roteiro deste episódio</summary>
+            <div id="aud-refs-body" style="margin-top:0.65rem;font-size:0.86rem;"></div>
+          </details>
+        </section>
+
+        <section class="card" style="margin-bottom:1rem;">
+          <div class="card__head">
+            <h3>Episódios disponíveis</h3>
+            <span class="muted small" id="aud-playlist-count">0 episódios</span>
+          </div>
+          <div class="chips-scroll" id="aud-disc-filter" style="margin-bottom:0.75rem;">
+            <button type="button" class="chip is-active" data-disc="">Todos</button>
+            <button type="button" class="chip" data-disc="CE">Enfermagem</button>
+            <button type="button" class="chip" data-disc="PS">Política de Saúde</button>
+            <button type="button" class="chip" data-disc="LP">Português</button>
+          </div>
+          <div id="aud-playlist" class="list-stack">
+            <p class="muted small" style="margin:0;">Carregando episódios…</p>
+          </div>
         </section>
 
         <div class="two-col">
@@ -559,6 +575,7 @@
 
       <div class="sheet__foot">
         <button type="button" class="btn btn--primary" id="ts-save" style="flex:1;">Salvar progresso</button>
+        <button type="button" class="btn btn--outline" id="ts-audio" hidden>Áudio</button>
         <button class="btn btn--outline" id="ts-pdf">Baixar PDF</button>
         <button type="button" class="btn btn--outline" id="ts-practice">Questões</button>
         <button type="button" class="btn btn--outline" id="ts-flashcards">Cards</button>

@@ -94,16 +94,16 @@ def main():
     aws_env.pop('AWS_PROFILE', None)
 
     manifest_b64 = base64.b64encode(json.dumps(manifest, ensure_ascii=False).encode('utf-8')).decode()
-    remote_cmd = f"""
+    remote_cmd = r"""
 set -eu
 install -d -m 755 -o root -g estudos /var/lib/estudos-irma/audios
-echo '{manifest_b64}' | base64 -d > /tmp/audio-manifest.json
+echo '__MANIFEST_B64__' | base64 -d > /tmp/audio-manifest.json
 
 python3 - << 'PY'
 import json, os, boto3
 from botocore.config import Config
 
-env = {{}}
+env = {}
 with open('/etc/estudos-irma/r2-backup.env') as f:
     for line in f:
         line = line.strip()
@@ -184,11 +184,11 @@ p = subprocess.run(['sudo', '-u', 'postgres', 'psql', '-d', 'estudos_irma', '-v'
                    input=sql, text=True, capture_output=True)
 if p.returncode != 0:
     raise SystemExit(p.stderr)
-print(f"Upserted {{len(episodes)}} audio_episodes in PostgreSQL.")
+print(f"Upserted {len(episodes)} audio_episodes in PostgreSQL.")
 PY
 
 rm -f /tmp/audio-manifest.json
-"""
+""".replace('__MANIFEST_B64__', manifest_b64)
 
     p = subprocess.run([
         aws_bin, 'ssm', 'send-command',
