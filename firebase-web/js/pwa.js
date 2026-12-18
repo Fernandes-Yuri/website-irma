@@ -122,17 +122,20 @@ window.StudyPWA = (() => {
       if (toast) toast.hidden = false;
     }
 
+    let applyingUpdate = false;
     if (applyBtn) {
       applyBtn.addEventListener('click', () => {
-        if (waitingWorker) waitingWorker.postMessage({ type: 'SKIP_WAITING' });
+        if (!waitingWorker) return;
+        applyingUpdate = true;
+        waitingWorker.postMessage({ type: 'SKIP_WAITING' });
         if (toast) toast.hidden = true;
       });
     }
 
-    let refreshing = false;
     navigator.serviceWorker.addEventListener('controllerchange', () => {
-      if (refreshing) return;
-      refreshing = true;
+      // First install and updates from other tabs must not interrupt a login or quiz.
+      if (!applyingUpdate) return;
+      applyingUpdate = false;
       window.location.reload();
     });
 
