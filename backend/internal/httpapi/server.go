@@ -21,6 +21,7 @@ import (
 type ctxKey string
 
 const (
+	ctxUserRole  ctxKey = "role"
 	ctxUserID    ctxKey = "user_id"
 	ctxSessionID ctxKey = "session_id"
 )
@@ -56,6 +57,8 @@ func (s *Server) routes() {
 	s.mux.HandleFunc("POST /v1/auth/session", s.handleLogin)
 
 	// Authenticated routes
+	s.mux.Handle("GET /v1/admin/overview", s.requireAuth(s.requireAdmin(http.HandlerFunc(s.handleAdminOverview))))
+	s.mux.Handle("PUT /v1/admin/students/{slug}/goal", s.requireAuth(s.requireAdmin(http.HandlerFunc(s.handleStudentGoal))))
 	s.mux.Handle("DELETE /v1/auth/session", s.requireAuth(http.HandlerFunc(s.handleLogout)))
 	s.mux.Handle("GET /v1/me", s.requireAuth(http.HandlerFunc(s.handleMe)))
 	s.mux.Handle("GET /v1/sync/bootstrap", s.requireAuth(http.HandlerFunc(s.handleSyncBootstrap)))
@@ -136,12 +139,12 @@ func (s *Server) requireAuth(next http.Handler) http.Handler {
 		}
 		tokenHash := auth.HashToken(token)
 
-		var sessionID, userID string
+		var sessionID, userID, role string
 		err := s.pool.QueryRow(r.Context(), `
-			SELECT id::text, user_id::text
-			FROM sessions
+			SELECT s.id::text, s.user_id::text, u.role
+			FROM sessions s JOIN users u ON u.id = s.user_id
 			WHERE token_hash = $1 AND expires_at > now()
-		`, tokenHash).Scan(&sessionID, &userID)
+		`, tokenHash).Scan(&sessionID, &userID, &role)
 		if errors.Is(err, pgx.ErrNoRows) {
 			s.writeError(w, http.StatusUnauthorized, "SESSION_EXPIRED", "Sessao invalida ou expirada. Entre novamente.")
 			return
@@ -156,6 +159,7 @@ func (s *Server) requireAuth(next http.Handler) http.Handler {
 		_, _ = s.pool.Exec(r.Context(), `UPDATE sessions SET last_seen_at = now() WHERE id = $1::uuid`, sessionID)
 
 		ctx := context.WithValue(r.Context(), ctxUserID, userID)
+		ctx = context.WithValue(ctx, ctxUserRole, role)
 		ctx = context.WithValue(ctx, ctxSessionID, sessionID)
 		next.ServeHTTP(w, r.WithContext(ctx))
 	})

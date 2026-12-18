@@ -413,15 +413,19 @@ func (s *Server) handleListQuizAttempts(w http.ResponseWriter, r *http.Request) 
 		}
 	}
 
+	offset, err := strconv.Atoi(r.URL.Query().Get("offset"))
+	if err != nil || offset < 0 {
+		offset = 0
+	}
 	rows, err := s.pool.Query(r.Context(), `
 		SELECT id::text, mode, discipline_filter, topic_id_filter,
 		       total_questions, correct_count, wrong_count, blank_count,
 		       score_pct::float8, duration_seconds, started_at, finished_at
 		FROM quiz_attempts
 		WHERE user_id = $1::uuid
-		ORDER BY finished_at DESC
-		LIMIT $2
-	`, uid, limit)
+		ORDER BY finished_at DESC, id DESC
+		LIMIT $2 OFFSET $3
+	`, uid, limit, offset)
 	if err != nil {
 		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao listar historico.")
 		return
@@ -489,7 +493,7 @@ func (s *Server) handleGetQuizAttempt(w http.ResponseWriter, r *http.Request) {
 	}
 
 	rows, err := s.pool.Query(r.Context(), `
-		SELECT a.question_id, q.discipline, q.topic_id, q.stem, q.options_json,
+		SELECT a.question_id, q.discipline, q.topic_id, q.context_text, q.stem, q.options_json,
 		       q.correct_index, q.explanation, q.legal_ref,
 		       a.selected_index, a.is_correct, a.time_spent_seconds
 		FROM quiz_answers a
@@ -506,15 +510,16 @@ func (s *Server) handleGetQuizAttempt(w http.ResponseWriter, r *http.Request) {
 	answers := make([]map[string]any, 0, total)
 	for rows.Next() {
 		var (
-			qid, d, tid, stem, expl, legalRef string
+			qid, d, tid, text, stem, expl, legalRef string
 			optsRaw                           json.RawMessage
 			correctIdx                        int
 			selectedIdx, timeSpent            *int
 			isCorrect                         bool
 		)
-		if err := rows.Scan(&qid, &d, &tid, &stem, &optsRaw, &correctIdx, &expl, &legalRef, &selectedIdx, &isCorrect, &timeSpent); err == nil {
+		if err := rows.Scan(&qid, &d, &tid, &text, &optsRaw, &correctIdx, &expl, &legalRef, &selectedIdx, &isCorrect, &timeSpent); err == nil {
 			answers = append(answers, map[string]any{
 				"question_id":        qid,
+				"context_text":       text,
 				"discipline":         d,
 				"topic_id":           tid,
 				"stem":               stem,
