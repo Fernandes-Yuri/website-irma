@@ -38,6 +38,7 @@ import sound_designer  # noqa: E402
 TOKENROUTER_URL = 'https://api.tokenrouter.com/v1/chat/completions'
 TOKENROUTER_MODELS = [
     'deepseek/deepseek-v4.1-flash-1214-free',
+    'deepseek/deepseek-v4.1-flash-1214-free',
     'deepseek/deepseek-v4.1-flash-1017-free',
 ]
 DEEPSEEK_URL = 'https://api.deepseek.com/v1/chat/completions'
@@ -311,12 +312,13 @@ def load_topic_and_evidence(topic_id: str, repo_root: str) -> tuple[dict, list[d
 
 
 # ================= HTTP LLM CALLER =================
-def call_openai_compat(url: str, api_key: str, model: str, messages: list[dict], temperature: float = 0.2, max_tokens: int = 3500) -> str:
+def call_openai_compat(url: str, api_key: str, model: str, messages: list[dict], temperature: float = 0.2, max_tokens: int = 12000) -> str:
     payload = {
         'model': model,
         'messages': messages,
         'temperature': temperature,
         'max_tokens': max_tokens,
+        'response_format': {'type': 'json_object'},
     }
     req = urllib.request.Request(
         url,
@@ -331,7 +333,13 @@ def call_openai_compat(url: str, api_key: str, model: str, messages: list[dict],
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             body = json.loads(r.read().decode('utf-8'))
-            return body['choices'][0]['message']['content']
+            ch = body['choices'][0]
+            msg = ch.get('message') or {}
+            content = msg.get('content')
+            if not content or not str(content).strip():
+                rlen = len(msg.get('reasoning_content') or msg.get('reasoning') or '')
+                raise RuntimeError(f"Conteudo vazio de {model} (finish_reason={ch.get('finish_reason')}, reasoning_chars={rlen})")
+            return str(content)
     except urllib.error.HTTPError as e:
         err = e.read().decode('utf-8', errors='replace')[:300]
         raise RuntimeError(f"LLM HTTP {e.code} ({model}): {err}")
@@ -360,12 +368,13 @@ Sua ouvinte se chama Ingrid e esta se preparando para Enfermeira do Sistema Muni
 REGRAS ABSOLUTAS ANTI-ALUCINACAO:
 1. Voce SO pode afirmar fatos, numeros, prazos, doses, leis, resolucoes, atribuicoes e conceitos que estejam EXPLICITAMENTE presentes no EVIDENCE_PACK fornecido.
 2. PROIBIDO inventar historias, casos clinicos ficticios, estatisticas, datas, artigos de lei ou nomes de normas que nao estejam no EVIDENCE_PACK.
+   PROIBIDO tambem usar palavras restritivas absolutas ("apenas", "somente", "unicamente", "exclusivamente") quando a evidencia apresentar apenas uma selecao ou exemplos e nao declarar literalmente exclusividade.
 3. Escreva em portugues brasileiro natural, acolhedor, tom de conversa clara de quem ensina uma amiga — sem pressao e sem culpa.
 4. O texto dos blocos sera lido diretamente por sintese de voz (AWS Polly Generative): NAO use markdown (**negrito**, #, listas com hifen), NAO use URLs, NAO use SSML, NAO use emojis. Use frases curtas, pontuacao clara e transicoes naturais de fala.
 5. Tamanho total somado dos blocos: entre 3.200 e 4.500 caracteres (aprox. 4 a 5 minutos de audio).
 6. Divida o roteiro em 4 ou 5 blocos com tipos exatos dentro de: "abertura", "conceito", "pegadinha", "fechamento".
    - Sempre comece com "abertura", tenha 1 ou 2 blocos "conceito", 1 bloco "pegadinha" (armadilhas da VUNESP) e termine com "fechamento" (resumo de fixacao).
-7. No campo "claims", liste TODAS as afirmacoes factuais/normativas feitas no roteiro, apontando o "evidence_id" exato (ex: "E2") e uma "exact_quote" COPIADA LITERALMENTE (substring fiel) daquela evidencia!
+7. No campo "claims", agrupe as principais afirmacoes factuais/normativas feitas no roteiro em 10 a 18 itens objetivos, cada um apontando o "evidence_id" exato (ex: "E2") e uma "exact_quote" COPIADA LITERALMENTE (substring fiel) daquela evidencia!
 
 Responda EXCLUSIVAMENTE com um JSON valido no formato:
 {
@@ -387,9 +396,14 @@ Responda EXCLUSIVAMENTE com um JSON valido no formato:
 }"""
 
 
-def run_builder(cfg: dict, topic: dict, evidence: list[dict], feedback: str = '') -> tuple[dict, str]:
+def run_builder(cfg: dict, topic: dict, evidence: list[dict], feedback: str = '', prev_draft: dict | None = None) -> tuple[dict, str]:
     ev_text = json.dumps(evidence, ensure_ascii=False, indent=2)
     user_msg = f"TOPICO ALVO: {topic['id']} - {topic['title']} (Disciplina: {topic['discipline']})\n\nEVIDENCE_PACK:\n{ev_text}"
+    if prev_draft and feedback:
+        user_msg += (
+            f"\n\nROTEIRO DA RODADA ANTERIOR (mantenha o que ja foi aprovado e faca apenas as correcoes cirurgicas abaixo):\n"
+            f"{json.dumps(prev_draft, ensure_ascii=False, indent=2)}"
+        )
     if feedback:
         user_msg += f"\n\nCORRECOES OBRIGATORIAS DA TENTATIVA ANTERIOR (corrija 100% destes pontos):\n{feedback}"
 
@@ -405,7 +419,7 @@ def run_builder(cfg: dict, topic: dict, evidence: list[dict], feedback: str = ''
                     {'role': 'user', 'content': user_msg},
                 ],
                 temperature=0.25,
-                max_tokens=4000,
+                max_tokens=16000,
             )
             return extract_json_object(raw), model
         except Exception as exc:
@@ -476,16 +490,22 @@ def validate_deterministic(draft: dict, evidence: list[dict]) -> list[str]:
             if not isinstance(c, dict):
                 errors.append(f'Claim {idx} malformada.')
                 continue
-            eid = str(c.get('evidence_id', '')).strip()
+            eid_raw = str(c.get('evidence_id', '')).strip().upper()
+            eid = f'E{eid_raw}' if eid_raw.isdigit() else eid_raw
             quote = str(c.get('exact_quote', '')).strip()
             if eid not in ev_map:
-                errors.append(f'Claim {idx} cita evidence_id inexistente: {eid}.')
+                errors.append(f'Claim {idx} cita evidence_id inexistente: {eid_raw}.')
+                continue
+            ev_txt = ev_map[eid]
+            # Aceita correspondencia literal direta (mesmo em citacoes curtas como "SS 105/2026")
+            if len(quote) >= 6 and quote.lower() in ev_txt.lower():
                 continue
             q_words = _norm_words(quote)
-            if len(q_words) < 3:
+            if len(q_words) < 2:
                 bad_quotes += 1
+                errors.append(f'Claim {idx} ({eid}) tem citacao curta demais ou nao encontrada: {quote!r}.')
                 continue
-            ev_words = _norm_words(ev_map[eid])
+            ev_words = _norm_words(ev_txt)
             overlap = len(q_words & ev_words) / max(1, len(q_words))
             if overlap < 0.65:
                 bad_quotes += 1
@@ -519,6 +539,8 @@ CRITERIO DE VEREDITO:
 - "NEEDS_REVISION": se houver 1 ou mais afirmacoes sem lastro, distorcoes ou exageros corrigiveis (liste exatamente o que corrigir).
 - "REJECTED": se o roteiro tiver alucinacao grave ou invencao grosseira.
 
+Seja objetivo no seu raciocinio interno (audite bloco a bloco de forma concisa, sem reescrever o roteiro inteiro no pensamento) para sempre concluir e devolver o JSON final.
+
 Responda EXCLUSIVAMENTE com um JSON valido:
 {
   "verdict": "APPROVED | NEEDS_REVISION | REJECTED",
@@ -545,7 +567,7 @@ def run_auditor(cfg: dict, topic: dict, evidence: list[dict], draft: dict) -> di
             {'role': 'user', 'content': payload_msg},
         ],
         temperature=0.0,
-        max_tokens=2000,
+        max_tokens=16384,
     )
     res = extract_json_object(raw)
     res['factual_score'] = int(res.get('factual_score', 0))
@@ -762,13 +784,13 @@ def process_topic(cfg: dict, topic_id: str, repo_root: str, dry_run: bool = Fals
     draft = None
     last_audit = {'verdict': 'REJECTED', 'factual_score': 0, 'hallucination_risk': 'HIGH', 'unsupported_claims': []}
 
-    for audit_round in range(1, 3):
-        # Loop de construcao + validacao deterministica gratis (ate 2 tentativas por rodada de auditoria)
+    for audit_round in range(1, 4):
+        # Loop de construcao + validacao deterministica gratis (ate 3 tentativas por rodada de auditoria)
         det_ok = False
-        for det_try in range(1, 3):
+        for det_try in range(1, 4):
             builder_attempts += 1
             print(f"=== [{topic_id}] Camada 1: Construtor FREE (tentativa {builder_attempts}) ===", flush=True)
-            draft, builder_model = run_builder(cfg, topic, evidence, feedback=feedback)
+            draft, builder_model = run_builder(cfg, topic, evidence, feedback=feedback, prev_draft=draft)
             det_errors = validate_deterministic(draft, evidence)
             if not det_errors:
                 det_ok = True
