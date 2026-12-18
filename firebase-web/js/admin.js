@@ -49,9 +49,30 @@ window.StudyAdmin = ({ $, esc, API, isAdmin }) => {
     sheet.hidden = false;
     body.textContent = 'Consultando indicadores…';
     try {
-      const { students, content_coverage: c, system } = await API.request('GET', '/v1/admin/overview');
+      const [ov, fac] = await Promise.all([
+        API.request('GET', '/v1/admin/overview'),
+        API.request('GET', '/v1/admin/audio-factory').catch(() => null),
+      ]);
+      const { students, content_coverage: c, system } = ov;
       if (current !== revision || !isAdmin()) return;
-      body.innerHTML = students.map(profile).join('') + `
+      const factoryHtml = fac ? `
+        <section class="card">
+          <h2>Fábrica Autônoma de Áudios</h2>
+          <p><strong>${fac.summary.episodes_active}</strong> ativos · <strong>${fac.summary.quarantined}</strong> em quarentena · Custo hoje: <strong>US$ ${Number(fac.summary.today_cost_usd || 0).toFixed(3)}</strong> (total US$ ${Number(fac.summary.total_cost_usd || 0).toFixed(3)})</p>
+          <h3>Episódios no catálogo (${(fac.episodes || []).length})</h3>
+          ${(fac.episodes || []).map(ep => `
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;padding:0.45rem 0;border-bottom:1px solid var(--border);">
+              <div style="min-width:0;">
+                <strong>${esc(ep.topic_id || ep.id)}</strong> · ${esc(ep.title)}<br>
+                <small class="muted">${esc(ep.voice)} · ${Math.round((ep.duration_seconds || 0)/60)}m · ${esc(ep.reviewed_by || '')}</small>
+              </div>
+              <button type="button" class="btn btn--outline btn--sm" data-toggle-audio="${esc(ep.id)}">${ep.active ? 'Ocultar' : 'Reativar'}</button>
+            </div>`).join('') || '<p class="muted">Nenhum episódio.</p>'}
+          ${(fac.runs || []).length ? `<details style="margin-top:0.6rem;"><summary>Últimas auditorias (${fac.runs.length})</summary>
+            ${fac.runs.map(r => `<p class="small"><b>${esc(r.topic_id)}</b> · ${esc(r.status)} · nota ${r.factual_score}/100 · risco ${esc(r.hallucination_risk)} · perfil ${esc(r.sound_profile || '-')} · US$ ${Number(r.estimated_cost_usd || 0).toFixed(3)}<br><span class="muted">${esc(r.audit_summary || r.error_message || '')}</span></p>`).join('')}
+          </details>` : ''}
+        </section>` : '';
+      body.innerHTML = students.map(profile).join('') + factoryHtml + `
         <section class="card"><h2>Cobertura do banco</h2>
         <p>${c.topics_with_sheet}/${c.topics_total} fichas · ${c.questions_total} questões · ${c.flashcards_total} cartões</p>
         ${['CE','LP','PS'].map(d => `<p><b>${d}</b> · ${c.questions_by_discipline[d]} questões · ${c.flashcards_by_discipline[d]} cartões</p>`).join('')}
@@ -62,6 +83,19 @@ window.StudyAdmin = ({ $, esc, API, isAdmin }) => {
     }
   }
 
+  body.addEventListener('click', async event => {
+    const btn = event.target.closest('[data-toggle-audio]');
+    if (!btn || !isAdmin()) return;
+    btn.disabled = true;
+    try {
+      const res = await API.request('POST', '/v1/admin/audios/' + encodeURIComponent(btn.dataset.toggleAudio) + '/toggle');
+      btn.textContent = res.active ? 'Ocultar' : 'Reativar';
+    } catch (err) {
+      alert(err.message);
+    } finally {
+      btn.disabled = false;
+    }
+  });
   body.addEventListener('submit', async event => {
     event.preventDefault();
     if (!isAdmin()) return;

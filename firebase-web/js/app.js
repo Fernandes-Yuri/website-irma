@@ -195,6 +195,7 @@
     $('#quiz-setup-wrap').hidden = false;
     $('#topic-sheet').hidden = true;
     $('#account-sheet').hidden = true;
+    $('#export-sheet').hidden = true;
     $('#view-login').hidden = false;
     $('#view-app').hidden = true;
     const errEl = $('#login-error');
@@ -286,6 +287,61 @@
   }));
   $('#acc-close').addEventListener('click', () => { $('#account-sheet').hidden = true; });
   $('#account-sheet').addEventListener('click', (e) => { if (e.target.id === 'account-sheet') $('#account-sheet').hidden = true; });
+
+  // Export PDF for AI (Gemini / ChatGPT) sheet
+  function openExportSheet() {
+    if (!state.snapshot) return;
+    $('#account-sheet').hidden = true;
+    const fb = $('#exp-feedback');
+    if (fb) fb.hidden = true;
+    const native = StudyReports.canNativeShare();
+    const lbl = $('#exp-dossier-lbl');
+    if (lbl) lbl.textContent = native ? 'Compartilhar Dossiê Completo (PDF)' : 'Baixar Dossiê Completo (PDF)';
+    const dlOnly = $('#exp-dossier-dl');
+    if (dlOnly) dlOnly.hidden = !native;
+    $('#export-sheet').hidden = false;
+  }
+  function showExportMsg(msg) {
+    const fb = $('#exp-feedback');
+    if (!fb) return;
+    fb.textContent = msg;
+    fb.hidden = false;
+  }
+  $$('[data-open-export]').forEach((b) => b.addEventListener('click', openExportSheet));
+  $('#exp-close').addEventListener('click', () => { $('#export-sheet').hidden = true; });
+  $('#export-sheet').addEventListener('click', (e) => { if (e.target.id === 'export-sheet') $('#export-sheet').hidden = true; });
+
+  $('#exp-dossier').addEventListener('click', async () => {
+    if (!state.snapshot) return;
+    const r = await StudyReports.dossier(state.snapshot, { preferShare: true });
+    if (!r.cancelled) showExportMsg(r.shared ? `Dossiê (${r.pages} págs.) pronto para enviar à IA!` : `Salvo: ${r.filename} (${r.pages} págs.)`);
+  });
+  $('#exp-dossier-dl').addEventListener('click', async () => {
+    if (!state.snapshot) return;
+    const r = await StudyReports.dossier(state.snapshot, { preferShare: false });
+    showExportMsg(`Baixado: ${r.filename} (${r.pages} págs.)`);
+  });
+  $('#exp-errors').addEventListener('click', async () => {
+    if (!state.snapshot) return;
+    const r = await StudyReports.errorsBook(state.snapshot, { preferShare: true });
+    if (!r.cancelled) showExportMsg(r.shared ? `Caderno de erros (${r.pages} págs.) compartilhado!` : `Salvo: ${r.filename} (${r.pages} págs.)`);
+  });
+  $('#exp-notes').addEventListener('click', async () => {
+    if (!state.snapshot) return;
+    const r = await StudyReports.notesBook(state.snapshot, { preferShare: true });
+    if (!r.cancelled) showExportMsg(r.shared ? `Anotações (${r.pages} págs.) compartilhadas!` : `Salvo: ${r.filename} (${r.pages} págs.)`);
+  });
+  $('#exp-copy-prompt').addEventListener('click', async () => {
+    if (!state.snapshot) return;
+    const prompt = StudyReports.buildAIPrompt(state.snapshot);
+    try {
+      await navigator.clipboard.writeText(prompt);
+      vibrate(10);
+      showExportMsg('Prompt copiado! Abra o Gemini ou ChatGPT, cole e anexe o PDF.');
+    } catch (_) {
+      window.prompt('Copie o prompt pronto abaixo:', prompt);
+    }
+  });
   $('#btn-force-sync').addEventListener('click', async () => {
     $('#account-sheet').hidden = true;
     await syncFromServer();
