@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b6b62">
+  <meta name="description" content="Plataforma pessoal de estudos para o concurso de Enfermeira SMS Jandira/SP (VUNESP 03/2026) com memória de progresso, simulados e flashcards.">
+  <title>Enfermeira SMS · Jandira/SP · Estudos</title>
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+</head>
+<body>
+
+  <!-- TELA DE LOGIN (SEM DADOS PESSOAIS: APENAS NOME + SENHA) -->
+  <section class="auth-screen" id="view-login">
+    <div class="auth-card">
+      <div class="auth-brand">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <div>
+          <strong>Enfermeira SMS · Jandira/SP</strong>
+          <small>Concurso 03/2026 · VUNESP · PJAN2603</small>
+        </div>
+      </div>
+
+      <h1>Entrar na sua memória de estudos</h1>
+      <p class="muted">Sem cadastro e sem dados pessoais: apenas seu nome e sua senha para salvar progresso dos 49 tópicos, anotações, simulados e flashcards entre celular e computador.</p>
+
+      <form id="login-form" class="form-stack" novalidate>
+        <label class="field">
+          <span>Nome ou ID</span>
+          <input type="text" id="login-name" name="name" autocomplete="username" placeholder="Ex.: Ingrid" required>
+        </label>
+        <label class="field">
+          <span>Senha</span>
+          <input type="password" id="login-pass" name="password" autocomplete="current-password" placeholder="Digite sua senha" required>
+        </label>
+        <p class="alert alert--error" id="login-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn--primary btn--lg btn--block" id="login-submit">Entrar</button>
+      </form>
+
+      <div class="auth-foot">
+        <span>Prova prevista: <strong>21/02/2027</strong> · 46 vagas</span>
+        <span>Conexão criptografada (HTTPS)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- APLICAÇÃO PRINCIPAL AUTENTICADA -->
+  <div class="app-shell" id="view-app" hidden>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a href="#painel" class="topbar__brand" data-tab-link="painel">
+          <span class="brand-mark brand-mark--sm" aria-hidden="true">+</span>
+          <span>
+            <strong>Enfermeira SMS</strong>
+            <small>Jandira/SP · 03/2026</small>
+          </span>
+        </a>
+
+        <nav class="tabs" aria-label="Navegação principal">
+          <button type="button" class="tab is-active" data-tab="painel">Painel</button>
+          <button type="button" class="tab" data-tab="conteudo">49 Tópicos</button>
+          <button type="button" class="tab" data-tab="simulado">Simulado</button>
+          <button type="button" class="tab" data-tab="flashcards">Flashcards</button>
+          <button type="button" class="tab" data-tab="recursos">Podcast &amp; Editais</button>
+        </nav>
+
+        <div class="topbar__user">
+          <span class="user-pill" id="user-pill">—</span>
+          <button type="button" class="btn btn--ghost btn--sm" id="btn-logout">Sair</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+
+      <!-- ABA 1: PAINEL -->
+      <section class="panel-view" id="tab-painel">
+        <div class="hero-banner">
+          <div>
+            <p class="eyebrow">Sua memória de estudo</p>
+            <h1 id="welcome-title">Olá!</h1>
+            <p class="hero-sub">Concurso 03/2026 · VUNESP · 46 vagas · Prova objetiva com 50 questões (15 LP + 10 PS + 25 CE). Inscrições até <strong>04/01/2027</strong>.</p>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-box__num" id="stat-days">—</span>
+            <span class="countdown-box__lbl">dias até a prova<br><small>21/02/2027</small></span>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span class="stat-card__label">Tópicos revisados/dominados</span>
+            <strong class="stat-card__value" id="stat-topics">0 / 49</strong>
+            <span class="stat-card__hint" id="stat-topics-sub">0 em andamento</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__label">Flashcards para hoje</span>
+            <strong class="stat-card__value" id="stat-fc-due">0</strong>
+            <button type="button" class="link-action" data-go-tab="flashcards">Revisar agora →</button>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__label">Sequência de estudo</span>
+            <strong class="stat-card__value" id="stat-streak">0 dias</strong>
+            <span class="stat-card__hint" id="stat-attempts">0 simulados salvos</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__label">Meta no simulado</span>
+            <strong class="stat-card__value">≥ 60%</strong>
+            <span class="stat-card__hint">30+ acertos de 50 questões</span>
+          </article>
+        </div>
+
+        <div class="two-col">
+          <section class="card">
+            <div class="card__head">
+              <h2>Aproveitamento por disciplina</h2>
+              <span class="muted small">Meta prática: 60%</span>
+            </div>
+            <div id="disc-bars" class="bars-list"></div>
+            <div class="quick-actions">
+              <button type="button" class="btn btn--primary" data-quick-quiz="estudo">Fazer simulado</button>
+              <button type="button" class="btn btn--accent" data-quick-quiz="erros">Refazer só as erradas</button>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card__head">
+              <h2>Onde focar primeiro</h2>
+              <span class="muted small">Menor aproveitamento</span>
+            </div>
+            <div id="weak-topics-list" class="weak-list">
+              <p class="muted">Responda seu primeiro simulado para o sistema mapear seus pontos fracos por tópico.</p>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ABA 2: 49 TÓPICOS + FICHAS + ANOTAÇÕES -->
+      <section class="panel-view" id="tab-conteudo" hidden>
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Edital · Anexo II</p>
+            <h2>49 Tópicos do Conteúdo Programático</h2>
+            <p class="muted">Clique em qualquer tópico para marcar seu avanço, salvar anotações pessoais ou praticar questões daquele assunto.</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="chips" id="topic-disc-filter">
+            <button type="button" class="chip is-active" data-disc="">Todas (49)</button>
+            <button type="button" class="chip" data-disc="LP">Português (9)</button>
+            <button type="button" class="chip" data-disc="PS">Política de Saúde (14)</button>
+            <button type="button" class="chip" data-disc="CE">Enfermagem (26)</button>
+          </div>
+          <div class="toolbar__right">
+            <select id="topic-status-filter" class="select-input" aria-label="Filtrar por status">
+              <option value="">Todos os status</option>
+              <option value="nao_iniciado">Não iniciado</option>
+              <option value="estudando">Estudando</option>
+              <option value="revisado">Revisado</option>
+              <option value="dominado">Dominado</option>
+            </select>
+            <input type="search" id="topic-search" class="search-input" placeholder="Buscar tópico…">
+          </div>
+        </div>
+
+        <div id="topics-list" class="topics-grid"></div>
+      </section>
+
+      <!-- ABA 3: SIMULADO CONECTADO -->
+      <section class="panel-view" id="tab-simulado" hidden>
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Treino inteligente</p>
+            <h2>Simulado Conectado</h2>
+            <p class="muted">Suas respostas ficam salvas na sua memória de estudos para gerar diagnóstico por tópico e o modo “Refazer só as erradas”.</p>
+          </div>
+        </div>
+
+        <!-- Setup do simulado -->
+        <div class="two-col" id="quiz-setup-wrap">
+          <section class="card">
+            <h3>Montar simulado</h3>
+
+            <div class="field">
+              <span>Modo</span>
+              <div class="chips" id="quiz-mode-chips">
+                <button type="button" class="chip is-active" data-mode="estudo">Estudo (corrige na hora)</button>
+                <button type="button" class="chip" data-mode="prova">Prova (cronômetro 3h)</button>
+                <button type="button" class="chip" data-mode="erros">Só as que errei</button>
+                <button type="button" class="chip" data-mode="ineditas">Só inéditas</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <span>Disciplina</span>
+              <div class="chips" id="quiz-disc-chips">
+                <button type="button" class="chip is-active" data-disc="todas">Todas</button>
+                <button type="button" class="chip" data-disc="LP">Português</button>
+                <button type="button" class="chip" data-disc="PS">Política de Saúde</button>
+                <button type="button" class="chip" data-disc="CE">Enfermagem</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <span>Tópico específico (opcional)</span>
+              <select id="quiz-topic-select" class="select-input select-input--full">
+                <option value="">Qualquer tópico da disciplina selecionada</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <span>Quantidade de questões</span>
+              <div class="chips" id="quiz-count-chips">
+                <button type="button" class="chip" data-count="10">10</button>
+                <button type="button" class="chip is-active" data-count="20">20</button>
+                <button type="button" class="chip" data-count="50">50</button>
+              </div>
+            </div>
+
+            <p class="alert alert--error" id="quiz-setup-error" hidden></p>
+            <button type="button" class="btn btn--primary btn--lg btn--block" id="btn-start-quiz">Iniciar simulado</button>
+          </section>
+
+          <section class="card">
+            <div class="card__head">
+              <h3>Histórico recente</h3>
+              <span class="muted small">Salvo no servidor</span>
+            </div>
+            <div id="attempts-history" class="history-list">
+              <p class="muted">Nenhum simulado salvo ainda.</p>
+            </div>
+          </section>
+        </div>
+
+        <!-- Execução do simulado -->
+        <section class="card" id="quiz-runner" hidden>
+          <div class="runner-bar">
+            <div class="runner-meta">
+              <span class="badge" id="q-disc-badge">—</span>
+              <span class="badge badge--soft" id="q-topic-badge">—</span>
+              <span>Questão <strong id="q-num">1</strong> de <strong id="q-total">20</strong></span>
+            </div>
+            <div class="runner-timer" id="q-timer">00:00</div>
+          </div>
+
+          <div class="progress-track"><div class="progress-fill" id="q-progress"></div></div>
+
+          <div class="q-context" id="q-context" hidden></div>
+          <h3 class="q-stem" id="q-stem"></h3>
+          <div class="q-options" id="q-options"></div>
+          <div class="q-feedback" id="q-feedback" hidden></div>
+
+          <div class="runner-actions">
+            <button type="button" class="btn btn--outline" id="btn-q-prev">← Anterior</button>
+            <button type="button" class="btn btn--outline" id="btn-q-next">Próxima →</button>
+            <button type="button" class="btn btn--primary" id="btn-q-finish">Finalizar e salvar</button>
+            <button type="button" class="btn btn--ghost" id="btn-q-cancel">Cancelar</button>
+          </div>
+
+          <div class="q-palette" id="q-palette"></div>
+        </section>
+
+        <!-- Resultado do simulado -->
+        <section class="card" id="quiz-result" hidden>
+          <div class="result-top">
+            <div class="score-circle" id="res-pct">0%</div>
+            <div>
+              <h3 id="res-title">Simulado salvo!</h3>
+              <p id="res-summary"></p>
+              <div class="quick-actions">
+                <button type="button" class="btn btn--accent" id="btn-retry-wrong" hidden>Refazer só as erradas</button>
+                <button type="button" class="btn btn--primary" id="btn-new-quiz">Montar outro simulado</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="two-col result-breakdowns">
+            <div>
+              <h4>Por disciplina</h4>
+              <div id="res-by-disc" class="bars-list"></div>
+            </div>
+            <div>
+              <h4>Por tópico</h4>
+              <div id="res-by-topic" class="bars-list"></div>
+            </div>
+          </div>
+
+          <details class="review-box" open>
+            <summary>Correção comentada</summary>
+            <div id="res-review-list" class="review-list"></div>
+          </details>
+        </section>
+      </section>
+
+      <!-- ABA 4: FLASHCARDS (SM-2) -->
+      <section class="panel-view" id="tab-flashcards" hidden>
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Revisão espaçada (SM-2)</p>
+            <h2>Flashcards de Memorização</h2>
+            <p class="muted">Revele a resposta e avalie honestamente: o sistema agenda automaticamente quando você deve rever cada cartão.</p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="chips" id="fc-disc-filter">
+            <button type="button" class="chip is-active" data-disc="">Todas</button>
+            <button type="button" class="chip" data-disc="LP">Português</button>
+            <button type="button" class="chip" data-disc="PS">Política de Saúde</button>
+            <button type="button" class="chip" data-disc="CE">Enfermagem</button>
+          </div>
+          <span class="muted small" id="fc-counter">0 pendentes</span>
+        </div>
+
+        <div class="card fc-stage" id="fc-stage">
+          <p class="muted">Carregando flashcards…</p>
+        </div>
+      </section>
+
+      <!-- ABA 5: PODCAST & EDITAIS -->
+      <section class="panel-view" id="tab-recursos" hidden>
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Materiais de apoio</p>
+            <h2>Podcast do Edital &amp; Documentos Oficiais</h2>
+          </div>
+        </div>
+
+        <section class="card podcast-card">
+          <div class="card__head">
+            <div>
+              <p class="eyebrow">Áudio de revisão</p>
+              <h3>O edital inteiro em poucos minutos</h3>
+            </div>
+            <div class="chips" id="voice-chips">
+              <button type="button" class="chip is-active" data-src="assets/audio_francisca.mp3">Voz Francisca</button>
+              <button type="button" class="chip" data-src="assets/audio_thalita.mp3">Voz Talita</button>
+            </div>
+          </div>
+          <audio id="podcast-audio" controls preload="metadata" src="assets/audio_francisca.mp3" style="width:100%;margin-top:0.75rem;"></audio>
+          <div class="podcast-speeds">
+            <span class="muted small">Velocidade:</span>
+            <button type="button" class="chip is-active" data-rate="1">1×</button>
+            <button type="button" class="chip" data-rate="1.25">1,25×</button>
+            <button type="button" class="chip" data-rate="1.5">1,5×</button>
+            <button type="button" class="chip" data-rate="1.75">1,75×</button>
+          </div>
+        </section>
+
+        <div class="two-col" style="margin-top:1.25rem;">
+          <section class="card">
+            <h3>Editais em PDF</h3>
+            <div class="links-stack">
+              <a class="doc-link" href="pdfs/Edital_03_2026_VUNESP.pdf" target="_blank" rel="noopener noreferrer">
+                <strong>Edital 03/2026 — Concurso Vigente (VUNESP)</strong>
+                <small>PDF · 85 páginas · abrir em nova aba</small>
+              </a>
+              <a class="doc-link" href="pdfs/Edital_001_2023.pdf" target="_blank" rel="noopener noreferrer">
+                <strong>Edital 001/2023 — Prova Anterior (INDEPAC)</strong>
+                <small>PDF · 70 páginas · abrir em nova aba</small>
+              </a>
+            </div>
+          </section>
+
+          <section class="card">
+            <h3>Canais oficiais</h3>
+            <div class="links-stack">
+              <a class="doc-link" href="https://www.vunesp.com.br/PJAN2603" target="_blank" rel="noopener noreferrer">
+                <strong>Página do concurso na VUNESP (PJAN2603)</strong>
+                <small>Inscrições (até 04/01/2027), avisos e retificações</small>
+              </a>
+              <a class="doc-link" href="https://portal.jandira.sp.gov.br/" target="_blank" rel="noopener noreferrer">
+                <strong>Portal da Prefeitura de Jandira/SP</strong>
+                <small>Jornal Oficial e publicações municipais</small>
+              </a>
+            </div>
+          </section>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- MODAL DE FICHA DO TÓPICO + ANOTAÇÕES -->
+  <div class="modal-backdrop" id="topic-modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="tm-title">
+      <div class="modal__head">
+        <div>
+          <span class="badge" id="tm-id">—</span>
+          <h2 id="tm-title">Tópico</h2>
+        </div>
+        <button type="button" class="btn btn--ghost btn--sm" id="tm-close" aria-label="Fechar">✕</button>
+      </div>
+
+      <div class="modal__body">
+        <div id="tm-sheet-content" class="sheet-box"></div>
+
+        <form id="tm-progress-form" class="form-stack">
+          <div class="two-col-tight">
+            <label class="field">
+              <span>Status de estudo</span>
+              <select id="tm-status" class="select-input select-input--full">
+                <option value="nao_iniciado">Não iniciado</option>
+                <option value="estudando">Estudando</option>
+                <option value="revisado">Revisado</option>
+                <option value="dominado">Dominado</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Confiança (1 a 5)</span>
+              <select id="tm-confidence" class="select-input select-input--full">
+                <option value="">Sem nota</option>
+                <option value="1">1 — Preciso revisar bastante</option>
+                <option value="2">2 — Ainda insegura</option>
+                <option value="3">3 — Razoável</option>
+                <option value="4">4 — Segura</option>
+                <option value="5">5 — Dominado</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Suas anotações neste tópico</span>
+            <textarea id="tm-notes" rows="4" placeholder="Anote macetes, artigos de lei, prazos ou dúvidas…"></textarea>
+          </label>
+
+          <div class="minutes-row">
+            <span class="muted small">Tempo acumulado: <strong id="tm-minutes">0 min</strong></span>
+            <div class="chips" id="tm-add-mins">
+              <button type="button" class="chip" data-add="15">+15 min</button>
+              <button type="button" class="chip" data-add="30">+30 min</button>
+            </div>
+          </div>
+
+          <p class="alert alert--ok" id="tm-saved-msg" hidden>Salvo na sua memória de estudos!</p>
+
+          <div class="modal__actions">
+            <button type="submit" class="btn btn--primary" id="tm-save">Salvar progresso</button>
+            <button type="button" class="btn btn--outline" id="tm-practice">Treinar questões deste tópico</button>
+            <button type="button" class="btn btn--outline" id="tm-flashcards">Flashcards</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

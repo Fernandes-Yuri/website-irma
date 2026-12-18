@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "enfermeira-sms-jandira"
+  },
+  "targets": {
+    "enfermeira-sms-jandira": {
+      "hosting": {
+        "enfermeira": [
+          "enfermeira"
+        ]
+      }
+    }
+  }
+}

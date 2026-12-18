@@ -1,0 +1,15 @@
+{
+  "name": "Enfermeira SMS · Memória de Estudos",
+  "short_name": "Enfermeira SMS",
+  "description": "Plataforma de estudos para o concurso de Enfermeira SMS Jandira/SP (03/2026 · VUNESP) com progresso, simulados e flashcards.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f9f9",
+  "theme_color": "#0b6b62",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
