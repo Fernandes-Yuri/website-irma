@@ -79,7 +79,7 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 			COALESCE(tp.study_minutes, 0) AS study_minutes,
 			tp.last_studied_at,
 			tp.next_review_at,
-			(SELECT COUNT(*) FROM questions q WHERE q.topic_id = t.id AND q.active = true),
+			(SELECT COUNT(*) FROM questions q WHERE q.topic_id = t.id AND q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')),
 			(SELECT COUNT(*) FROM flashcards f WHERE f.topic_id = t.id AND f.active = true),
 			COALESCE(qa.answered, 0),
 			COALESCE(qa.correct, 0)
@@ -101,6 +101,7 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao sincronizar topicos.")
 		return
 	}
+	withSheet := 0
 	for tRows.Next() {
 		var (
 			id, d, title, summaryMD, status, notes   string
@@ -116,6 +117,9 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 			&status, &confidence, &notes, &studyMin, &lastStudied, &nextReview,
 			&qCnt, &fcCnt, &answeredCnt, &correctCnt,
 		); err == nil {
+			if summaryMD != "" {
+				withSheet++
+			}
 			if status == "revisado" || status == "dominado" {
 				topicsDone++
 			} else if status == "estudando" {
@@ -170,7 +174,7 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 		       l.is_correct
 		FROM questions q
 		LEFT JOIN latest l ON l.question_id = q.id
-		WHERE q.active = true
+		WHERE q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')
 		ORDER BY q.discipline, q.id
 	`, uid)
 	if err == nil {
@@ -364,6 +368,7 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 		},
 		"summary": map[string]any{
 			"topics_total":           len(topics),
+			"topics_with_sheet":      withSheet,
 			"topics_completed":       topicsDone,
 			"topics_in_progress":     topicsInProgress,
 			"flashcards_due_today":   dueToday,

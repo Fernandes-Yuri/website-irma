@@ -13,6 +13,7 @@ import (
 )
 
 type generateQuizRequest struct {
+	Source     string `json:"source"`
 	Count      int    `json:"count"`
 	Discipline string `json:"discipline"`
 	TopicID    string `json:"topic_id"`
@@ -46,8 +47,18 @@ func (s *Server) handleGenerateQuiz(w http.ResponseWriter, r *http.Request) {
 		rows pgx.Rows
 		err  error
 	)
-	switch mode {
-	case "erros":
+	closed := req.Source == "simulado_fechado_1" || req.Source == "simulado_fechado_2"
+	if closed {
+		mode, req.Count = "prova", 50
+	}
+	switch {
+	case closed:
+		rows, err = s.pool.Query(r.Context(), `
+			SELECT id, discipline, topic_id, difficulty, source, context_text, stem,
+			       options_json, correct_index, explanation, legal_ref
+			FROM questions WHERE active AND source = $1 ORDER BY id
+		`, req.Source)
+	case mode == "erros":
 		// Questions whose MOST RECENT answer by this user was wrong
 		rows, err = s.pool.Query(r.Context(), `
 			WITH latest AS (
@@ -60,19 +71,21 @@ func (s *Server) handleGenerateQuiz(w http.ResponseWriter, r *http.Request) {
 			       q.stem, q.options_json, q.correct_index, q.explanation, q.legal_ref
 			FROM questions q
 			JOIN latest l ON l.question_id = q.id
-			WHERE q.active = true
+			WHERE q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')
+			  AND ($5 = '' OR q.source = $5)
 			  AND l.is_correct = false
 			  AND ($2 = '' OR q.discipline = $2)
 			  AND ($3 = '' OR q.topic_id = $3)
 			ORDER BY random()
 			LIMIT $4
-		`, uid, disc, topicID, req.Count)
-	case "ineditas":
+		`, uid, disc, topicID, req.Count, req.Source)
+	case mode == "ineditas":
 		rows, err = s.pool.Query(r.Context(), `
 			SELECT q.id, q.discipline, q.topic_id, q.difficulty, q.source, q.context_text,
 			       q.stem, q.options_json, q.correct_index, q.explanation, q.legal_ref
 			FROM questions q
-			WHERE q.active = true
+			WHERE q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')
+			  AND ($5 = '' OR q.source = $5)
 			  AND ($2 = '' OR q.discipline = $2)
 			  AND ($3 = '' OR q.topic_id = $3)
 			  AND NOT EXISTS (
@@ -81,7 +94,7 @@ func (s *Server) handleGenerateQuiz(w http.ResponseWriter, r *http.Request) {
 			  )
 			ORDER BY random()
 			LIMIT $4
-		`, uid, disc, topicID, req.Count)
+		`, uid, disc, topicID, req.Count, req.Source)
 	default:
 		// Prioritize unseen or previously missed questions first, then random
 		rows, err = s.pool.Query(r.Context(), `
@@ -97,7 +110,8 @@ func (s *Server) handleGenerateQuiz(w http.ResponseWriter, r *http.Request) {
 			       q.stem, q.options_json, q.correct_index, q.explanation, q.legal_ref
 			FROM questions q
 			LEFT JOIN stats st ON st.question_id = q.id
-			WHERE q.active = true
+			WHERE q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')
+			  AND ($5 = '' OR q.source = $5)
 			  AND ($2 = '' OR q.discipline = $2)
 			  AND ($3 = '' OR q.topic_id = $3)
 			ORDER BY
@@ -108,7 +122,7 @@ func (s *Server) handleGenerateQuiz(w http.ResponseWriter, r *http.Request) {
 				END,
 				random()
 			LIMIT $4
-		`, uid, disc, topicID, req.Count)
+		`, uid, disc, topicID, req.Count, req.Source)
 	}
 	if err != nil {
 		s.logger.Error("generate_quiz_error", "err", err)
@@ -143,6 +157,14 @@ func (s *Server) handleGenerateQuiz(w http.ResponseWriter, r *http.Request) {
 		})
 	}
 
+	if rows.Err() != nil {
+		s.writeError(w, 500, "INTERNAL_ERROR", "Falha ao carregar as questões.")
+		return
+	}
+	if closed && len(questions) != 50 {
+		s.writeError(w, 503, "EXAM_INCOMPLETE", "Caderno fechado indisponível.")
+		return
+	}
 	s.writeJSON(w, http.StatusOK, map[string]any{
 		"requested": req.Count,
 		"returned":  len(questions),

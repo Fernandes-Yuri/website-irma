@@ -26,7 +26,7 @@ func (s *Server) handleListTopics(w http.ResponseWriter, r *http.Request) {
 			COALESCE(tp.study_minutes, 0) AS study_minutes,
 			tp.last_studied_at,
 			tp.next_review_at,
-			(SELECT COUNT(*) FROM questions q WHERE q.topic_id = t.id AND q.active = true) AS questions_count,
+			(SELECT COUNT(*) FROM questions q WHERE q.topic_id = t.id AND q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')) AS questions_count,
 			(SELECT COUNT(*) FROM flashcards f WHERE f.topic_id = t.id AND f.active = true) AS flashcards_count,
 			COALESCE(qa.answered, 0) AS answered_count,
 			COALESCE(qa.correct, 0) AS correct_count
@@ -129,7 +129,7 @@ func (s *Server) handleGetTopic(w http.ResponseWriter, r *http.Request) {
 			COALESCE(tp.study_minutes, 0),
 			tp.last_studied_at,
 			tp.next_review_at,
-			(SELECT COUNT(*) FROM questions q WHERE q.topic_id = t.id AND q.active = true),
+			(SELECT COUNT(*) FROM questions q WHERE q.topic_id = t.id AND q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')),
 			(SELECT COUNT(*) FROM flashcards f WHERE f.topic_id = t.id AND f.active = true)
 		FROM topics t
 		LEFT JOIN topic_progress tp ON tp.topic_id = t.id AND tp.user_id = $1::uuid
