@@ -1,0 +1,106 @@
+[
+  {
+    "id": "FC-CE-01-01",
+    "topic_id": "CE-01",
+    "front": "Quais são as 5 etapas do Processo de Enfermagem segundo a Resolução COFEN nº 736/2024?",
+    "back": "1) Avaliação de Enfermagem (coleta de dados); 2) Diagnóstico; 3) Planejamento; 4) Implementação; 5) Evolução de Enfermagem (resultados alcançados).",
+    "hint": "Revogou a COFEN 358/2009: trocou Histórico por Avaliação e Avaliação final por Evolução.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-14-01",
+    "topic_id": "CE-14",
+    "front": "Qual a faixa de temperatura da Rede de Frio para conservação de vacinas na sala de vacinação?",
+    "back": "+2 °C a +8 °C (idealmente mantendo próxima a +5 °C), com registro diário mínimo de abertura e fechamento.",
+    "hint": "Não congelar vacinas adsorvidas em alumínio.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-14-02",
+    "topic_id": "CE-14",
+    "front": "Quando se deve notificar um ESAVI (Evento Supostamente Atribuível à Vacinação ou Imunização)?",
+    "back": "Diante de qualquer suspeita, sem aguardar confirmação diagnóstica ou laboratorial; casos graves/óbitos exigem notificação imediata (em até 24h).",
+    "hint": "Enfermeiro pode e deve notificar.",
+    "order_index": 2
+  },
+  {
+    "id": "FC-CE-13-01",
+    "topic_id": "CE-13",
+    "front": "Via, local e momento preferencial da vacina BCG no Calendário Nacional?",
+    "back": "Via intradérmica (ID), inserção inferior do músculo deltoide direito, preferencialmente ao nascer (dose única).",
+    "hint": "Dose de 0,1 mL (ou 0,05 mL conforme fabricante/norma vigente).",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-04-01",
+    "topic_id": "CE-04",
+    "front": "Na RCP em adulto (suporte básico), qual a relação compressão/ventilação e a frequência recomendada?",
+    "back": "30 compressões para 2 ventilações, na frequência de 100 a 120 compressões por minuto e profundidade de 5 a 6 cm.",
+    "hint": "Permitir retorno total do tórax.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-10-01",
+    "topic_id": "CE-10",
+    "front": "Pela Regra dos Nove no adulto queimado, qual o percentual de cada segmento corporal?",
+    "back": "Cabeça/pescoço: 9% | Cada membro superior: 9% | Tronco anterior: 18% | Tronco posterior: 18% | Cada membro inferior: 18% | Períneo/genitália: 1%.",
+    "hint": "Total = 100%.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-09-01",
+    "topic_id": "CE-09",
+    "front": "Quais são os pontos de corte diagnósticos de HAS em consultório e de Diabetes Mellitus (HbA1c e glicemia de jejum)?",
+    "back": "HAS: PA >= 140/90 mmHg em medidas repetidas. DM: glicemia de jejum >= 126 mg/dL, HbA1c >= 6,5% ou TOTG 2h >= 200 mg/dL.",
+    "hint": "Pré-diabetes: HbA1c 5,7% a 6,4%.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-18-01",
+    "topic_id": "CE-18",
+    "front": "Cite 3 atividades privativas do Enfermeiro segundo a Lei nº 7.498/1986.",
+    "back": "Consulta de enfermagem; prescrição da assistência de enfermagem; cuidados diretos de enfermagem a pacientes graves com risco de vida; direção do órgão de enfermagem.",
+    "hint": "Art. 11, inciso I da Lei 7.498/1986.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-19-01",
+    "topic_id": "CE-19",
+    "front": "Quais são os 5 momentos para higienização das mãos segundo a OMS?",
+    "back": "1) Antes do contato com o paciente; 2) Antes de procedimento asséptico; 3) Após risco de exposição a fluidos; 4) Após contato com o paciente; 5) Após contato com áreas próximas ao paciente.",
+    "hint": "2 antes, 3 depois.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-PS-03-01",
+    "topic_id": "PS-03",
+    "front": "Qual a diferença entre Conferência de Saúde e Conselho de Saúde na Lei nº 8.142/1990?",
+    "back": "Conferência: reúne-se a cada 4 anos para avaliar a situação e propor diretrizes. Conselho: caráter permanente e deliberativo, atua na formulação de estratégias e controle da execução, com representação paritária (50% usuários).",
+    "hint": "50% usuários, 25% trabalhadores, 25% gestores/prestadores.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-PS-04-01",
+    "topic_id": "PS-04",
+    "front": "Quais são as 4 Portas de Entrada do SUS segundo o Decreto nº 7.508/2011?",
+    "back": "1) Atenção Primária; 2) Atenção de Urgência e Emergência; 3) Atenção Psicossocial; 4) Serviços Especiais de Acesso Aberto.",
+    "hint": "Acesso universal e ordenado pela Atenção Primária.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-LP-09-01",
+    "topic_id": "LP-09",
+    "front": "Cite 4 casos em que a crase é PROIBIDA pela norma-padrão.",
+    "back": "Antes de verbo; antes de palavra masculina; antes de pronome pessoal (ela, você, mim); entre palavras repetidas (frente a frente, dia a dia); 'a' no singular antes de plural.",
+    "hint": "Troque o termo feminino por masculino: se virar 'ao', há crase.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-LP-06-01",
+    "topic_id": "LP-06",
+    "front": "Como funciona a concordância dos verbos HAVER (sentido de existir) e FAZER (tempo decorrido)?",
+    "back": "São impessoais (sem sujeito): ficam sempre na 3ª pessoa do singular ('Havia muitos pacientes'; 'Faz dois anos'). Já o verbo EXISTIR concorda normalmente ('Existiam muitos pacientes').",
+    "hint": "Pegadinha clássica da VUNESP!",
+    "order_index": 1
+  }
+]

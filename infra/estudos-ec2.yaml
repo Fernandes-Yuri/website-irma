@@ -1,0 +1,221 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  EC2 t4g.micro (1 GB RAM, ARM64) com PostgreSQL 16 local (127.0.0.1), Caddy HTTPS
+  e acesso administrativo via AWS SSM Session Manager para o projeto de estudos
+  Enfermeira SMS Jandira/SP.
+
+Parameters:
+  VpcId:
+    Type: AWS::EC2::VPC::Id
+    Description: VPC onde a instancia sera criada
+  SubnetId:
+    Type: AWS::EC2::Subnet::Id
+    Description: Subnet publica para a instancia EC2
+  KeyName:
+    Type: AWS::EC2::KeyPair::KeyName
+    Description: Key pair de reserva (porta 22 permanece fechada no Security Group)
+  InstanceType:
+    Type: String
+    Default: t4g.micro
+    AllowedValues:
+      - t4g.micro
+      - t4g.small
+    Description: Tipo da instancia ARM64 (t4g.micro = 2 vCPU, 1 GB RAM)
+  UbuntuArm64Ami:
+    Type: AWS::SSM::Parameter::Value<AWS::EC2::Image::Id>
+    Default: /aws/service/canonical/ubuntu/server/24.04/stable/current/arm64/hvm/ebs-gp3/ami-id
+    Description: AMI oficial Ubuntu 24.04 LTS ARM64 mais recente
+
+Resources:
+  Ec2Role:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: estudos-irma-ec2-ssm-role
+      Description: Role minima para gerenciamento da EC2 estudos-irma via AWS SSM
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: ec2.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore
+      Tags:
+        - Key: Project
+          Value: estudos-irma
+
+  Ec2InstanceProfile:
+    Type: AWS::IAM::InstanceProfile
+    Properties:
+      InstanceProfileName: estudos-irma-ec2-ssm-profile
+      Roles:
+        - !Ref Ec2Role
+
+  Ec2SecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupName: estudos-irma-sg
+      GroupDescription: Apenas HTTP/HTTPS para API e ACME - portas 22 e 5432 fechadas
+      VpcId: !Ref VpcId
+      SecurityGroupIngress:
+        - IpProtocol: tcp
+          FromPort: 80
+          ToPort: 80
+          CidrIp: 0.0.0.0/0
+          Description: HTTP para desafio ACME e redirect para HTTPS
+        - IpProtocol: tcp
+          FromPort: 443
+          ToPort: 443
+          CidrIp: 0.0.0.0/0
+          Description: HTTPS para API do guia de estudos
+      SecurityGroupEgress:
+        - IpProtocol: -1
+          CidrIp: 0.0.0.0/0
+          Description: Egress padrao para atualizacoes, SSM e ACME
+      Tags:
+        - Key: Name
+          Value: estudos-irma-sg
+        - Key: Project
+          Value: estudos-irma
+
+  Ec2Instance:
+    Type: AWS::EC2::Instance
+    Properties:
+      InstanceType: !Ref InstanceType
+      ImageId: !Ref UbuntuArm64Ami
+      KeyName: !Ref KeyName
+      IamInstanceProfile: !Ref Ec2InstanceProfile
+      SubnetId: !Ref SubnetId
+      SecurityGroupIds:
+        - !Ref Ec2SecurityGroup
+      MetadataOptions:
+        HttpEndpoint: enabled
+        HttpTokens: required
+        HttpPutResponseHopLimit: 1
+      BlockDeviceMappings:
+        - DeviceName: /dev/sda1
+          Ebs:
+            VolumeType: gp3
+            VolumeSize: 12
+            Encrypted: true
+            DeleteOnTermination: true
+      Tags:
+        - Key: Name
+          Value: estudos-irma-db-api
+        - Key: Project
+          Value: estudos-irma
+      UserData:
+        Fn::Base64: !Sub |
+          #!/bin/bash
+          set -euo pipefail
+          export DEBIAN_FRONTEND=noninteractive
+
+          # 1. Swap de 1 GB para estabilidade em instancia de 1 GB RAM
+          if [ ! -f /swapfile ]; then
+            fallocate -l 1G /swapfile
+            chmod 600 /swapfile
+            mkswap /swapfile
+            swapon /swapfile
+            echo '/swapfile none swap sw 0 0' >> /etc/fstab
+            echo 'vm.swappiness=10' > /etc/sysctl.d/99-estudos-swap.conf
+            sysctl -p /etc/sysctl.d/99-estudos-swap.conf
+          fi
+
+          # 2. Pacotes base: PostgreSQL 16, Caddy (HTTPS automatico), Python venv
+          apt-get update
+          apt-get install -y --no-install-recommends \
+            postgresql postgresql-contrib \
+            caddy \
+            python3-venv python3-pip \
+            unattended-upgrades curl jq
+
+          # 3. Garante agente SSM ativo
+          systemctl enable --now snap.amazon-ssm-agent.amazon-ssm-agent.service || true
+
+          # 4. Tuning conservador do PostgreSQL 16 para 1 GB RAM (somente localhost)
+          PG_CONF_DIR=$(find /etc/postgresql -maxdepth 2 -type d -name main | head -n 1)
+          cat > "$PG_CONF_DIR/conf.d/99-estudos-1gb.conf" << 'PGCONF'
+          listen_addresses = 'localhost'
+          port = 5432
+          max_connections = 30
+          shared_buffers = 128MB
+          effective_cache_size = 384MB
+          work_mem = 4MB
+          maintenance_work_mem = 32MB
+          wal_buffers = 4MB
+          random_page_cost = 1.1
+          PGCONF
+
+          systemctl enable --now postgresql
+          systemctl restart postgresql
+
+          # 5. Cria banco e usuario com senha aleatoria forte (somente local, chmod 600)
+          install -d -m 700 /etc/estudos-irma
+          if [ ! -f /etc/estudos-irma/db.env ]; then
+            DB_PASS=$(openssl rand -hex 24)
+            cat > /etc/estudos-irma/db.env << DBENV
+          PGHOST=127.0.0.1
+          PGPORT=5432
+          PGDATABASE=estudos_irma
+          PGUSER=estudos_app
+          PGPASSWORD=$DB_PASS
+          DATABASE_URL=postgresql://estudos_app:$DB_PASS@127.0.0.1:5432/estudos_irma
+          DBENV
+            chmod 600 /etc/estudos-irma/db.env
+
+            sudo -u postgres psql -v ON_ERROR_STOP=1 << SQL
+          DO \$\$
+          BEGIN
+            IF NOT EXISTS (SELECT FROM pg_catalog.pg_roles WHERE rolname = 'estudos_app') THEN
+              CREATE ROLE estudos_app LOGIN PASSWORD '$DB_PASS';
+            END IF;
+          END
+          \$\$;
+          SQL
+            sudo -u postgres psql -tc "SELECT 1 FROM pg_database WHERE datname = 'estudos_irma'" | grep -q 1 \
+              || sudo -u postgres createdb -O estudos_app estudos_irma
+          fi
+
+          # 6. Backup diario local do PostgreSQL (retencao 7 dias)
+          install -d -m 700 /var/backups/estudos-irma
+          cat > /etc/cron.daily/backup-estudos-irma-db << 'CRON'
+          #!/bin/bash
+          set -euo pipefail
+          TS=$(date +%Y%m%d-%H%M%S)
+          sudo -u postgres pg_dump -Fc estudos_irma > "/var/backups/estudos-irma/estudos_irma-$TS.dump"
+          chmod 600 "/var/backups/estudos-irma/estudos_irma-$TS.dump"
+          find /var/backups/estudos-irma -type f -name '*.dump' -mtime +7 -delete
+          CRON
+          chmod 700 /etc/cron.daily/backup-estudos-irma-db
+
+          # 7. Diretorio para futura API leve
+          install -d -m 755 /opt/estudos-irma
+
+          # 8. Sinaliza bootstrap concluido
+          touch /var/lib/cloud/instance/estudos-bootstrap-ok
+
+  Ec2Eip:
+    Type: AWS::EC2::EIP
+    Properties:
+      Domain: vpc
+      InstanceId: !Ref Ec2Instance
+      Tags:
+        - Key: Name
+          Value: estudos-irma-eip
+        - Key: Project
+          Value: estudos-irma
+
+Outputs:
+  InstanceId:
+    Description: ID da instancia EC2 (usar com AWS SSM)
+    Value: !Ref Ec2Instance
+  PublicIp:
+    Description: IP publico fixo (Elastic IP) da instancia
+    Value: !Ref Ec2Eip
+  SecurityGroupId:
+    Description: ID do Security Group (somente portas 80 e 443 abertas)
+    Value: !Ref Ec2SecurityGroup
+  SsmStartSessionCommand:
+    Description: Comando para abrir shell seguro via SSM
+    Value: !Sub "aws ssm start-session --target ${Ec2Instance} --region ${AWS::Region}"

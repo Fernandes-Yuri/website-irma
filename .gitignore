@@ -25,3 +25,8 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Backend Go e segredos locais
+.env
+*.env
+backend/estudos-api*
