@@ -1,0 +1,37 @@
+Olá, Ingrid! Hoje vamos fechar os pontos mais cobrados de Cadeia de Frio, Conservação de Imunobiológicos, ESAVI e a Resolução estadual SS-SP número 199 de 2024. Esse assunto cai quase toda vez em prova de prefeitura paulista da VUNESP!
+
+Começando pelo número de ouro da sala de vacinação: a faixa de temperatura obrigatória para conservação dos imunobiológicos na câmara refrigerada é de mais 2 graus Celsius a mais 8 graus Celsius, buscando manter o equipamento o mais próximo possível de mais 5 graus.
+
+A verificação e o registro da temperatura devem ser feitos no mínimo duas vezes ao dia — na abertura e no fechamento da sala — anotando temperatura atual, mínima e máxima em mapa próprio. Hoje se preconizam câmaras refrigeradas específicas para imunobiológicos; geladeiras domésticas não atendem ao padrão ideal de estabilidade térmica.
+
+E o que fazer se houver queda de energia ou excursão de temperatura, ou seja, se o termômetro registrar abaixo de mais 2 ou acima de mais 8 graus?
+
+Atenção à conduta exata: nunca descarte as vacinas imediatamente e nunca use vacinas sob suspeita! Você deve isolar os imunobiológicos sob suspeita em temperatura adequada (ou manter a câmara fechada monitorando o tempo de autonomia), colocar aviso de "não utilizar — sob quarentena", preencher o formulário de desvio de temperatura com máxima, mínima e tempo de exposição, e encaminhar à Vigilância Epidemiológica ou instância regional para análise técnica sobre aproveitamento ou descarte.
+
+Lembre-se de um detalhe físico muito cobrado: vacinas adsorvidas em sais de alumínio, como Hepatite B, Pentavalente e dT, não podem congelar de jeito nenhum, porque o congelamento destrói a estrutura do adjuvante e faz perder a eficácia.
+
+Agora vamos à Resolução SS-SP 199 de 2024 e aos ESAVI — Eventos Supostamente Atribuíveis à Vacinação ou Imunização.
+
+A Resolução SS 199 de 2024 regulamenta o funcionamento dos serviços públicos e privados de vacinação humana no Estado de São Paulo. Ela exige responsabilidade técnica, boas práticas de rede de frio, registro nominal das doses aplicadas e um plano de contingência estruturado para intercorrências de urgência, erros de imunização e manejo e notificação de ESAVI.
+
+Sobre a notificação de ESAVI, guarde três regras absolutas:
+
+Regra um: qualquer suspeita de ESAVI deve ser notificada, sem precisar aguardar confirmação diagnóstica ou laboratorial.
+
+Regra dois: a notificação não é exclusiva do médico — o enfermeiro e os demais profissionais de saúde têm dever de notificar.
+
+Regra três: ESAVI graves, óbitos ou eventos inusitados exigem notificação imediata, em até 24 horas, para permitir investigação epidemiológica rápida e garantia da segurança da população. Erros de imunização, mesmo sem sintoma no paciente, também devem ser notificados e acompanhados.
+
+Duas pegadinhas clássicas da VUNESP:
+
+Pegadinha um: dizer que na falha da câmara fria o enfermeiro deve jogar fora todas as vacinas na hora. Errado! A conduta correta é segregar sob quarentena, registrar o desvio e notificar a vigilância para parecer técnico.
+
+Pegadinha dois: dizer que a notificação de ESAVI depende de comprovação de nexo causal antes de preencher a ficha. Errado! Notifica-se a suspeita justamente para que a investigação avalie a causalidade.
+
+Check-in relâmpago!
+
+Primeira pergunta: qual a faixa de temperatura de conservação das vacinas na sala de vacinação? ... ... Resposta: de mais 2 graus Celsius a mais 8 graus Celsius.
+
+Segunda pergunta: diante de uma suspeita de ESAVI grave, qual o prazo de notificação e se precisa esperar exame laboratorial? ... ... Resposta: notificação imediata em até 24 horas, sem esperar confirmação laboratorial.
+
+Show! Quando abrir o app, confere os flashcards de CE-14 para fixar esses números sem esforço.

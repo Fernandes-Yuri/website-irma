@@ -5,6 +5,7 @@ import (
 	"crypto/hmac"
 	"crypto/sha256"
 	"encoding/hex"
+	"encoding/json"
 	"errors"
 	"fmt"
 	"net/http"
@@ -37,7 +38,8 @@ func verifyMediaStream(secret, episodeID, expStr, sig string, now time.Time) boo
 func (s *Server) listAudioEpisodes(ctx context.Context, disc, topicID string) ([]map[string]any, error) {
 	rows, err := s.pool.Query(ctx, `
 		SELECT id, topic_id, discipline, title, description, voice,
-		       duration_seconds, file_name, file_size_bytes, order_index
+		       duration_seconds, file_name, file_size_bytes, order_index,
+		       references_json, transcript, reviewed_by, reviewed_at
 		FROM audio_episodes
 		WHERE active = true
 		  AND ($1 = '' OR discipline = $1)
@@ -53,12 +55,17 @@ func (s *Server) listAudioEpisodes(ctx context.Context, disc, topicID string) ([
 	list := make([]map[string]any, 0, 20)
 	for rows.Next() {
 		var (
-			id, title, desc, voice, fileName string
-			tid, d                           *string
-			durSec, orderIdx                 int
-			fileSize                         int64
+			id, title, desc, voice, fileName, transcript, reviewedBy, reviewedAt string
+			tid, d                                                               *string
+			durSec, orderIdx                                                     int
+			fileSize                                                             int64
+			refsRaw                                                              json.RawMessage
 		)
-		if err := rows.Scan(&id, &tid, &d, &title, &desc, &voice, &durSec, &fileName, &fileSize, &orderIdx); err != nil {
+		if err := rows.Scan(
+			&id, &tid, &d, &title, &desc, &voice,
+			&durSec, &fileName, &fileSize, &orderIdx,
+			&refsRaw, &transcript, &reviewedBy, &reviewedAt,
+		); err != nil {
 			continue
 		}
 		sig := signMediaStream(s.cfg.MediaSignSecret, id, exp)
@@ -72,6 +79,10 @@ func (s *Server) listAudioEpisodes(ctx context.Context, disc, topicID string) ([
 			"duration_seconds": durSec,
 			"file_size_bytes":  fileSize,
 			"order_index":      orderIdx,
+			"references":       refsRaw,
+			"transcript":       transcript,
+			"reviewed_by":      reviewedBy,
+			"reviewed_at":      reviewedAt,
 			"stream_path":      fmt.Sprintf("/v1/audios/%s/stream?exp=%d&sig=%s", id, exp, sig),
 		})
 	}
