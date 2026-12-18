@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "SIM2-01",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "Quando a biblioteca mudou de prédio, coube a mim contar as sugestões dos leitores. Em março, vieram quarenta. Em abril, quatro. Escrevi no relatório que estávamos perto da perfeição.\n\nA diretora, no entanto, levou-me ao salão infantil. Um menino se esticava na ponta dos pés diante da caixa de sugestões. Entre a mão dele e a abertura faltavam dois palmos.\n\nBaixamos a caixa. Nunca imaginei que um reparo tão simples pudesse piorar tanto os números do meu relatório e melhorar tanto a biblioteca.",
+    "stem": "A mudança de opinião da narradora decorre sobretudo de perceber que",
+    "options": [
+      "a redução das críticas provava a eficiência da nova direção.",
+      "o volume de cartas independia do local de instalação da caixa.",
+      "os leitores preferiam elogiar a biblioteca por escrito.",
+      "a mudança de prédio tornara inútil qualquer avaliação.",
+      "a ausência de reclamações podia refletir dificuldade para apresentá-las."
+    ],
+    "correct_index": 4,
+    "explanation": "O acesso físico altera a possibilidade de manifestação. A redução não basta para concluir satisfação.",
+    "legal_ref": "Texto-base autoral, interpretação e inferência.",
+    "active": true
+  },
+  {
+    "id": "SIM2-02",
+    "discipline": "LP",
+    "topic_id": "LP-04",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "Quando a biblioteca mudou de prédio, coube a mim contar as sugestões dos leitores. Em março, vieram quarenta. Em abril, quatro. Escrevi no relatório que estávamos perto da perfeição.\n\nA diretora, no entanto, levou-me ao salão infantil. Um menino se esticava na ponta dos pés diante da caixa de sugestões. Entre a mão dele e a abertura faltavam dois palmos.\n\nBaixamos a caixa. Nunca imaginei que um reparo tão simples pudesse piorar tanto os números do meu relatório e melhorar tanto a biblioteca.",
+    "stem": "A expressão “no entanto”, entre vírgulas, pode ser substituída, preservando pontuação e sentido, por",
+    "options": [
+      "portanto.",
+      "por isso.",
+      "sem dúvida.",
+      "todavia.",
+      "por conseguinte."
+    ],
+    "correct_index": 3,
+    "explanation": "Todavia marca oposição à expectativa inicial. Portanto indicaria conclusão a partir da queda.",
+    "legal_ref": "Gramática normativa, pontuação do período e adjuntos.",
+    "active": true
+  },
+  {
+    "id": "SIM2-03",
+    "discipline": "LP",
+    "topic_id": "LP-06",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "Quando a biblioteca mudou de prédio, coube a mim contar as sugestões dos leitores. Em março, vieram quarenta. Em abril, quatro. Escrevi no relatório que estávamos perto da perfeição.\n\nA diretora, no entanto, levou-me ao salão infantil. Um menino se esticava na ponta dos pés diante da caixa de sugestões. Entre a mão dele e a abertura faltavam dois palmos.\n\nBaixamos a caixa. Nunca imaginei que um reparo tão simples pudesse piorar tanto os números do meu relatório e melhorar tanto a biblioteca.",
+    "stem": "Qual frase apresenta concordância correta e preserva a informação do segundo parágrafo?",
+    "options": [
+      "Faltava dois palmos para as crianças alcançarem a abertura.",
+      "Haviam dois palmos entre a mão e a abertura.",
+      "Faltavam dois palmos para que as crianças alcançassem a abertura.",
+      "Era necessário duas mãos para alcançar a abertura.",
+      "Restava às crianças dois palmos de altura a mais."
+    ],
+    "correct_index": 2,
+    "explanation": "Dois palmos é sujeito plural de faltavam. Haver indicando existência ficaria no singular.",
+    "legal_ref": "Gramática normativa, concordância verbal e nominal.",
+    "active": true
+  },
+  {
+    "id": "SIM2-04",
+    "discipline": "LP",
+    "topic_id": "LP-07",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "Quando a biblioteca mudou de prédio, coube a mim contar as sugestões dos leitores. Em março, vieram quarenta. Em abril, quatro. Escrevi no relatório que estávamos perto da perfeição.\n\nA diretora, no entanto, levou-me ao salão infantil. Um menino se esticava na ponta dos pés diante da caixa de sugestões. Entre a mão dele e a abertura faltavam dois palmos.\n\nBaixamos a caixa. Nunca imaginei que um reparo tão simples pudesse piorar tanto os números do meu relatório e melhorar tanto a biblioteca.",
+    "stem": "Considerando o sentido de chegar ao local, a regência formal adequada está em",
+    "options": [
+      "A equipe chegou na conclusão depois de voltar ao salão.",
+      "A equipe chegou a conclusão depois de voltar no salão.",
+      "A equipe chegou à uma conclusão depois de voltar ao salão.",
+      "A equipe chegou à conclusão depois de voltar ao salão.",
+      "A equipe chegou da conclusão depois de voltar à sala."
+    ],
+    "correct_index": 3,
+    "explanation": "Chegar a mais a conclusão produz à conclusão. Antes do artigo indefinido uma não ocorre crase.",
+    "legal_ref": "Gramática normativa, regência verbal.",
+    "active": true
+  },
+  {
+    "id": "SIM2-05",
+    "discipline": "LP",
+    "topic_id": "LP-02",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "Quando a biblioteca mudou de prédio, coube a mim contar as sugestões dos leitores. Em março, vieram quarenta. Em abril, quatro. Escrevi no relatório que estávamos perto da perfeição.\n\nA diretora, no entanto, levou-me ao salão infantil. Um menino se esticava na ponta dos pés diante da caixa de sugestões. Entre a mão dele e a abertura faltavam dois palmos.\n\nBaixamos a caixa. Nunca imaginei que um reparo tão simples pudesse piorar tanto os números do meu relatório e melhorar tanto a biblioteca.",
+    "stem": "Em “um reparo tão simples”, reparo designa principalmente",
+    "options": [
+      "correção material.",
+      "crítica verbal.",
+      "observação irônica.",
+      "advertência pública.",
+      "compensação em dinheiro."
+    ],
+    "correct_index": 0,
+    "explanation": "O reparo é baixar a caixa. Embora reparo possa significar crítica, aqui indica modificação física.",
+    "legal_ref": "Semântica lexical, sinonímia, antonímia e polissemia no texto-base autoral.",
+    "active": true
+  },
+  {
+    "id": "SIM2-06",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "Ao meio-dia, a praça cujos bancos fotografei parecia pronta para um catálogo. Havia vinte assentos recém-pintados e nenhum morador sentado. Não faltavam bancos. Faltava sombra.\n\nVoltei duas horas depois. A sombra do único prédio alto avançara até um banco. Ali, a praça inteira se reuniu: três aposentados, uma estudante e um pai com o filho no colo.\n\nNo mapa do bairro, a sombra não ocupa espaço algum. Naquela tarde, era ela que desenhava a praça.",
+    "stem": "A frase final indica que o autor atribui à sombra a função de",
+    "options": [
+      "tornar visível uma condição que favorece o encontro.",
+      "impedir que as pessoas usem bancos recém-instalados.",
+      "substituir a necessidade de árvores no espaço urbano.",
+      "comprovar que a praça exige maior número de assentos.",
+      "explicar a ausência de movimento em qualquer horário."
+    ],
+    "correct_index": 0,
+    "explanation": "A sombra torna o banco utilizável no calor. A suficiência numérica de bancos não assegurava permanência.",
+    "legal_ref": "Texto-base autoral, interpretação e inferência.",
+    "active": true
+  },
+  {
+    "id": "SIM2-07",
+    "discipline": "LP",
+    "topic_id": "LP-05",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "Ao meio-dia, a praça cujos bancos fotografei parecia pronta para um catálogo. Havia vinte assentos recém-pintados e nenhum morador sentado. Não faltavam bancos. Faltava sombra.\n\nVoltei duas horas depois. A sombra do único prédio alto avançara até um banco. Ali, a praça inteira se reuniu: três aposentados, uma estudante e um pai com o filho no colo.\n\nNo mapa do bairro, a sombra não ocupa espaço algum. Naquela tarde, era ela que desenhava a praça.",
+    "stem": "Em “a praça cujos bancos fotografei”, o pronome em destaque",
+    "options": [
+      "retoma bancos e concorda em gênero com praça.",
+      "equivale a onde sem alterar o restante da oração.",
+      "permite inserir os entre cujos e bancos.",
+      "relaciona a praça aos bancos e concorda com bancos.",
+      "introduz consequência da ação de fotografar."
+    ],
+    "correct_index": 3,
+    "explanation": "Cujo indica relação de posse e concorda com o termo seguinte. O artigo os não cabe depois dele.",
+    "legal_ref": "Gramática normativa, relações de sentido, pronomes relativos, advérbios e flexão verbal.",
+    "active": true
+  },
+  {
+    "id": "SIM2-08",
+    "discipline": "LP",
+    "topic_id": "LP-09",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "Ao meio-dia, a praça cujos bancos fotografei parecia pronta para um catálogo. Havia vinte assentos recém-pintados e nenhum morador sentado. Não faltavam bancos. Faltava sombra.\n\nVoltei duas horas depois. A sombra do único prédio alto avançara até um banco. Ali, a praça inteira se reuniu: três aposentados, uma estudante e um pai com o filho no colo.\n\nNo mapa do bairro, a sombra não ocupa espaço algum. Naquela tarde, era ela que desenhava a praça.",
+    "stem": "A construção que emprega corretamente o sinal indicativo de crase é",
+    "options": [
+      "Voltei à pé para observar os bancos.",
+      "Voltei à uma praça de outro bairro.",
+      "Voltei à observar os mesmos assentos.",
+      "Voltei à praça às duas horas da tarde.",
+      "Voltei à visitar a praça ao meio-dia."
+    ],
+    "correct_index": 3,
+    "explanation": "Voltar a uma praça determinada exige à e a hora definida admite às. Não se usa crase antes de pé ou observar.",
+    "legal_ref": "Gramática normativa, crase e regência.",
+    "active": true
+  },
+  {
+    "id": "SIM2-09",
+    "discipline": "LP",
+    "topic_id": "LP-08",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "Ao meio-dia, a praça cujos bancos fotografei parecia pronta para um catálogo. Havia vinte assentos recém-pintados e nenhum morador sentado. Não faltavam bancos. Faltava sombra.\n\nVoltei duas horas depois. A sombra do único prédio alto avançara até um banco. Ali, a praça inteira se reuniu: três aposentados, uma estudante e um pai com o filho no colo.\n\nNo mapa do bairro, a sombra não ocupa espaço algum. Naquela tarde, era ela que desenhava a praça.",
+    "stem": "Em conformidade com a norma-padrão, “Os moradores não ocupavam os bancos” pode ser reescrita como",
+    "options": [
+      "Os moradores não ocupavam-nos.",
+      "Os moradores não lhes ocupavam.",
+      "Os moradores não os ocupavam.",
+      "Os moradores não ocupavam-lhes.",
+      "Os moradores não ocupavam-os."
+    ],
+    "correct_index": 2,
+    "explanation": "O objeto direto plural é retomado por os. A negativa exige colocação anterior ao verbo.",
+    "legal_ref": "Gramática normativa, colocação dos pronomes átonos e funções dos complementos.",
+    "active": true
+  },
+  {
+    "id": "SIM2-10",
+    "discipline": "LP",
+    "topic_id": "LP-03",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "Ao meio-dia, a praça cujos bancos fotografei parecia pronta para um catálogo. Havia vinte assentos recém-pintados e nenhum morador sentado. Não faltavam bancos. Faltava sombra.\n\nVoltei duas horas depois. A sombra do único prédio alto avançara até um banco. Ali, a praça inteira se reuniu: três aposentados, uma estudante e um pai com o filho no colo.\n\nNo mapa do bairro, a sombra não ocupa espaço algum. Naquela tarde, era ela que desenhava a praça.",
+    "stem": "A expressão “a praça inteira se reuniu” emprega o nome do lugar para indicar os frequentadores. Trata-se de",
+    "options": [
+      "eufemismo.",
+      "antítese.",
+      "metonímia.",
+      "onomatopeia.",
+      "pleonasmo."
+    ],
+    "correct_index": 2,
+    "explanation": "A relação de lugar por frequentadores é de contiguidade. Não há oposição entre termos, como na antítese.",
+    "legal_ref": "Estilística e semântica, figuras de linguagem e efeito de sentido no texto-base.",
+    "active": true
+  },
+  {
+    "id": "SIM2-11",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "A confirmação automática, enviada em segundos, informa que o pedido chegou. Quem a recebe sabe que o sistema está funcionando. Ainda não sabe se a lâmpada da rua será trocada.\n\nSe o pedido continua sem solução, o cidadão volta. A nova confirmação gera outro registro de resposta rápida. Um mesmo poste apagado pode, assim, produzir uma bela estatística.\n\nNão desprezo a rapidez. Proponho apenas que se conte também quantos postes voltaram a iluminar a rua.",
+    "stem": "A ressalva do último parágrafo impede concluir que a autora",
+    "options": [
+      "diferencie confirmação automática e solução efetiva.",
+      "defenda acompanhar o resultado dos pedidos.",
+      "reconheça a utilidade de uma resposta rápida.",
+      "considere irrelevante diminuir o tempo de resposta.",
+      "considere insuficiente o indicador isolado."
+    ],
+    "correct_index": 3,
+    "explanation": "Ela reconhece expressamente o valor da rapidez. A distinção entre confirmação e solução permanece defendida.",
+    "legal_ref": "Texto-base autoral, interpretação e inferência.",
+    "active": true
+  },
+  {
+    "id": "SIM2-12",
+    "discipline": "LP",
+    "topic_id": "LP-05",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "A confirmação automática, enviada em segundos, informa que o pedido chegou. Quem a recebe sabe que o sistema está funcionando. Ainda não sabe se a lâmpada da rua será trocada.\n\nSe o pedido continua sem solução, o cidadão volta. A nova confirmação gera outro registro de resposta rápida. Um mesmo poste apagado pode, assim, produzir uma bela estatística.\n\nNão desprezo a rapidez. Proponho apenas que se conte também quantos postes voltaram a iluminar a rua.",
+    "stem": "Mantendo o valor de “se” em “Se o pedido continua sem solução”, a reescrita correta é",
+    "options": [
+      "Caso o pedido continue sem solução, o cidadão volta.",
+      "Como o pedido continua sem solução, o cidadão volta.",
+      "Embora o pedido continue sem solução, o cidadão volta.",
+      "Quando o pedido continuou sem solução, o cidadão voltou.",
+      "Conforme o pedido continua sem solução, o cidadão volta."
+    ],
+    "correct_index": 0,
+    "explanation": "Caso com subjuntivo mantém a condição. Como no início traz leitura causal mais forte.",
+    "legal_ref": "Gramática normativa, relações de sentido, pronomes relativos, advérbios e flexão verbal.",
+    "active": true
+  },
+  {
+    "id": "SIM2-13",
+    "discipline": "LP",
+    "topic_id": "LP-04",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "A confirmação automática, enviada em segundos, informa que o pedido chegou. Quem a recebe sabe que o sistema está funcionando. Ainda não sabe se a lâmpada da rua será trocada.\n\nSe o pedido continua sem solução, o cidadão volta. A nova confirmação gera outro registro de resposta rápida. Um mesmo poste apagado pode, assim, produzir uma bela estatística.\n\nNão desprezo a rapidez. Proponho apenas que se conte também quantos postes voltaram a iluminar a rua.",
+    "stem": "Em “A confirmação automática, enviada em segundos, informa que o pedido chegou”, a retirada das duas vírgulas tende a",
+    "options": [
+      "transformar o particípio em núcleo do sujeito da frase.",
+      "separar o sujeito do predicado por pausa obrigatória.",
+      "preservar obrigatoriamente o caráter explicativo do trecho.",
+      "converter o complemento do verbo informar em vocativo.",
+      "restringir a referência às confirmações enviadas em segundos."
+    ],
+    "correct_index": 4,
+    "explanation": "Sem as vírgulas o modificador seleciona um subconjunto. A leitura explicativa deixa de ser marcada.",
+    "legal_ref": "Gramática normativa, pontuação do período e adjuntos.",
+    "active": true
+  },
+  {
+    "id": "SIM2-14",
+    "discipline": "LP",
+    "topic_id": "LP-03",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "Charge autoral descrita. Uma funcionária termina de digitar a mensagem “Vamos economizar papel”. O colega pergunta como todos saberão da novidade.\n\nNo quadro seguinte, a impressora despeja folhas numa caixa. A funcionária responde: “Já providenciei duzentas cópias do aviso”.",
+    "stem": "O efeito humorístico depende da oposição entre",
+    "options": [
+      "custo de tinta e queda no preço de impressoras.",
+      "economia de papel anunciada e desperdício produzido pelo aviso.",
+      "proibição da leitura e incentivo à escrita manual.",
+      "divergência de opinião entre os dois funcionários.",
+      "escassez de mensagens e excesso de destinatários."
+    ],
+    "correct_index": 1,
+    "explanation": "O próprio anúncio da economia multiplica impressões. Não há informação sobre preços ou desacordo.",
+    "legal_ref": "Estilística e semântica, figuras de linguagem e efeito de sentido no texto-base.",
+    "active": true
+  },
+  {
+    "id": "SIM2-15",
+    "discipline": "LP",
+    "topic_id": "LP-06",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "Charge autoral descrita. Uma funcionária termina de digitar a mensagem “Vamos economizar papel”. O colega pergunta como todos saberão da novidade.\n\nNo quadro seguinte, a impressora despeja folhas numa caixa. A funcionária responde: “Já providenciei duzentas cópias do aviso”.",
+    "stem": "Qual legenda está de acordo com a norma-padrão?",
+    "options": [
+      "Segue anexo as novas orientações.",
+      "Houveram impressões desnecessárias.",
+      "Fazem duas horas que se imprime o aviso.",
+      "Imprimiu-se duzentas cópias do aviso.",
+      "Seguem anexas as novas orientações."
+    ],
+    "correct_index": 4,
+    "explanation": "Seguem e anexas concordam com orientações. Em imprimiram-se duzentas cópias, o se apassivador exige plural.",
+    "legal_ref": "Gramática normativa, concordância verbal e nominal.",
+    "active": true
+  },
+  {
+    "id": "SIM2-16",
+    "discipline": "PS",
+    "topic_id": "PS-03",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Ao elaborar o plano municipal, a secretaria pretende definir prioridades e orientar a alocação de recursos com base na distribuição das doenças. Conforme a Lei 8.080, esse procedimento concretiza",
+    "options": [
+      "a definição de prioridades pelo custo unitário dos atos.",
+      "a utilização da epidemiologia na programação das ações.",
+      "a programação exclusiva por demanda espontânea.",
+      "a transferência integral do planejamento ao setor privado.",
+      "a distribuição uniforme de recursos entre áreas distintas."
+    ],
+    "correct_index": 1,
+    "explanation": "O art. 7º, VII, inclui epidemiologia na decisão alocativa. Divisão uniforme ignora diferenças epidemiológicas.",
+    "legal_ref": "Leis 8.080/1990, art. 7º, e 8.142/1990, art. 1º, princípios e participação.",
+    "active": true
+  },
+  {
+    "id": "SIM2-17",
+    "discipline": "PS",
+    "topic_id": "PS-03",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Num conselho com 24 assentos, preservada a paridade dos usuários em relação ao conjunto dos demais segmentos, quantas vagas cabem aos usuários?",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "10",
+      "16"
+    ],
+    "correct_index": 2,
+    "explanation": "A paridade é com o conjunto dos demais, logo metade de 24. Oito seria uma divisão em três blocos iguais.",
+    "legal_ref": "Leis 8.080/1990, art. 7º, e 8.142/1990, art. 1º, princípios e participação.",
+    "active": true
+  },
+  {
+    "id": "SIM2-18",
+    "discipline": "PS",
+    "topic_id": "PS-04",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Uma Região de Saúde já dispõe de atenção primária, urgência e emergência, atenção psicossocial e vigilância. Qual conjunto mínimo ainda falta segundo o art. 5º?",
+    "options": [
+      "Apenas serviços especiais de acesso aberto",
+      "Atenção ambulatorial especializada e hospitalar",
+      "Exclusivamente hospitais universitários",
+      "Centros exclusivos de pesquisa clínica",
+      "Apenas serviço de remoção intermunicipal"
+    ],
+    "correct_index": 1,
+    "explanation": "O art. 5º inclui o componente especializado e hospitalar. Serviços especiais de acesso aberto estão no rol de portas do art. 9º.",
+    "legal_ref": "Decreto 7.508/2011, arts. 5º e 9º, regiões e portas de entrada.",
+    "active": true
+  },
+  {
+    "id": "SIM2-19",
+    "discipline": "PS",
+    "topic_id": "PS-05",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Durante anos, uma equipe acompanha a mesma família, inclusive nos intervalos entre episódios agudos. Qual atributo aparece de maneira mais específica?",
+    "options": [
+      "Hierarquização regional",
+      "Acesso de primeiro contato",
+      "Descentralização fiscal",
+      "Longitudinalidade",
+      "Apoio diagnóstico"
+    ],
+    "correct_index": 3,
+    "explanation": "O vínculo continuado ao longo do tempo caracteriza longitudinalidade. Primeiro contato destaca entrada no sistema.",
+    "legal_ref": "Portaria GM/MS 2.436/2017, PNAB, diretrizes e atribuições da equipe.",
+    "active": true
+  },
+  {
+    "id": "SIM2-20",
+    "discipline": "PS",
+    "topic_id": "PS-06",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Após alta, o hospital envia à UBS plano de seguimento e alterações de medicamentos. Qual função da rede é diretamente favorecida?",
+    "options": [
+      "Substituição da APS pelo ambulatório especializado",
+      "Segmentação das decisões por estabelecimento",
+      "Continuidade informacional entre pontos de atenção",
+      "Concentração de toda assistência no hospital",
+      "Restrição da circulação de informações clínicas necessárias"
+    ],
+    "correct_index": 2,
+    "explanation": "A transferência qualificada sustenta continuidade. Não desloca permanentemente o cuidado para o hospital.",
+    "legal_ref": "Portaria de Consolidação GM/MS 3/2017, Anexo I, organização das RAS.",
+    "active": true
+  },
+  {
+    "id": "SIM2-21",
+    "discipline": "PS",
+    "topic_id": "PS-07",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Depois de enchente, a equipe combina dados sobre água, casos de diarreia e segurança de trabalhadores da limpeza. Segundo a PNVS, o desenho adequado é",
+    "options": [
+      "articular áreas de vigilância a partir do território.",
+      "aguardar definição causal antes de reunir os dados.",
+      "atribuir o episódio exclusivamente à área ambiental.",
+      "separar vigilância epidemiológica da assistência local.",
+      "restringir a análise a trabalhadores formalmente vinculados."
+    ],
+    "correct_index": 0,
+    "explanation": "A PNVS integra vigilâncias conforme o problema. A água é uma dimensão e não esgota os riscos.",
+    "legal_ref": "Resolução CNS 588/2018, PNVS, arts. 2º a 4º.",
+    "active": true
+  },
+  {
+    "id": "SIM2-22",
+    "discipline": "PS",
+    "topic_id": "PS-10",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Em teleatendimento, um sistema nacional permite que uma unidade consulte dados padronizados produzidos por outra. A função descrita e a obrigação correspondente são",
+    "options": [
+      "interoperabilidade e acesso restrito à finalidade autorizada.",
+      "publicação aberta e dispensa de controle de acesso.",
+      "faturamento e divulgação de todo o prontuário.",
+      "registro civil e transferência livre dos dados sensíveis.",
+      "auditoria comercial e dispensa de sigilo profissional."
+    ],
+    "correct_index": 0,
+    "explanation": "A interoperabilidade não torna públicos dados sensíveis. O uso segue finalidade e proteção legal.",
+    "legal_ref": "LGPD, arts. 6º e 11, e MS, RNDS.",
+    "active": true
+  },
+  {
+    "id": "SIM2-23",
+    "discipline": "PS",
+    "topic_id": "PS-11",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Tecnologia nova tem registro na Anvisa e custo maior que a alternativa existente. Que elemento deve integrar a análise da Conitec?",
+    "options": [
+      "Apenas confirmação da existência de registro sanitário",
+      "Preferência de marca declarada pelo primeiro prescritor",
+      "Determinação de inclusão automática pela novidade terapêutica",
+      "Avaliação econômica comparativa com tecnologias já incorporadas",
+      "Exclusivamente o preço de aquisição no mercado varejista"
+    ],
+    "correct_index": 3,
+    "explanation": "O art. 19-Q prevê avaliação econômica comparativa. Registro é distinto de incorporação.",
+    "legal_ref": "Lei 8.080/1990, arts. 19-Q e 19-R, incluídos pela Lei 12.401/2011, incorporação.",
+    "active": true
+  },
+  {
+    "id": "SIM2-24",
+    "discipline": "PS",
+    "topic_id": "PS-13",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Um hospital filantrópico aceita complementar a rede pública e pede dispensa de formalização por sua natureza jurídica. A resposta adequada é que",
+    "options": [
+      "o reconhecimento filantrópico substitui qualquer convênio.",
+      "a formalização só se aplica às empresas lucrativas.",
+      "a contratação pode ocorrer por acordo verbal permanente.",
+      "a preferência não elimina a exigência de instrumento formal.",
+      "a prestação complementar dispensa observância das diretrizes do SUS."
+    ],
+    "correct_index": 3,
+    "explanation": "A preferência convive com contrato ou convênio. A natureza jurídica não equivale ao instrumento de participação.",
+    "legal_ref": "CF/1988, art. 199, caput e §§ 1º e 2º. Lei 8.080/1990, arts. 20 a 26.",
+    "active": true
+  },
+  {
+    "id": "SIM2-25",
+    "discipline": "PS",
+    "topic_id": "PS-14",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Uma paciente lúcida pede que o diagnóstico não seja informado a familiares. Não há dever legal de revelação. A intenção familiar de ajudar",
+    "options": [
+      "autoriza acesso ao prontuário pelo parente mais próximo.",
+      "não substitui a autorização da paciente para divulgar o diagnóstico.",
+      "prevalece sobre o sigilo por haver vínculo de parentesco.",
+      "justifica divulgar a informação em reunião familiar sem anuência.",
+      "elimina a necessidade de registrar a preferência da paciente."
+    ],
+    "correct_index": 1,
+    "explanation": "Beneficência não basta para afastar autonomia e sigilo. Parentesco não equivale a consentimento.",
+    "legal_ref": "Beauchamp e Childress, princípios de ética biomédica. Código de Ética de Enfermagem, Resolução COFEN 564/2017, arts. 42 e 52.",
+    "active": true
+  },
+  {
+    "id": "SIM2-26",
+    "discipline": "CE",
+    "topic_id": "CE-13",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Uma adolescente de 13 anos tem registro de uma única dose padrão de febre amarela aos 3 anos e não apresenta contraindicação. Pelo Anexo I da SS 105, cabe",
+    "options": [
+      "considerar completo o esquema pela idade atual.",
+      "aguardar que complete dez anos da primeira dose.",
+      "administrar uma dose adicional.",
+      "aplicar duas doses com intervalo de quatro semanas.",
+      "reiniciar o esquema apenas se houver viagem."
+    ],
+    "correct_index": 2,
+    "explanation": "Uma única dose antes dos cinco anos exige dose adicional segundo a nota 8. A idade atual não elimina essa indicação.",
+    "legal_ref": "SS-SP 105/2026, Anexo I, adolescente, notas 4 a 9.",
+    "active": true
+  },
+  {
+    "id": "SIM2-27",
+    "discipline": "CE",
+    "topic_id": "CE-14",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Com termômetro registrando continuamente, a unidade decide eliminar as anotações diárias de abertura e fechamento. A decisão contraria a regra que prevê",
+    "options": [
+      "leitura manual apenas na falta de sistema eletrônico.",
+      "registro exclusivo da média calculada pelo equipamento.",
+      "substituição de ambos os registros pelo relatório mensal.",
+      "registro mínimo no início e no fim mesmo com monitoramento contínuo.",
+      "anotação somente se houver excursão de temperatura."
+    ],
+    "correct_index": 3,
+    "explanation": "Monitoramento contínuo e registros mínimos coexistem. Relatório mensal não substitui a rotina diária.",
+    "legal_ref": "SS-SP 199/2024, arts. 7º, 17, 27 e 30, serviços de vacinação.",
+    "active": true
+  },
+  {
+    "id": "SIM2-28",
+    "discipline": "CE",
+    "topic_id": "CE-16",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "O plantão recebe dois informes isolados: suspeita de Chagas aguda e caso crônico de Chagas sem surto. Pela lista paulista, qual deles recebe marcação de comunicação imediata?",
+    "options": [
+      "Apenas o de Chagas crônica",
+      "Ambos, por se tratar do mesmo agente",
+      "Nenhum, até comprovação laboratorial",
+      "Ambos, apenas após investigação de vetor",
+      "Apenas o de Chagas aguda"
+    ],
+    "correct_index": 4,
+    "explanation": "A lista distingue a forma aguda, assinalada como imediata. A etiologia comum não iguala os prazos.",
+    "legal_ref": "SS-SP 119/2026, arts. 1º e 3º, e PRC 4/2017, Anexo V, notificação compulsória.",
+    "active": true
+  },
+  {
+    "id": "SIM2-29",
+    "discipline": "CE",
+    "topic_id": "CE-16",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Uma criança com febre e exantema maculopapular apresenta tosse e conjuntivite. A caderneta contém doses de tríplice viral. Reconhecida suspeita de sarampo, a conduta é",
+    "options": [
+      "manter a espera comum e encaminhar amostras antes de comunicar.",
+      "encerrar a investigação pelas doses documentadas na caderneta.",
+      "usar somente precaução de contato e aguardar o próximo caso.",
+      "aguardar sorologia para definir se os contatos serão identificados.",
+      "separar o fluxo, adotar precauções para aerossóis e alertar a vigilância."
+    ],
+    "correct_index": 4,
+    "explanation": "O registro vacinal informa a investigação, sem excluir sozinho a suspeita. Aguardar laudo atrasa controle de transmissão aérea.",
+    "legal_ref": "MS, Guia de Vigilância em Saúde, sarampo, precauções e notificação.",
+    "active": true
+  },
+  {
+    "id": "SIM2-30",
+    "discipline": "CE",
+    "topic_id": "CE-17",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Um município acrescenta um agravo por relevância local e decide retirar outro da lista estadual por baixa incidência. À luz do art. 5º da SS 119, cabe",
+    "options": [
+      "manter a lista estadual e comunicar à vigilância estadual a inclusão local.",
+      "acolher ambas as mudanças se aprovadas pelo conselho municipal.",
+      "substituir o item estadual pela nova prioridade sem comunicação.",
+      "rejeitar a inclusão local até que a União modifique sua lista.",
+      "estender automaticamente a mudança local aos municípios vizinhos."
+    ],
+    "correct_index": 0,
+    "explanation": "O poder municipal de inclusão não autoriza suprimir obrigação estadual. A inclusão requer comunicação em tempo oportuno.",
+    "legal_ref": "SS-SP 119/2026, arts. 5º e 6º, e SS-SP 105/2026, arts. 1º e 2º.",
+    "active": true
+  },
+  {
+    "id": "SIM2-31",
+    "discipline": "CE",
+    "topic_id": "CE-04",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Após acionar ajuda e solicitar o DEA, o profissional identifica adulto inconsciente, com gasping e sem pulso definido em até dez segundos. Qual a próxima intervenção?",
+    "options": [
+      "Iniciar RCP com compressões torácicas.",
+      "Aguardar o DEA sem iniciar manobras.",
+      "Prolongar a busca de pulso por um minuto.",
+      "Observar a respiração agônica como ventilação eficaz.",
+      "Realizar somente ventilação por haver movimentos respiratórios."
+    ],
+    "correct_index": 0,
+    "explanation": "Gasping não é respiração normal. Sem pulso definido no intervalo, deve-se iniciar compressões sem esperar o DEA.",
+    "legal_ref": "AHA, diretrizes 2025, algoritmo de suporte básico de vida adulto para profissionais.",
+    "active": true
+  },
+  {
+    "id": "SIM2-32",
+    "discipline": "CE",
+    "topic_id": "CE-05",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Pessoa com início súbito de hemiparesia apresenta fala arrastada e pede água. Na suspeita de AVC, antes de liberar via oral, deve-se",
+    "options": [
+      "oferecer líquido por canudo para dispensar triagem formal.",
+      "avaliar a deglutição conforme protocolo e manter restrição até liberação.",
+      "usar comprimido oral como primeiro teste de deglutição.",
+      "permitir alimentação porque a pessoa permanece consciente.",
+      "liberar dieta se a fala melhorar durante o transporte."
+    ],
+    "correct_index": 1,
+    "explanation": "Disfagia pode ocorrer mesmo com consciência preservada. Oferta livre sem triagem aumenta risco de aspiração.",
+    "legal_ref": "MS, diretrizes de atenção à pessoa com AVC, rastreio de disfagia.",
+    "active": true
+  },
+  {
+    "id": "SIM2-33",
+    "discipline": "CE",
+    "topic_id": "CE-10",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Em adulto queimado, todo o membro superior direito e a face anterior do tronco apresentam queimaduras de espessura parcial. Pela regra dos nove, qual a extensão aproximada?",
+    "options": [
+      "18%",
+      "27%",
+      "22,5%",
+      "36%",
+      "45%"
+    ],
+    "correct_index": 1,
+    "explanation": "O membro superior inteiro vale 9% e o tronco anterior, 18%. Usar 4,5% considera só uma face do membro.",
+    "legal_ref": "MS, Cartilha para tratamento de emergência das queimaduras, atendimento inicial.",
+    "active": true
+  },
+  {
+    "id": "SIM2-34",
+    "discipline": "CE",
+    "topic_id": "CE-11",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Criança após picada de escorpião evolui com vômitos repetidos, sudorese profusa e prostração. Qual conduta tem prioridade?",
+    "options": [
+      "Manter apenas analgesia local e aguardar melhora em casa.",
+      "Acionar suporte urgente e referência para avaliação de soroterapia.",
+      "Aguardar identificação da espécie antes de encaminhar.",
+      "Classificar como quadro local pela pequena marca cutânea.",
+      "Programar retorno eletivo se a dor não desaparecer."
+    ],
+    "correct_index": 1,
+    "explanation": "Os sinais sistêmicos indicam gravidade potencial em criança. O tamanho da marca não estima a repercussão sistêmica.",
+    "legal_ref": "MS, Guia de Vigilância em Saúde, acidentes por animais peçonhentos.",
+    "active": true
+  },
+  {
+    "id": "SIM2-35",
+    "discipline": "CE",
+    "topic_id": "CE-11",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "No campo, adulto acaba de sofrer picada de serpente no tornozelo. O colega propõe apertar uma faixa acima da lesão. A orientação inicial adequada é",
+    "options": [
+      "aplicar garrote até a dor diminuir e soltar periodicamente.",
+      "incisar o local e lavar em profundidade antes de transportar.",
+      "evitar garrote, manter repouso e providenciar transporte imediato.",
+      "estimular caminhada para manter circulação do membro.",
+      "aguardar captura da serpente para definir o destino."
+    ],
+    "correct_index": 2,
+    "explanation": "Garrote pode agravar a lesão local. A assistência não deve aguardar a captura do animal.",
+    "legal_ref": "MS, Guia de Vigilância em Saúde, acidentes por animais peçonhentos.",
+    "active": true
+  },
+  {
+    "id": "SIM2-36",
+    "discipline": "CE",
+    "topic_id": "CE-08",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Puérpera com perda sanguínea crescente mantém útero firme. Enquanto o protocolo de hemorragia está em curso, qual hipótese exige inspeção do canal de parto?",
+    "options": [
+      "Trauma com laceração",
+      "Atonia como única causa",
+      "Hipertensão gestacional isolada",
+      "Involução fisiológica completa",
+      "Enchimento vesical sem sangramento"
+    ],
+    "correct_index": 0,
+    "explanation": "Tônus preservado torna essencial pesquisar trauma. Presumir apenas atonia pode atrasar o tratamento da laceração.",
+    "legal_ref": "MS, Manual de Gestação de Alto Risco, 2022, intercorrências obstétricas.",
+    "active": true
+  },
+  {
+    "id": "SIM2-37",
+    "discipline": "CE",
+    "topic_id": "CE-08",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Paciente com atraso menstrual, dor pélvica intensa e síncope apresenta palidez e pressão de 84/52 mmHg, com discreto sangramento vaginal. Qual interpretação orienta a prioridade?",
+    "options": [
+      "A pequena perda vaginal afasta hipovolemia e permite alta.",
+      "A ausência de grande perda externa autoriza consulta eletiva.",
+      "Pode haver hemorragia interna por ectópica rota, exigindo emergência.",
+      "O diagnóstico exige ultrassom antes de qualquer suporte.",
+      "A hipotensão é esperada e dispensa reavaliação imediata."
+    ],
+    "correct_index": 2,
+    "explanation": "A instabilidade pode resultar de sangramento intraperitoneal importante mesmo com discreta perda visível. O suporte não deve esperar imagem.",
+    "legal_ref": "MS, Manual de Gestação de Alto Risco, 2022, intercorrências obstétricas.",
+    "active": true
+  },
+  {
+    "id": "SIM2-38",
+    "discipline": "CE",
+    "topic_id": "CE-07",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Criança com diarreia, classificada com desidratação sem gravidade e capaz de beber, inicia o Plano B. O que caracteriza esse plano?",
+    "options": [
+      "Hidratação domiciliar exclusiva sem supervisão inicial",
+      "Reposição venosa rápida obrigatória em todo quadro",
+      "Suspensão de aleitamento até cessarem as evacuações",
+      "Uso de antidiarreico como medida de reidratação",
+      "Reidratação oral supervisionada na unidade com reavaliações"
+    ],
+    "correct_index": 4,
+    "explanation": "O Plano B utiliza solução de reidratação oral no serviço. Reposição venosa do Plano C é indicada na desidratação grave.",
+    "legal_ref": "MS, Manejo do Paciente com Diarreia, Plano B.",
+    "active": true
+  },
+  {
+    "id": "SIM2-39",
+    "discipline": "CE",
+    "topic_id": "CE-09",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "No exame do pé da pessoa com diabetes, qual finalidade justifica o uso do monofilamento de 10 g?",
+    "options": [
+      "Rastrear perda da sensibilidade protetora",
+      "Medir pressão arterial no tornozelo",
+      "Quantificar a perfusão pelo enchimento capilar",
+      "Determinar a profundidade de úlcera aberta",
+      "Avaliar amplitude de movimento do hálux"
+    ],
+    "correct_index": 0,
+    "explanation": "O monofilamento investiga percepção de pressão. A avaliação vascular exige outros procedimentos.",
+    "legal_ref": "MS, Manual do Pé Diabético, avaliação e orientações de autocuidado.",
+    "active": true
+  },
+  {
+    "id": "SIM2-40",
+    "discipline": "CE",
+    "topic_id": "CE-01",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "A equipe já dispõe de diagnósticos de enfermagem. A enfermeira os prioriza, define resultados esperados e prescreve intervenções. Qual etapa está em curso?",
+    "options": [
+      "Avaliação de Enfermagem",
+      "Implementação de Enfermagem",
+      "Evolução de Enfermagem",
+      "Diagnóstico de Enfermagem",
+      "Planejamento de Enfermagem"
+    ],
+    "correct_index": 4,
+    "explanation": "Priorizar diagnósticos e definir resultados integram planejamento. Implementação corresponde à realização dos cuidados.",
+    "legal_ref": "Resolução COFEN 736/2024, arts. 4º, 6º e 7º, etapas e atribuições.",
+    "active": true
+  },
+  {
+    "id": "SIM2-41",
+    "discipline": "CE",
+    "topic_id": "CE-01",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Ao comparar os resultados obtidos com as metas acordadas, a enfermeira decide revisar o plano. Pela terminologia de 2024, essa análise integra",
+    "options": [
+      "Implementação de Enfermagem.",
+      "Evolução de Enfermagem.",
+      "Histórico de Enfermagem.",
+      "Prescrição médica.",
+      "Dimensionamento da equipe."
+    ],
+    "correct_index": 1,
+    "explanation": "A evolução analisa resultados e orienta revisão. A implementação executa as intervenções planejadas.",
+    "legal_ref": "Resolução COFEN 736/2024, arts. 4º, 6º e 7º, etapas e atribuições.",
+    "active": true
+  },
+  {
+    "id": "SIM2-42",
+    "discipline": "CE",
+    "topic_id": "CE-18",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Na troca de turno, falta registrar intercorrência relevante e a conduta executada. Qual medida atende ao dever profissional?",
+    "options": [
+      "Anotar apenas que o médico foi avisado e eliminar a descrição da intercorrência.",
+      "Pedir ao colega que assine em nome de quem realizou o procedimento.",
+      "Registrar de forma objetiva e cronológica os fatos e cuidados efetivamente realizados.",
+      "Omitir o episódio se os sinais vitais já estiverem normalizados.",
+      "Substituir o prontuário por comunicação verbal exclusiva ao próximo plantão."
+    ],
+    "correct_index": 2,
+    "explanation": "O art. 36 exige informação clara, objetiva e completa. Normalização posterior não justifica omitir a ocorrência.",
+    "legal_ref": "Resolução COFEN 564/2017, arts. 36, 42 e 52, registro, autonomia e sigilo.",
+    "active": true
+  },
+  {
+    "id": "SIM2-43",
+    "discipline": "CE",
+    "topic_id": "CE-15",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Um produto reutilizável semicrítico, sem exceção normativa específica, entra em contato com mucosa íntegra. Após limpeza, exige no mínimo",
+    "options": [
+      "desinfecção de baixo nível.",
+      "secagem e armazenamento direto.",
+      "fricção apenas com detergente.",
+      "enxágue simples com água filtrada.",
+      "desinfecção de alto nível."
+    ],
+    "correct_index": 4,
+    "explanation": "O art. 12 exige no mínimo alto nível para semicríticos na regra geral. Baixo nível é insuficiente.",
+    "legal_ref": "RDC Anvisa 15/2012, arts. 11 a 14, processamento de produtos para saúde.",
+    "active": true
+  },
+  {
+    "id": "SIM2-44",
+    "discipline": "CE",
+    "topic_id": "CE-15",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "No CME, propõe-se colocar instrumentos críticos com resíduos secos diretamente na autoclave. Que etapa indispensável foi omitida?",
+    "options": [
+      "Desinfecção de baixo nível após o ciclo",
+      "Refrigeração do material contaminado",
+      "Limpeza prévia dos instrumentos",
+      "Imersão obrigatória em antibiótico",
+      "Armazenamento definitivo antes do ciclo"
+    ],
+    "correct_index": 2,
+    "explanation": "Resíduos podem prejudicar o processamento. A esterilização não substitui limpeza prévia.",
+    "legal_ref": "RDC Anvisa 15/2012, art. 11 e seção de limpeza.",
+    "active": true
+  },
+  {
+    "id": "SIM2-45",
+    "discipline": "CE",
+    "topic_id": "CE-19",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Ao retirar luvas após risco de exposição a fluidos, a profissional vai tocar o teclado. Qual ação se impõe antes de fazê-lo?",
+    "options": [
+      "Colocar novas luvas sobre as mãos sem higienização.",
+      "Higienizar as mãos imediatamente após retirar as luvas.",
+      "Aguardar o próximo contato direto com outro paciente.",
+      "Higienizar somente se identificar rasgo no material.",
+      "Reservar a higiene para o fim do registro eletrônico."
+    ],
+    "correct_index": 1,
+    "explanation": "Luvas não eliminam a indicação após risco de exposição. Aguardar o próximo paciente favorece contaminação ambiental.",
+    "legal_ref": "MS, Anvisa e Fiocruz, protocolos de identificação do paciente e higiene das mãos.",
+    "active": true
+  },
+  {
+    "id": "SIM2-46",
+    "discipline": "CE",
+    "topic_id": "CE-23",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Uma equipe muda a escala de trabalho após perceber que a distribuição de profissionais prejudica a continuidade clínica. Qual princípio da PNH liga diretamente essas dimensões?",
+    "options": [
+      "Regionalização por densidade tecnológica",
+      "Indissociabilidade entre atenção e gestão",
+      "Centralização das decisões de pessoal",
+      "Separação de clínica e planejamento",
+      "Adscrição exclusivamente geográfica"
+    ],
+    "correct_index": 1,
+    "explanation": "A escala de gestão interfere na produção do cuidado. Separar esses planos contradiz a PNH.",
+    "legal_ref": "MS, HumanizaSUS, Documento Base para Gestores e Trabalhadores, princípios, diretrizes e dispositivos.",
+    "active": true
+  },
+  {
+    "id": "SIM2-47",
+    "discipline": "CE",
+    "topic_id": "CE-20",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Ao receber uma notícia difícil, um usuário permanece em silêncio e chora. Segundo o SPIKES, a resposta mais adequada nesse momento é",
+    "options": [
+      "repetir imediatamente todos os dados técnicos mais rápido.",
+      "mudar de assunto para impedir expressão de tristeza.",
+      "encerrar a conversa sem combinar continuidade.",
+      "informar apenas familiares, excluindo o usuário lúcido.",
+      "reconhecer a emoção e oferecer tempo antes de prosseguir."
+    ],
+    "correct_index": 4,
+    "explanation": "O componente de emoções recomenda escuta empática. Repetir informações sem atender à reação pode dificultar a compreensão.",
+    "legal_ref": "MS, Manual de Cuidados Paliativos, 2ª ed., controle de sintomas e comunicação.",
+    "active": true
+  },
+  {
+    "id": "SIM2-48",
+    "discipline": "CE",
+    "topic_id": "CE-22",
+    "difficulty": 3,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Um paciente do SAD melhora e passa a necessitar apenas de cuidados espaçados por condição crônica estável, mantendo restrição ao lar. Qual transição é coerente?",
+    "options": [
+      "Manter AD3 indefinidamente devido à modalidade anterior.",
+      "Encerrar o cuidado domiciliar por haver estabilidade clínica.",
+      "Transferir ao ACS a responsabilidade clínica exclusiva.",
+      "Pactuar acompanhamento AD1 pela APS com transferência de informações.",
+      "Condicionar toda visita a nova internação hospitalar."
+    ],
+    "correct_index": 3,
+    "explanation": "A intensidade atual é compatível com AD1. A estabilidade não elimina a necessidade de seguimento no domicílio.",
+    "legal_ref": "Portaria GM/MS 3.005/2024, redação dos arts. 538 a 540 da Portaria de Consolidação 5/2017.",
+    "active": true
+  },
+  {
+    "id": "SIM2-49",
+    "discipline": "CE",
+    "topic_id": "CE-26",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Em determinado mês, havia 2.400 horas previstas e 144 horas de ausência não programada. Considerando somente essas ausências, qual o percentual sobre as horas previstas?",
+    "options": [
+      "5%",
+      "6,38%",
+      "14,4%",
+      "16,67%",
+      "6%"
+    ],
+    "correct_index": 4,
+    "explanation": "144 dividido por 2.400 vezes 100 dá 6%. Dividir pelas horas efetivamente trabalhadas levaria a cerca de 6,38%.",
+    "legal_ref": "Administração em enfermagem, ciclo PDCA, ponto de pedido e absenteísmo.",
+    "active": true
+  },
+  {
+    "id": "SIM2-50",
+    "discipline": "CE",
+    "topic_id": "CE-02",
+    "difficulty": 2,
+    "source": "simulado_fechado_2",
+    "context_text": "",
+    "stem": "Uma unidade tem 6 pacientes em cuidado mínimo, 4 em semi-intensivo e 2 em intensivo. Se dois dos pacientes mínimos passam a intermediários, mantendo os demais, qual a carga diária nova?",
+    "options": [
+      "104 horas",
+      "96 horas",
+      "100 horas",
+      "108 horas",
+      "112 horas"
+    ],
+    "correct_index": 0,
+    "explanation": "Agora são 4×4 + 2×6 + 4×10 + 2×18 = 104. O total de 100 corresponde à classificação anterior.",
+    "legal_ref": "Parecer Normativo COFEN 1/2024, unidades de internação, horas por categoria e IST. Resolução 743/2024, art. 1º.",
+    "active": true
+  }
+]

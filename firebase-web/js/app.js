@@ -566,6 +566,7 @@
   function pickQuestionsLocally({ mode, disc, topicId, count }) {
     const bank = ((state.snapshot && state.snapshot.questions) || []).slice();
     let pool = bank.filter((q) => {
+      if (q.source?.startsWith('simulado_fechado_')) return false;
       if (disc && disc !== 'todas' && q.discipline !== disc) return false;
       if (topicId && q.topic_id !== topicId) return false;
       if (mode === 'erros') return q.last_correct === false;
@@ -588,6 +589,25 @@
   }
 
   $('#btn-start-quiz').addEventListener('click', startQuiz);
+
+  $$('[data-book]').forEach(button => button.addEventListener('click', async () => {
+    const source = 'simulado_fechado_' + button.dataset.book;
+    const error = $('#book-error');
+    error.hidden = true;
+    const owner = state.snapshot.user.id;
+    $$('[data-book]').forEach(b => b.disabled = true);
+    try {
+      const { questions } = await API.request('POST', '/v1/quizzes/generate', { source, mode: 'prova', count: 50 });
+      if (state.snapshot?.user.id !== owner || $('#quiz-setup-wrap').hidden || state.activeTab !== 'simulado') return;
+      if (questions.length !== 50 || questions.some(q => q.source !== source)) throw new Error('Caderno indisponível.');
+      runQuiz(questions, { mode: 'prova', disc: 'todas', topicId: '', book: button.dataset.book });
+    } catch (err) {
+      error.textContent = err.message;
+      error.hidden = false;
+    } finally {
+      $$('[data-book]').forEach(b => b.disabled = false);
+    }
+  }));
 
   async function startQuiz() {
     const errEl = $('#quiz-setup-error');
@@ -634,6 +654,7 @@
     if (state.quiz && state.quiz.timerId) clearInterval(state.quiz.timerId);
     state.quiz = {
       mode: config.mode,
+      book: config.book,
       disc: config.disc,
       topicId: config.topicId || null,
       questions,
@@ -649,6 +670,12 @@
     const limit = 3 * 3600;
     state.quiz.timerId = setInterval(() => {
       state.quiz.elapsed = Math.floor((Date.now() - state.quiz.startedAt.getTime()) / 1000);
+      if (state.quiz.book && state.quiz.elapsed >= limit) {
+        state.quiz.elapsed = limit;
+        $('#map-sheet').hidden = true;
+        finishQuiz();
+        return;
+      }
       $('#q-timer').textContent = isExam ? fmtDur(Math.max(0, limit - state.quiz.elapsed)) : fmtDur(state.quiz.elapsed);
     }, 1000);
     $('#q-timer').textContent = isExam ? '3:00:00' : '00:00';
@@ -670,7 +697,7 @@
     $('#q-disc-badge').textContent = q.discipline;
     $('#q-disc-badge').className = `badge badge--${q.discipline.toLowerCase()}`;
     $('#q-topic-badge').textContent = q.topic_id;
-    $('#q-num').textContent = qz.index + 1;
+    $('#q-num').textContent = qz.book ? '#' + qz.book + ' · ' + (qz.index + 1) : qz.index + 1;
     $('#q-total').textContent = qz.questions.length;
     const answered = qz.answers.filter((x) => x !== null).length;
     $('#q-progress').style.width = `${(answered / qz.questions.length) * 100}%`;
