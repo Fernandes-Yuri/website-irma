@@ -38,10 +38,9 @@ import sound_designer  # noqa: E402
 TOKENROUTER_URL = 'https://api.tokenrouter.com/v1/chat/completions'
 TOKENROUTER_MODELS = [
     'deepseek/deepseek-v4.1-flash-1214-free',
-    'deepseek/deepseek-v4.1-flash-1214-free',
-    'deepseek/deepseek-v4.1-flash-1017-free',
 ]
 DEEPSEEK_URL = 'https://api.deepseek.com/v1/chat/completions'
+DEEPSEEK_BUILDER_FALLBACK_MODEL = 'deepseek-flash'
 DEEPSEEK_AUDITOR_MODEL = 'deepseek-v4-pro'
 
 POLLY_REGION = 'us-east-1'
@@ -312,7 +311,7 @@ def load_topic_and_evidence(topic_id: str, repo_root: str) -> tuple[dict, list[d
 
 
 # ================= HTTP LLM CALLER =================
-def call_openai_compat(url: str, api_key: str, model: str, messages: list[dict], temperature: float = 0.2, max_tokens: int = 12000) -> str:
+def call_openai_compat(url: str, api_key: str, model: str, messages: list[dict], temperature: float = 0.2, max_tokens: int = 12000, timeout: int = 180) -> str:
     payload = {
         'model': model,
         'messages': messages,
@@ -331,7 +330,7 @@ def call_openai_compat(url: str, api_key: str, model: str, messages: list[dict],
         method='POST',
     )
     try:
-        with urllib.request.urlopen(req, timeout=120) as r:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
             body = json.loads(r.read().decode('utf-8'))
             ch = body['choices'][0]
             msg = ch.get('message') or {}
@@ -516,6 +515,10 @@ def run_builder(
     if feedback:
         user_msg += f"\n\nCORRECOES OBRIGATORIAS DA TENTATIVA ANTERIOR (corrija 100% destes pontos):\n{feedback}"
 
+    builder_msgs = [
+        {'role': 'system', 'content': BUILDER_SYSTEM},
+        {'role': 'user', 'content': user_msg},
+    ]
     last_err = None
     for model in TOKENROUTER_MODELS:
         try:
@@ -523,19 +526,37 @@ def run_builder(
                 TOKENROUTER_URL,
                 cfg['TOKENROUTER_API_KEY'],
                 model,
-                [
-                    {'role': 'system', 'content': BUILDER_SYSTEM},
-                    {'role': 'user', 'content': user_msg},
-                ],
+                builder_msgs,
                 temperature=0.35,
                 max_tokens=16000,
+                timeout=150,
             )
             return extract_json_object(raw), model
         except Exception as exc:
             last_err = exc
             print(f"  [Builder] Falha em {model}: {exc}", flush=True)
             time.sleep(1.5)
-    raise RuntimeError(f"Todos os modelos free do TokenRouter falharam: {last_err}")
+
+    # Fallback de resiliencia: se o TokenRouter Free estiver degradado/timeout, usa deepseek-flash
+    # (modelo distinto do Auditor deepseek-v4-pro; continua passando 100% pelas Camadas 2 e 3)
+    if cfg.get('DEEPSEEK_API_KEY'):
+        print(f"  [Builder] TokenRouter indisponivel; acionando fallback {DEEPSEEK_BUILDER_FALLBACK_MODEL}...", flush=True)
+        try:
+            raw = call_openai_compat(
+                DEEPSEEK_URL,
+                cfg['DEEPSEEK_API_KEY'],
+                DEEPSEEK_BUILDER_FALLBACK_MODEL,
+                builder_msgs,
+                temperature=0.35,
+                max_tokens=16000,
+                timeout=180,
+            )
+            return extract_json_object(raw), f"deepseek-original/{DEEPSEEK_BUILDER_FALLBACK_MODEL}"
+        except Exception as exc:
+            last_err = exc
+            print(f"  [Builder] Falha no fallback {DEEPSEEK_BUILDER_FALLBACK_MODEL}: {exc}", flush=True)
+
+    raise RuntimeError(f"Todos os modelos do Construtor falharam: {last_err}")
 
 
 # ================= CAMADA 2: VALIDADOR DETERMINISTICO =================
