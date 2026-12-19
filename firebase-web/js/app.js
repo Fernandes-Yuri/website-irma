@@ -196,6 +196,8 @@
     const pad = (n) => String(n).padStart(2, '0');
 
     daysEl.textContent = String(days);
+    const daysWord = $('#cd-days-word');
+    if (daysWord) daysWord.textContent = days === 1 ? 'DIA' : 'DIAS';
     $('#cd-hours').textContent = pad(hours);
     $('#cd-mins').textContent = pad(mins);
     const secsEl = $('#cd-secs');

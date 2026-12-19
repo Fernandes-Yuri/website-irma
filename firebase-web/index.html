@@ -163,32 +163,37 @@
             </div>
 
             <div class="countdown-stage" aria-label="Contagem regressiva para a prova">
-              <div class="countdown-grid" role="timer" aria-live="off">
-                <div class="cd-unit cd-unit--days">
-                  <span class="cd-unit__num" id="cd-days">--</span>
-                  <span class="cd-unit__lbl">Dias</span>
+              <div class="cd-card" role="timer" aria-live="off">
+                <div class="cd-hero-days">
+                  <span class="cd-hero-days__num" id="cd-days">--</span>
+                  <div class="cd-hero-days__meta">
+                    <strong id="cd-days-word">DIAS</strong>
+                    <span>para a prova</span>
+                  </div>
                 </div>
-                <div class="cd-unit">
-                  <span class="cd-unit__num" id="cd-hours">--</span>
-                  <span class="cd-unit__lbl">Horas</span>
-                </div>
-                <div class="cd-unit">
-                  <span class="cd-unit__num" id="cd-mins">--</span>
-                  <span class="cd-unit__lbl">Min</span>
-                </div>
-                <div class="cd-unit cd-unit--secs">
-                  <span class="cd-unit__num" id="cd-secs">--</span>
-                  <span class="cd-unit__lbl">Seg</span>
-                </div>
-              </div>
 
-              <div class="cd-journey">
-                <div class="cd-journey__track" aria-hidden="true">
-                  <div class="cd-journey__fill" id="cd-bar-fill" style="width: 4%"></div>
+                <div class="cd-clock-pill" aria-label="Horas, minutos e segundos restantes">
+                  <span class="cd-seg">
+                    <b id="cd-hours">--</b><small>h</small>
+                  </span>
+                  <span class="cd-sep" aria-hidden="true">:</span>
+                  <span class="cd-seg">
+                    <b id="cd-mins">--</b><small>m</small>
+                  </span>
+                  <span class="cd-sep" aria-hidden="true">:</span>
+                  <span class="cd-seg cd-seg--sec">
+                    <b id="cd-secs">--</b><small>s</small>
+                  </span>
                 </div>
-                <div class="cd-journey__meta">
-                  <span id="cd-status-text">Rumo à prova · Jandira/SP</span>
-                  <strong id="cd-date-label">21/02/2027 · 08h</strong>
+
+                <div class="cd-journey">
+                  <div class="cd-journey__track" aria-hidden="true">
+                    <div class="cd-journey__fill" id="cd-bar-fill" style="width: 4%"></div>
+                  </div>
+                  <div class="cd-journey__meta">
+                    <span id="cd-status-text">Rumo à aprovação · Jandira/SP</span>
+                    <strong id="cd-date-label">21/02/2027 · 08h</strong>
+                  </div>
                 </div>
               </div>
             </div>
@@ -252,16 +257,14 @@
           </section>
         </div>
 
-        <section class="card" style="margin-top:0.9rem;">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;flex-wrap:wrap;">
-            <div style="min-width:0;flex:1;">
-              <strong style="display:block;font-size:0.96rem;">Exportar estudos em PDF (Gemini / ChatGPT)</strong>
-              <small class="muted">Leve seu progresso, erros e anotações em PDF pronto para tirar dúvidas com IA — funciona até offline.</small>
-            </div>
-            <button type="button" class="btn btn--outline" data-open-export>
-              <svg class="icon"><use href="#i-share"/></svg> Exportar PDF
-            </button>
+        <section class="card export-promo">
+          <div class="export-promo__copy">
+            <strong>Exportar estudos em PDF (Gemini / ChatGPT)</strong>
+            <p class="muted small">Leve seu progresso, erros e anotações em PDF pronto para tirar dúvidas com IA — funciona até offline.</p>
           </div>
+          <button type="button" class="btn btn--outline export-promo__btn" data-open-export>
+            <svg class="icon"><use href="#i-share"/></svg> Exportar PDF
+          </button>
         </section>
       </section>
 
