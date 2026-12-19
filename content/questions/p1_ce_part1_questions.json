@@ -568,14 +568,14 @@
     "context_text": "",
     "stem": "Uma puérpera e seu recém-nascido recebem alta da maternidade após parto vaginal sem intercorrências. Pela estratégia Primeira Semana Saúde Integral do Ministério da Saúde, quando deve ocorrer o primeiro acompanhamento na Atenção Primária e qual o foco da avaliação materna?",
     "options": [
-      "Na primeira semana pós-parto (idealmente entre o 7º e o 10º dia), avaliando mamas, amamentação, involução uterina, lóquios, períneo/cicatriz, estado emocional e anticoncepção.",
+      "Na primeira semana após a alta (em até 3 dias se RN de risco) com retorno/consulta precoce entre 7 e 10 dias pós-parto, avaliando mamas, amamentação, involução uterina, lóquios, períneo/cicatriz, estado emocional e anticoncepção.",
       "Apenas no 42º dia pós-parto na consulta de revisão final, sendo desnecessária visita precoce em partos normais.",
       "Somente após o retorno da menstruação, com foco restrito à escolha de método anticoncepcional.",
       "Exclusivamente se a puérpera apresentar febre ou sangramento intenso, não havendo consulta de rotina na 1ª semana.",
       "Aos 30 dias pós-parto, avaliando apenas o recém-nascido enquanto a mulher aguarda consulta ginecológica anual."
     ],
     "correct_index": 0,
-    "explanation": "A Primeira Semana Saúde Integral prevê visita domiciliar e consulta precoce da puérpera e do RN entre o 7º e o 10º dia pós-parto para identificar intercorrências precoces (infecção, mastite, dificuldades na amamentação, sofrimento psíquico), complementada pela revisão puerperal até o 42º dia.",
+    "explanation": "Segundo o CAB nº 32 (MS) e a Primeira Semana Saúde Integral, recomenda-se visita domiciliar na 1ª semana após a alta (em até 3 dias se o RN for classificado como de risco) e retorno da mulher e do RN à unidade entre 7 e 10 dias pós-parto para identificar intercorrências precoces, complementados pela consulta de puerpério até o 42º dia.",
     "legal_ref": "Ministério da Saúde, Caderno de Atenção Básica nº 32 (Pré-Natal e Puerpério) e Primeira Semana Saúde Integral.",
     "active": true
   },

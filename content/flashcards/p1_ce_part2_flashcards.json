@@ -155,8 +155,8 @@
   {
     "id": "FC3-CE-18-02",
     "topic_id": "CE-18",
-    "front": "Como o Art. 111 da Resolução COFEN nº 564/2017 classifica infrações leves, moderadas, graves e gravíssimas quanto ao dano à pessoa?",
-    "back": "Leve: sem debilidade; Moderada: debilidade temporária; Grave: perigo de morte (ou debilidade permanente/dano moral irremediável); Gravíssima: provoca a morte (ou debilidade permanente/dano moral irremediável).",
+    "front": "Como o Art. 111 (§§ 1º a 4º) da Resolução COFEN nº 564/2017 classifica infrações leves, moderadas, graves e gravíssimas quanto ao dano à pessoa?",
+    "back": "Art. 111 (§§ 1º a 4º): Leve (§1º): ofende integridade sem causar debilidade; Moderada (§2º): debilidade temporária; Grave (§3º): perigo de morte, debilidade permanente ou dano moral irremediável; Gravíssima (§4º): provoca a morte, debilidade permanente ou dano moral irremediável.",
     "hint": "Sem debilidade → temporária → perigo de morte → morte",
     "order_index": 2,
     "active": true
