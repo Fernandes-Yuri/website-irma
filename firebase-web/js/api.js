@@ -48,7 +48,7 @@ window.StudyAPI = (() => {
     }
 
     const data = await res.json().catch(() => ({}));
-    if (res.status === 401 && path !== '/v1/auth/session') {
+    if (res.status === 401 && path !== '/v1/auth/session' && path !== '/v1/auth/register' && path !== '/v1/auth/password') {
       setToken('');
       if (onUnauthorized) onUnauthorized();
       throw new Error('Sua sessão expirou. Entre novamente.');

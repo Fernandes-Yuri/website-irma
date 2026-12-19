@@ -6,11 +6,53 @@ import (
 	"net/http"
 	"strings"
 	"time"
+	"unicode/utf8"
 
 	"github.com/jackc/pgx/v5"
+	"github.com/jackc/pgx/v5/pgconn"
 
 	"github.com/Fernandes-Yuri/website-irma/backend/internal/auth"
 )
+
+var reservedSlugs = map[string]struct{}{
+	"admin":         {},
+	"administrador": {},
+	"root":          {},
+	"sistema":       {},
+	"system":        {},
+	"suporte":       {},
+	"support":       {},
+	"moderador":     {},
+	"staff":         {},
+	"api":           {},
+}
+
+func validateDisplayNameAndSlug(raw string) (displayName, slug, errMsg string) {
+	displayName = strings.TrimSpace(raw)
+	n := utf8.RuneCountInString(displayName)
+	if n < 2 || n > 40 {
+		return "", "", "Informe um nome ou apelido entre 2 e 40 caracteres."
+	}
+	slug = auth.NormalizeSlug(displayName)
+	if len(slug) < 2 || len(slug) > 36 {
+		return "", "", "Use letras ou números válidos para o nome."
+	}
+	if _, bad := reservedSlugs[slug]; bad {
+		return "", "", "Esse nome é reservado pelo sistema. Escolha outro."
+	}
+	return displayName, slug, ""
+}
+
+func validatePassword(pw string) string {
+	n := utf8.RuneCountInString(pw)
+	if n < 6 {
+		return "A senha precisa ter pelo menos 6 caracteres."
+	}
+	if len(pw) > 72 {
+		return "A senha deve ter no máximo 72 caracteres."
+	}
+	return ""
+}
 
 type loginRequest struct {
 	Slug        string `json:"slug"`
@@ -110,6 +152,163 @@ func (s *Server) handleLogout(w http.ResponseWriter, r *http.Request) {
 	sid := currentSessionID(r)
 	_, _ = s.pool.Exec(r.Context(), `DELETE FROM sessions WHERE id = $1::uuid`, sid)
 	s.writeJSON(w, http.StatusOK, map[string]any{"status": "logged_out"})
+}
+
+type registerRequest struct {
+	Name        string `json:"name"`
+	Password    string `json:"password"`
+	DeviceLabel string `json:"device_label"`
+}
+
+func (s *Server) handleRegister(w http.ResponseWriter, r *http.Request) {
+	ip := clientIP(r)
+	if !s.regLim.Allow(ip) {
+		s.writeError(w, http.StatusTooManyRequests, "RATE_LIMITED", "Muitos cadastros deste endereço. Tente novamente mais tarde.")
+		return
+	}
+
+	var req registerRequest
+	if err := s.readJSON(r, &req); err != nil {
+		s.writeError(w, http.StatusBadRequest, "INVALID_JSON", "Corpo JSON inválido.")
+		return
+	}
+
+	displayName, slug, nameErr := validateDisplayNameAndSlug(req.Name)
+	if nameErr != "" {
+		s.writeError(w, http.StatusBadRequest, "INVALID_NAME", nameErr)
+		return
+	}
+	pw := strings.TrimSpace(req.Password)
+	if pwErr := validatePassword(pw); pwErr != "" {
+		s.writeError(w, http.StatusBadRequest, "INVALID_PASSWORD", pwErr)
+		return
+	}
+
+	ctx := r.Context()
+	var exists int
+	if err := s.pool.QueryRow(ctx, `
+		SELECT 1 FROM users WHERE slug = $1 OR lower(display_name) = lower($2) LIMIT 1
+	`, slug, displayName).Scan(&exists); err == nil {
+		s.writeError(w, http.StatusConflict, "NAME_TAKEN", "Esse nome já está cadastrado. Escolha outro nome ou apelido (ex.: Maria S.).")
+		return
+	}
+
+	hash, err := auth.HashAccessCode(pw)
+	if err != nil {
+		s.logger.Error("register_hash_error", "err", err)
+		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao proteger a senha.")
+		return
+	}
+
+	var (
+		userID    string
+		examDate  time.Time
+		dailyGoal int
+	)
+	err = s.pool.QueryRow(ctx, `
+		INSERT INTO users (slug, display_name, role, access_code_hash, exam_date, daily_goal_minutes)
+		VALUES ($1, $2, 'student', $3, '2027-02-21', 60)
+		RETURNING id::text, exam_date, daily_goal_minutes
+	`, slug, displayName, hash).Scan(&userID, &examDate, &dailyGoal)
+	if err != nil {
+		var pgErr *pgconn.PgError
+		if errors.As(err, &pgErr) && pgErr.Code == "23505" {
+			s.writeError(w, http.StatusConflict, "NAME_TAKEN", "Esse nome já está cadastrado. Escolha outro nome ou apelido.")
+			return
+		}
+		s.logger.Error("register_insert_error", "err", err)
+		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Não foi possível concluir o cadastro.")
+		return
+	}
+
+	plainToken, tokenHash, err := auth.GenerateSessionToken()
+	if err != nil {
+		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao gerar sessão.")
+		return
+	}
+	expiresAt := time.Now().UTC().Add(time.Duration(s.cfg.SessionTTLDays) * 24 * time.Hour)
+	device := strings.TrimSpace(req.DeviceLabel)
+	if len(device) > 80 {
+		device = device[:80]
+	}
+	if _, err := s.pool.Exec(ctx, `
+		INSERT INTO sessions (user_id, token_hash, device_label, expires_at)
+		VALUES ($1::uuid, $2, $3, $4)
+	`, userID, tokenHash, device, expiresAt); err != nil {
+		s.logger.Error("register_session_error", "err", err)
+		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Conta criada, mas erro ao iniciar sessão. Tente entrar.")
+		return
+	}
+
+	s.writeJSON(w, http.StatusCreated, map[string]any{
+		"token":      plainToken,
+		"expires_at": expiresAt.Format(time.RFC3339),
+		"user": map[string]any{
+			"id":                 userID,
+			"slug":               slug,
+			"display_name":       displayName,
+			"role":               "student",
+			"exam_date":          examDate.Format("2006-01-02"),
+			"daily_goal_minutes": dailyGoal,
+		},
+	})
+}
+
+type changePasswordRequest struct {
+	CurrentPassword string `json:"current_password"`
+	NewPassword     string `json:"new_password"`
+}
+
+func (s *Server) handleChangePassword(w http.ResponseWriter, r *http.Request) {
+	uid := currentUserID(r)
+	sid := currentSessionID(r)
+
+	var req changePasswordRequest
+	if err := s.readJSON(r, &req); err != nil {
+		s.writeError(w, http.StatusBadRequest, "INVALID_JSON", "Corpo JSON inválido.")
+		return
+	}
+
+	cur := strings.TrimSpace(req.CurrentPassword)
+	next := strings.TrimSpace(req.NewPassword)
+	if cur == "" {
+		s.writeError(w, http.StatusBadRequest, "MISSING_FIELDS", "Informe sua senha atual.")
+		return
+	}
+	if pwErr := validatePassword(next); pwErr != "" {
+		s.writeError(w, http.StatusBadRequest, "INVALID_PASSWORD", pwErr)
+		return
+	}
+
+	ctx := r.Context()
+	var currentHash string
+	if err := s.pool.QueryRow(ctx, `SELECT access_code_hash FROM users WHERE id = $1::uuid`, uid).Scan(&currentHash); err != nil {
+		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao consultar conta.")
+		return
+	}
+	if !auth.VerifyAccessCode(cur, currentHash) {
+		s.writeError(w, http.StatusBadRequest, "INVALID_CURRENT_PASSWORD", "Senha atual incorreta.")
+		return
+	}
+
+	newHash, err := auth.HashAccessCode(next)
+	if err != nil {
+		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao atualizar senha.")
+		return
+	}
+
+	if _, err := s.pool.Exec(ctx, `
+		UPDATE users SET access_code_hash = $1, updated_at = now() WHERE id = $2::uuid
+	`, newHash, uid); err != nil {
+		s.logger.Error("change_password_db_error", "err", err)
+		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao salvar nova senha.")
+		return
+	}
+
+	// Revoga outras sessoes antigas, mantendo apenas o aparelho atual conectado
+	_, _ = s.pool.Exec(ctx, `DELETE FROM sessions WHERE user_id = $1::uuid AND id <> $2::uuid`, uid, sid)
+
+	s.writeJSON(w, http.StatusOK, map[string]any{"status": "password_updated"})
 }
 
 func (s *Server) handleMe(w http.ResponseWriter, r *http.Request) {

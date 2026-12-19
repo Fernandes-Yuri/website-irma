@@ -56,6 +56,7 @@
     <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 2v6h-6"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 22v-6h6"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/></symbol>
     <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
     <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
   </svg>
 
   <!-- TOAST DE ATUALIZAÇÃO DO APP -->
@@ -75,13 +76,18 @@
         </div>
       </div>
 
-      <h1 style="margin:0 0 0.4rem;font-size:1.38rem;">Sua memória de estudos</h1>
-      <p class="muted small" style="margin:0 0 1.2rem;">Sem cadastro e sem dados pessoais — apenas seu nome e sua senha para salvar progresso, anotações, simulados e flashcards entre celular e computador.</p>
+      <div class="seg-tabs" id="auth-mode-tabs" style="margin-bottom:1rem;">
+        <button type="button" class="is-active" data-auth-mode="login">Entrar</button>
+        <button type="button" data-auth-mode="register">Criar conta</button>
+      </div>
+
+      <h1 id="auth-heading" style="margin:0 0 0.4rem;font-size:1.38rem;">Sua memória de estudos</h1>
+      <p id="auth-subtitle" class="muted small" style="margin:0 0 1.1rem;">Sem e-mail e sem dados pessoais — apenas seu nome e sua senha para salvar progresso, anotações, simulados e flashcards entre celular e computador.</p>
 
       <form id="login-form" class="form-stack" novalidate>
         <label class="field">
-          <span>Nome</span>
-          <input type="text" id="login-name" name="name" autocomplete="username" autocapitalize="words" placeholder="Ex.: Ingrid" required>
+          <span>Nome ou apelido</span>
+          <input type="text" id="login-name" name="name" autocomplete="username" autocapitalize="words" placeholder="Ex.: Maria" required>
         </label>
         <label class="field">
           <span>Senha</span>
@@ -94,6 +100,28 @@
         </label>
         <p class="alert alert--error" id="login-error" role="alert" hidden></p>
         <button type="submit" class="btn btn--primary btn--lg btn--block" id="login-submit">Entrar</button>
+      </form>
+
+      <form id="register-form" class="form-stack" novalidate hidden>
+        <label class="field">
+          <span>Escolha seu nome ou apelido</span>
+          <input type="text" id="reg-name" name="name" autocomplete="username" autocapitalize="words" minlength="2" maxlength="40" placeholder="Ex.: Ana Paula" required>
+        </label>
+        <label class="field">
+          <span>Crie sua senha (mín. 6 caracteres)</span>
+          <div class="pass-wrap">
+            <input type="password" id="reg-pass" name="password" autocomplete="new-password" minlength="6" maxlength="72" placeholder="Escolha a senha que preferir" required>
+            <button type="button" class="pass-eye" id="btn-toggle-reg-pass" aria-label="Mostrar senha">
+              <svg class="icon"><use href="#i-eye"/></svg>
+            </button>
+          </div>
+        </label>
+        <label class="field">
+          <span>Confirme sua senha</span>
+          <input type="password" id="reg-pass2" name="password_confirm" autocomplete="new-password" minlength="6" maxlength="72" placeholder="Repita sua senha" required>
+        </label>
+        <p class="alert alert--error" id="reg-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn--primary btn--lg btn--block" id="reg-submit">Criar conta e entrar</button>
       </form>
 
       <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-top:1.25rem;padding-top:0.9rem;border-top:1px solid var(--border);font-size:0.8rem;" class="muted">
@@ -709,6 +737,9 @@
         <button type="button" class="btn btn--outline btn--block" data-open-export>
           <svg class="icon"><use href="#i-share"/></svg> Exportar PDF para IA (Gemini / ChatGPT)
         </button>
+        <button type="button" class="btn btn--outline btn--block" id="btn-open-password">
+          <svg class="icon"><use href="#i-lock"/></svg> Alterar minha senha
+        </button>
         <button type="button" class="btn btn--outline btn--block" id="btn-toggle-theme">
           <svg class="icon"><use href="#i-moon"/></svg>
           <span id="theme-label">Alternar modo escuro</span>
@@ -721,6 +752,43 @@
         </button>
         <p class="small muted" id="acc-sync-info" style="margin:0.25rem 0;"></p>
         <button type="button" class="btn btn--danger btn--block" id="btn-logout">Sair desta conta</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM SHEET: ALTERAR SENHA -->
+  <div class="sheet-backdrop" id="password-sheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-label="Alterar minha senha">
+      <div class="sheet__head">
+        <div>
+          <strong>Alterar minha senha</strong>
+          <div class="small muted">Escolha a senha que ficar melhor para você</div>
+        </div>
+        <button type="button" class="icon-btn icon-btn--ghost" id="pw-close" aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <form id="password-form" class="form-stack" novalidate>
+          <label class="field">
+            <span>Senha atual</span>
+            <input type="password" id="pw-current" autocomplete="current-password" placeholder="Digite sua senha atual" required>
+          </label>
+          <label class="field">
+            <span>Nova senha (mín. 6 caracteres)</span>
+            <div class="pass-wrap">
+              <input type="password" id="pw-new" autocomplete="new-password" minlength="6" maxlength="72" placeholder="Digite a nova senha" required>
+              <button type="button" class="pass-eye" id="btn-toggle-pw-new" aria-label="Mostrar nova senha">
+                <svg class="icon"><use href="#i-eye"/></svg>
+              </button>
+            </div>
+          </label>
+          <label class="field">
+            <span>Confirmar nova senha</span>
+            <input type="password" id="pw-confirm" autocomplete="new-password" minlength="6" maxlength="72" placeholder="Repita a nova senha" required>
+          </label>
+          <p class="alert alert--error" id="pw-error" role="alert" hidden></p>
+          <p class="alert alert--ok" id="pw-ok" role="status" hidden></p>
+          <button type="submit" class="btn btn--primary btn--lg btn--block" id="pw-submit">Salvar nova senha</button>
+        </form>
       </div>
     </div>
   </div>
