@@ -712,10 +712,29 @@ input:focus, textarea:focus, .select-input:focus {
   padding: 0.85rem 1rem;
   margin-bottom: 1rem;
 }
-@media (max-width: 440px) {
+.install-card__main {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+  flex: 1;
+}
+.install-card__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+@media (max-width: 460px) {
   .install-card {
     flex-direction: column;
     align-items: stretch;
+  }
+  .install-card__actions {
+    width: 100%;
+  }
+  .install-card__actions .btn {
+    flex: 1;
   }
 }
 .toast {
