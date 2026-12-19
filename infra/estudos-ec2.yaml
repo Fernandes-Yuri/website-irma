@@ -41,6 +41,16 @@ Resources:
             Action: sts:AssumeRole
       ManagedPolicyArns:
         - arn:aws:iam::aws:policy/AmazonSSMManagedInstanceCore
+      Policies:
+        - PolicyName: EstudosAudioFactoryPollyOnly
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: AllowPollySynthesizeOnly
+                Effect: Allow
+                Action:
+                  - polly:SynthesizeSpeech
+                Resource: "*"
       Tags:
         - Key: Project
           Value: estudos-irma

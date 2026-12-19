@@ -771,12 +771,11 @@ def mp3_duration_seconds(path: str) -> int:
 def synthesize_and_mix(cfg: dict, topic: dict, draft: dict, out_mp3: str) -> tuple[int, dict]:
     import boto3
 
-    polly = boto3.client(
-        'polly',
-        region_name=POLLY_REGION,
-        aws_access_key_id=cfg['AWS_ACCESS_KEY_ID'],
-        aws_secret_access_key=cfg['AWS_SECRET_ACCESS_KEY'],
-    )
+    polly_kwargs = {'region_name': POLLY_REGION}
+    if cfg.get('AWS_ACCESS_KEY_ID') and cfg.get('AWS_SECRET_ACCESS_KEY'):
+        polly_kwargs['aws_access_key_id'] = cfg['AWS_ACCESS_KEY_ID']
+        polly_kwargs['aws_secret_access_key'] = cfg['AWS_SECRET_ACCESS_KEY']
+    polly = boto3.client('polly', **polly_kwargs)
 
     total_chars = 0
     history_path = os.path.join(cfg['AUDIO_STATE_DIR'], 'sound_history.json')
