@@ -148,14 +148,50 @@
         </div>
 
         <div class="hero-banner">
-          <div>
-            <p class="eyebrow">Concurso 03/2026 · VUNESP</p>
-            <h1 id="welcome-title">Olá!</h1>
-            <p class="hero-sub">50 questões objetivas · Meta de 35 acertos</p>
+          <div class="hero-banner__top">
+            <span class="hero-pill">
+              <span class="hero-pill__dot" aria-hidden="true"></span>
+              Concurso 03/2026 · VUNESP
+            </span>
+            <span class="hero-date-chip" id="hero-exam-chip">21/02/2027</span>
           </div>
-          <div class="countdown-box">
-            <span class="countdown-box__num" id="stat-days">—</span>
-            <span class="countdown-box__lbl">dias para a prova<br>21/02/2027</span>
+
+          <div class="hero-banner__body">
+            <div class="hero-banner__copy">
+              <h1 id="welcome-title">Olá!</h1>
+              <p class="hero-sub">50 questões objetivas · Meta de 35+ acertos</p>
+            </div>
+
+            <div class="countdown-stage" aria-label="Contagem regressiva para a prova">
+              <div class="countdown-grid" role="timer" aria-live="off">
+                <div class="cd-unit cd-unit--days">
+                  <span class="cd-unit__num" id="cd-days">--</span>
+                  <span class="cd-unit__lbl">Dias</span>
+                </div>
+                <div class="cd-unit">
+                  <span class="cd-unit__num" id="cd-hours">--</span>
+                  <span class="cd-unit__lbl">Horas</span>
+                </div>
+                <div class="cd-unit">
+                  <span class="cd-unit__num" id="cd-mins">--</span>
+                  <span class="cd-unit__lbl">Min</span>
+                </div>
+                <div class="cd-unit cd-unit--secs">
+                  <span class="cd-unit__num" id="cd-secs">--</span>
+                  <span class="cd-unit__lbl">Seg</span>
+                </div>
+              </div>
+
+              <div class="cd-journey">
+                <div class="cd-journey__track" aria-hidden="true">
+                  <div class="cd-journey__fill" id="cd-bar-fill" style="width: 4%"></div>
+                </div>
+                <div class="cd-journey__meta">
+                  <span id="cd-status-text">Rumo à prova · Jandira/SP</span>
+                  <strong id="cd-date-label">21/02/2027 · 08h</strong>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 

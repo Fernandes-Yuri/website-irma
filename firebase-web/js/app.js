@@ -170,10 +170,66 @@
   const isAdmin = () => state.snapshot?.user.role === 'admin';
   const admin = StudyAdmin({ $, esc, API, isAdmin });
   let planDate;
+  let countdownTimerId = null;
+
+  function renderCountdown() {
+    const daysEl = $('#cd-days');
+    if (!daysEl) return;
+    const examIso = (state.snapshot && state.snapshot.user && state.snapshot.user.exam_date) || '2027-02-21';
+    const [y, m, d] = examIso.split('-');
+    const brDate = `${d}/${m}/${y}`;
+    const chip = $('#hero-exam-chip');
+    const lbl = $('#cd-date-label');
+    if (chip) chip.textContent = brDate;
+    if (lbl) lbl.textContent = `${brDate} · 08h`;
+
+    const targetMs = Date.parse(`${examIso}T08:00:00-03:00`);
+    const startMs = Date.parse('2026-12-18T00:00:00-03:00');
+    const nowMs = Date.now();
+    const diffMs = Math.max(0, targetMs - nowMs);
+    const totalSec = Math.floor(diffMs / 1000);
+
+    const days = Math.floor(totalSec / 86400);
+    const hours = Math.floor((totalSec % 86400) / 3600);
+    const mins = Math.floor((totalSec % 3600) / 60);
+    const secs = totalSec % 60;
+    const pad = (n) => String(n).padStart(2, '0');
+
+    daysEl.textContent = String(days);
+    $('#cd-hours').textContent = pad(hours);
+    $('#cd-mins').textContent = pad(mins);
+    const secsEl = $('#cd-secs');
+    if (secsEl) {
+      if (secsEl.textContent !== pad(secs)) {
+        secsEl.textContent = pad(secs);
+        secsEl.classList.add('is-tick');
+        setTimeout(() => secsEl.classList.remove('is-tick'), 180);
+      }
+    }
+
+    const totalSpan = Math.max(1, targetMs - startMs);
+    const elapsedPct = Math.max(3, Math.min(100, ((nowMs - startMs) / totalSpan) * 100));
+    const fillEl = $('#cd-bar-fill');
+    if (fillEl) fillEl.style.width = `${elapsedPct.toFixed(1)}%`;
+
+    const stEl = $('#cd-status-text');
+    if (stEl) {
+      stEl.textContent = diffMs === 0 ? 'Hoje é o dia da prova! Boa prova!' : 'Rumo à aprovação · Jandira/SP';
+    }
+  }
+
+  function startCountdownClock() {
+    renderCountdown();
+    if (countdownTimerId) clearInterval(countdownTimerId);
+    countdownTimerId = setInterval(() => {
+      if (!document.hidden) renderCountdown();
+    }, 1000);
+  }
+
   function updatePlan() {
     planDate = guide.today();
     guide.weekly(state.snapshot, planDate);
-    if (state.snapshot) $('#stat-days').textContent = Math.max(0, (Date.parse(state.snapshot.user.exam_date || '2027-02-21') - Date.parse(planDate)) / 86400000);
+    startCountdownClock();
   }
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) updatePlan();
