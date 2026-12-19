@@ -246,7 +246,7 @@ window.StudyReports = (() => {
     doc.write('Cargo: Enfermeira do Sistema Municipal de Saude de Jandira/SP');
     doc.write('Edital: 03/2026 | Banca: Fundacao VUNESP (PJAN2603) | 46 vagas | Data da prova: 21/02/2027');
     doc.write('Estrutura da prova: 50 questoes objetivas (10 Lingua Portuguesa + 10 Politica de Saude + 30 Conhecimentos Especificos de Enfermagem). Meta recomendada: >= 70% (35+ acertos).');
-    doc.write(`Aluna: ${user.display_name || 'Ingrid'} | Meta diaria flexivel: ${user.daily_goal_minutes || 60} min | Faltam ${user.days_until_exam ?? '-'} dias para a prova.`);
+    doc.write(`Estudante: ${user.display_name || 'Estudante'} | Meta diaria flexivel: ${user.daily_goal_minutes || 60} min | Faltam ${user.days_until_exam ?? '-'} dias para a prova.`);
 
     doc.section('2. Resumo Executivo do Progresso');
     doc.write(`Topicos revisados/dominados: ${summary.topics_completed || 0} de ${summary.topics_total || topics.length} (${summary.topics_in_progress || 0} em estudo)`);
@@ -322,9 +322,9 @@ window.StudyReports = (() => {
     doc.section('8. Instrucoes Sugeridas para a IA (Gemini / ChatGPT)');
     doc.write(buildAIPrompt(snapshot), { size: 9.5 });
 
-    return deliverPdf(doc.pdf, `Dossie-Estudos-${user.slug || 'ingrid'}-${stamp}`, {
+    return deliverPdf(doc.pdf, `Dossie-Estudos-${user.slug || 'estudante'}-${stamp}`, {
       preferShare: opts.preferShare,
-      shareTitle: `Dossie de Estudos - ${user.display_name || 'Ingrid'}`,
+      shareTitle: `Dossie de Estudos - ${user.display_name || 'Estudante'}`,
       shareText: 'Meu dossie completo de estudos (VUNESP Enfermeira SMS Jandira) para analisar no Gemini ou ChatGPT.'
     });
   }
@@ -370,7 +370,7 @@ window.StudyReports = (() => {
     doc.section('Sugestao de Pedido para Gemini / ChatGPT');
     doc.write('Anexe este PDF e peca: "Explique por que errei cada conceito acima no contexto da banca VUNESP, aponte as pegadinhas e crie 5 questoes parecidas para eu treinar. Use apenas normas vigentes (SUS, COFEN 736/2024, Resolucoes SS-SP)."', { size: 9.5 });
 
-    return deliverPdf(doc.pdf, `Caderno-Erros-${user.slug || 'ingrid'}-${stamp}`, {
+    return deliverPdf(doc.pdf, `Caderno-Erros-${user.slug || 'estudante'}-${stamp}`, {
       preferShare: opts.preferShare,
       shareTitle: 'Caderno de Erros - Enfermeira SMS VUNESP',
       shareText: 'Caderno de erros e pontos fracos para revisar com Gemini/ChatGPT.'
@@ -399,7 +399,7 @@ window.StudyReports = (() => {
       }
     }
 
-    return deliverPdf(doc.pdf, `Anotacoes-${user.slug || 'ingrid'}-${stamp}`, {
+    return deliverPdf(doc.pdf, `Anotacoes-${user.slug || 'estudante'}-${stamp}`, {
       preferShare: opts.preferShare,
       shareTitle: 'Minhas Anotacoes de Estudo - Enfermeira SMS',
       shareText: 'Minhas anotacoes pessoais dos topicos do edital 03/2026.'

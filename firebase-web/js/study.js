@@ -17,7 +17,8 @@ window.StudyGuide = ({ esc, openTopicSheet, switchTab }) => {
     if (!snapshot) return;
     if (day >= '2027-02-21') {
       plan.hidden = day > '2027-02-21';
-      plan.textContent = 'Hoje é o dia da prova. Boa prova, Ingrid!';
+      const who = snapshot.user && snapshot.user.display_name ? `, ${snapshot.user.display_name}` : '';
+      plan.textContent = `Hoje é o dia da prova. Boa prova${who}!`;
       return;
     }
     plan.hidden = false;
