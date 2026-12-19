@@ -1,6 +1,8 @@
 /* Trilha Flexível Sem Culpa + Estudo Guiado (1 toque) + Renderizador de Fichas */
-window.StudyGuide = ({ esc, openTopicSheet, switchTab }) => {
+(() => {
   'use strict';
+
+  window.StudyGuide = ({ esc, openTopicSheet, switchTab }) => {
 
   const plan = document.querySelector('#weekly-plan');
   const blocks = [
@@ -167,4 +169,5 @@ window.StudyGuide = ({ esc, openTopicSheet, switchTab }) => {
   }
 
   return { weekly, sheet, today };
-};
+  };
+})();

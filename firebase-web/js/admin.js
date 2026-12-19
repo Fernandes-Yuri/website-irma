@@ -1,6 +1,8 @@
 /* Painel Admin Multi-Usuário + Reset de Senha + Fábrica Autônoma + Limpeza de Sessões */
-window.StudyAdmin = ({ $, esc, API, isAdmin }) => {
+(() => {
   'use strict';
+
+  window.StudyAdmin = ({ $, esc, API, isAdmin }) => {
 
   const body = $('#admin-body');
   const sheet = $('#admin-sheet');
@@ -187,4 +189,5 @@ window.StudyAdmin = ({ $, esc, API, isAdmin }) => {
   $('#admin-open').onclick = $('#admin-refresh').onclick = load;
   $('#admin-close').onclick = close;
   return { close };
-};
+  };
+})();

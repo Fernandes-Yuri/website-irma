@@ -1401,6 +1401,11 @@
     if (tabParam && TAB_TITLES[tabParam]) switchTab(tabParam);
   }
 
+  // Remove eventuais credenciais da URL caso um envio nativo antigo tenha deixado query string
+  if (location.search && /[?&](password|name)=/i.test(location.search)) {
+    try { history.replaceState(null, '', location.pathname + location.hash); } catch (_) {}
+  }
+
   PWA.init();
   Audio.init();
 
