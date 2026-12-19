@@ -454,6 +454,7 @@ REGRAS ABSOLUTAS ANTI-ALUCINACAO E DE ESTILO:
    - NUNCA repita a mesma saudacao padrao de inicio de outros episodios; siga o estilo de abertura sorteado para este episodio.
    - NUNCA use fechamento generico igual em todos os audios; o fechamento DEVE ser criativo e conectado ao contexto especifico do tema tratado neste episodio.
 5. O texto dos blocos sera lido diretamente por sintese de voz (AWS Polly Generative): NAO use markdown (**negrito**, #, listas com hifen), NAO use URLs, NAO use SSML, NAO use emojis. Use frases curtas, pontuacao clara e transicoes naturais de fala.
+   UNICA MARCACAO ESPECIAL PERMITIDA: sempre que voce fizer uma pergunta direta para a ouvinte pensar antes de revelar a resposta (na abertura, em um conceito ou na pegadinha VUNESP), insira exatamente o marcador [PAUSA_PERGUNTA] logo apos o ponto de interrogacao e antes da resposta! Exemplo: "Na ordem, quais sao as vias? [PAUSA_PERGUNTA] Se voce pensou intramuscular e oral, acertou." Use de 1 a 3 marcadores [PAUSA_PERGUNTA] por episodio para dar tempo real de pensamento com efeito sonoro suave.
 6. Tamanho total somado dos blocos: entre 3.200 e 4.500 caracteres (aprox. 4 a 5 minutos de audio).
 7. Divida o roteiro em 4 ou 5 blocos com tipos exatos dentro de: "abertura", "conceito", "pegadinha", "fechamento".
    - Sempre comece com "abertura", tenha 1 ou 2 blocos "conceito", 1 bloco "pegadinha" (armadilhas da VUNESP) e termine com "fechamento" (resumo criativo e contextualizado ao assunto).
@@ -595,6 +596,13 @@ def validate_deterministic(
     if total_chars < 2400 or total_chars > 5200:
         errors.append(f'Tamanho total do roteiro fora da faixa ideal 2400..5200 chars (atual: {total_chars}).')
 
+    # Regra de pausa interativa entre pergunta e resposta ([PAUSA_PERGUNTA])
+    pause_tags = re.findall(r'\[PAUSA_PERGUNTA\]', full_script)
+    if len(pause_tags) < 1:
+        errors.append('Inclua pelo menos 1 momento interativo com o marcador [PAUSA_PERGUNTA] exatamente entre uma pergunta de revisao e a sua resposta.')
+    elif len(pause_tags) > 4:
+        errors.append(f'Muitos marcadores [PAUSA_PERGUNTA] ({len(pause_tags)}); use no maximo 3 por episodio.')
+
     # Regra estrita: zero mencao ao nome pessoal "Ingrid" (material compartilhavel entre colegas)
     if re.search(r'\bingrid\b', f'{title} {desc} {full_script}', re.I):
         errors.append('PROIBIDO citar o nome "Ingrid" no titulo, descricao ou roteiro. Reescreva de forma neutra com "voce".')
@@ -670,7 +678,7 @@ Audite RIGOROSAMENTE:
 1. Cada frase factual, prazo, numero, dose, competencia, atribuicao ou nome de lei no ROTEIRO_PROPOSTO esta 100% sustentado pelo EVIDENCE_PACK?
 2. O modelo construtor inventou alguma historia, estatistica, caso clinico ficticio ou dado "de memoria" fora do EVIDENCE_PACK? (Exemplos didaticos claramente genericos de fala como "imagine que voce esta na hora da prova" sao OK; dados tecnicos, normas, numeros ou casos clinicos inventados sao PROIBIDOS.)
 3. Ha qualquer contradicao normativa (ex.: COFEN 358/2009 como vigente, SS-SP 88/2024 como vigente, data de prova errada)?
-4. O texto esta natural, claro, sem citar o nome proprio "Ingrid" (deve ser neutro para qualquer candidata/candidato), com abertura natural e fechamento contextualizado ao assunto, limpo para ser narrado em voz alta?
+4. O texto esta natural, claro, sem citar o nome proprio "Ingrid" (deve ser neutro para qualquer candidata/candidato), com abertura natural e fechamento contextualizado ao assunto, limpo para ser narrado em voz alta? (Nota: a marcacao [PAUSA_PERGUNTA] entre uma pergunta e a resposta e valida e sera substituida por pausa sonora na pos-producao.)
 
 CRITERIO DE VEREDITO:
 - "APPROVED": SOMENTE se 100% das afirmacoes factuais tiverem lastro no EVIDENCE_PACK, hallucination_risk == "NONE", unsupported_claims == [] e factual_score >= 95.
@@ -778,25 +786,35 @@ def synthesize_and_mix(cfg: dict, topic: dict, draft: dict, out_mp3: str) -> tup
     with tempfile.TemporaryDirectory(prefix='estudos_polly_') as tmp:
         block_mp3s = []
         block_types = []
+        seg_num = 0
         for idx, b in enumerate(draft['blocks']):
             btype = b['type']
             btext = b['text'].strip()
-            chunks = chunk_text_for_polly(btext)
-            part_path = os.path.join(tmp, f'block_{idx:02d}_{btype}.mp3')
-            with open(part_path, 'wb') as out_f:
-                for ch in chunks:
-                    total_chars += len(ch)
-                    resp = polly.synthesize_speech(
-                        Engine=POLLY_ENGINE,
-                        LanguageCode='pt-BR',
-                        VoiceId=POLLY_VOICE,
-                        OutputFormat='mp3',
-                        SampleRate='24000',
-                        Text=ch,
-                    )
-                    out_f.write(resp['AudioStream'].read())
-            block_mp3s.append(part_path)
-            block_types.append(btype)
+            subparts = [p.strip() for p in re.split(r'\[PAUSA_PERGUNTA\]', btext)]
+            for sub_i, subpart in enumerate(subparts):
+                if sub_i > 0:
+                    # Pausa de pensamento com efeito sonoro variado exatamente entre pergunta e resposta
+                    block_mp3s.append('')
+                    block_types.append('pausa_pergunta')
+                if not subpart:
+                    continue
+                chunks = chunk_text_for_polly(subpart)
+                part_path = os.path.join(tmp, f'seg_{seg_num:02d}_{btype}.mp3')
+                seg_num += 1
+                with open(part_path, 'wb') as out_f:
+                    for ch in chunks:
+                        total_chars += len(ch)
+                        resp = polly.synthesize_speech(
+                            Engine=POLLY_ENGINE,
+                            LanguageCode='pt-BR',
+                            VoiceId=POLLY_VOICE,
+                            OutputFormat='mp3',
+                            SampleRate='24000',
+                            Text=ch,
+                        )
+                        out_f.write(resp['AudioStream'].read())
+                block_mp3s.append(part_path)
+                block_types.append(btype if sub_i == 0 else 'continuacao')
 
         mix_meta = sound_designer.assemble_episode(
             block_mp3s=block_mp3s,
@@ -992,7 +1010,10 @@ def process_topic(cfg: dict, topic_id: str, repo_root: str, dry_run: bool = Fals
         print(f"=== [{topic_id}] QUARENTENA (nao gastou AWS Polly) ===", flush=True)
         return {'topic_id': topic_id, 'status': 'quarantined', 'audit': last_audit}
 
-    transcript = '\n\n'.join(b['text'].strip() for b in draft['blocks'])
+    transcript = '\n\n'.join(
+        re.sub(r'\s*\[PAUSA_PERGUNTA\]\s*', ' ... ', b['text'].strip())
+        for b in draft['blocks']
+    )
 
     if dry_run:
         out_dir = os.path.join(repo_root, 'content', 'audios', 'out')

@@ -120,6 +120,14 @@ def _synth_notes(notes: list[tuple[float, float, float]], dur: float, gain: floa
     return out
 
 
+THINK_CUES = [
+    'think_soft_ticks',
+    'think_pluck_count',
+    'think_mellow_swell',
+    'think_glass_pulse',
+]
+
+
 def ensure_cue_wav(cue_name: str, cache_dir: str) -> str:
     path = os.path.join(cache_dir, f'{cue_name}.wav')
     if os.path.isfile(path):
@@ -177,6 +185,34 @@ def ensure_cue_wav(cue_name: str, cache_dir: str) -> str:
         ], dur=1.55, gain=0.11)
     elif cue_name == 'outro_minimal_end':
         samples = _synth_chord([261.63, 329.63, 392.00], dur=1.10, gain=0.10, attack=0.06, tau=0.55)
+    elif cue_name == 'think_soft_ticks':
+        # 3 toques suaves tipo marimba/madeira (tempo de pensar) + leve brilho de revelacao (~2.1s)
+        samples = _synth_notes([
+            (0.22, 330.00, 0.11),
+            (0.76, 330.00, 0.11),
+            (1.30, 392.00, 0.12),
+            (1.78, 523.25, 0.24),
+        ], dur=2.15, gain=0.12)
+    elif cue_name == 'think_pluck_count':
+        # 3 notas ascendentes suaves "1... 2... 3..." para a ouvinte formular a resposta (~2.1s)
+        samples = _synth_notes([
+            (0.20, 293.66, 0.18),
+            (0.75, 369.99, 0.18),
+            (1.30, 440.00, 0.20),
+            (1.80, 587.33, 0.26),
+        ], dur=2.20, gain=0.11)
+    elif cue_name == 'think_mellow_swell':
+        # Acorde calmo respirando enquanto pensa + toque sutil antes da resposta (~2.1s)
+        base = _synth_chord([293.66, 369.99, 440.00, 554.37], dur=1.75, gain=0.10, attack=0.35, tau=0.95)
+        ping = _synth_notes([(1.65, 587.33, 0.28)], dur=2.15, gain=0.11)
+        samples = [ping[i] + (base[i] if i < len(base) else 0.0) for i in range(len(ping))]
+    elif cue_name == 'think_glass_pulse':
+        # 2 pulsos cristalinos espacados, minimalista e elegante (~2.0s)
+        samples = _synth_notes([
+            (0.28, 440.00, 0.30),
+            (1.05, 523.25, 0.32),
+            (1.68, 659.25, 0.24),
+        ], dur=2.05, gain=0.10)
     else:
         samples = [0.0] * int(0.4 * SAMPLE_RATE)
 
@@ -233,12 +269,16 @@ def assemble_episode(
         # Fallback limpo caso rode sem ffmpeg instalado (concatena frames MP3 24kHz da Polly)
         with open(output_mp3, 'wb') as out:
             for p in block_mp3s:
+                if not p:
+                    continue
                 with open(p, 'rb') as f:
                     out.write(f.read())
         return {'mixed_with_ffmpeg': False, 'profile': sound_plan['name'], 'stingers_used': []}
 
     stingers_used = []
     pause_sec = float(sound_plan.get('pause_sec', 0.65))
+    think_offset = int(hashlib.sha256(sound_plan['name'].encode()).hexdigest()[:4], 16)
+    think_count = 0
 
     with tempfile.TemporaryDirectory(prefix='estudos_mix_') as tmp:
         cues_dir = cue_cache_dir or os.path.join(tmp, 'cues')
@@ -253,7 +293,7 @@ def assemble_episode(
             idx += 1
             cmd = [ffmpeg_bin, '-y', '-v', 'error', '-i', src_path]
             if is_cue:
-                cmd += ['-af', 'volume=0.85,aresample=24000']
+                cmd += ['-af', 'volume=0.95,aresample=24000']
             else:
                 # Trim harsh silence at Polly edges while keeping natural breathing
                 cmd += ['-af', 'aresample=24000']
@@ -274,10 +314,22 @@ def assemble_episode(
             stingers_used.append(sound_plan['intro'])
             add_pause(0.18)
 
-        # Blocos falados nos cortes exatos
+        # Blocos falados nos cortes exatos + pausas interativas [PAUSA_PERGUNTA]
         stinger_budget = 2
-        for i, (mp3_path, btype) in enumerate(zip(block_mp3s, block_types)):
-            if i > 0:
+        prev_was_think = False
+        spoken_idx = 0
+        for mp3_path, btype in zip(block_mp3s, block_types):
+            if btype == 'pausa_pergunta':
+                cue_name = THINK_CUES[(think_offset + think_count) % len(THINK_CUES)]
+                think_count += 1
+                add_pause(0.18)
+                add_audio(ensure_cue_wav(cue_name, cues_dir), is_cue=True)
+                stingers_used.append(cue_name)
+                add_pause(0.22)
+                prev_was_think = True
+                continue
+
+            if spoken_idx > 0 and not prev_was_think:
                 cue_key = None
                 if btype == 'pegadinha' and sound_plan.get('pivot_pegadinha') and stinger_budget > 0:
                     cue_key = sound_plan['pivot_pegadinha']
@@ -293,7 +345,10 @@ def assemble_episode(
                 else:
                     add_pause(pause_sec)
 
-            add_audio(mp3_path, is_cue=False)
+            prev_was_think = False
+            if mp3_path:
+                add_audio(mp3_path, is_cue=False)
+                spoken_idx += 1
 
         # Outro suave (opcional conforme perfil)
         if sound_plan.get('outro'):
