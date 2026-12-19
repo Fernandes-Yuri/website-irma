@@ -17,6 +17,23 @@
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/study.css">
+  <style>
+    html.has-session #view-login { display: none !important; }
+    html:not(.has-session) #view-app { display: none !important; }
+  </style>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('estudos_enf_theme');
+        if (t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+        if (localStorage.getItem('estudos_enf_token')) {
+          document.documentElement.classList.add('has-session');
+        }
+      } catch (_) {}
+    })();
+  </script>
 </head>
 <body>
 
