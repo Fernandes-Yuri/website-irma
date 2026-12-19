@@ -47,7 +47,7 @@ func (s *Server) handleGenerateQuiz(w http.ResponseWriter, r *http.Request) {
 		rows pgx.Rows
 		err  error
 	)
-	closed := req.Source == "simulado_fechado_1" || req.Source == "simulado_fechado_2"
+	closed := req.Source == "simulado_fechado_1" || req.Source == "simulado_fechado_2" || req.Source == "simulado_fechado_3"
 	if closed {
 		mode, req.Count = "prova", 50
 	}
@@ -71,7 +71,7 @@ func (s *Server) handleGenerateQuiz(w http.ResponseWriter, r *http.Request) {
 			       q.stem, q.options_json, q.correct_index, q.explanation, q.legal_ref
 			FROM questions q
 			JOIN latest l ON l.question_id = q.id
-			WHERE q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')
+			WHERE q.active = true AND q.source NOT LIKE 'simulado_fechado_%'
 			  AND ($5 = '' OR q.source = $5)
 			  AND l.is_correct = false
 			  AND ($2 = '' OR q.discipline = $2)
@@ -84,7 +84,7 @@ func (s *Server) handleGenerateQuiz(w http.ResponseWriter, r *http.Request) {
 			SELECT q.id, q.discipline, q.topic_id, q.difficulty, q.source, q.context_text,
 			       q.stem, q.options_json, q.correct_index, q.explanation, q.legal_ref
 			FROM questions q
-			WHERE q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')
+			WHERE q.active = true AND q.source NOT LIKE 'simulado_fechado_%'
 			  AND ($5 = '' OR q.source = $5)
 			  AND ($2 = '' OR q.discipline = $2)
 			  AND ($3 = '' OR q.topic_id = $3)
@@ -110,7 +110,7 @@ func (s *Server) handleGenerateQuiz(w http.ResponseWriter, r *http.Request) {
 			       q.stem, q.options_json, q.correct_index, q.explanation, q.legal_ref
 			FROM questions q
 			LEFT JOIN stats st ON st.question_id = q.id
-			WHERE q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')
+			WHERE q.active = true AND q.source NOT LIKE 'simulado_fechado_%'
 			  AND ($5 = '' OR q.source = $5)
 			  AND ($2 = '' OR q.discipline = $2)
 			  AND ($3 = '' OR q.topic_id = $3)

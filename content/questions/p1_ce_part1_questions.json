@@ -1,0 +1,602 @@
+[
+  {
+    "id": "CE-301",
+    "discipline": "CE",
+    "topic_id": "CE-01",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em uma Unidade Básica de Saúde, a enfermeira realiza consultas de puericultura e de acompanhamento de hipertensos. De acordo com a Resolução COFEN nº 736/2024, que revogou a Resolução COFEN nº 358/2009 (revogada), a Consulta de Enfermagem deve ser",
+    "options": [
+      "restrita a serviços hospitalares de média e alta complexidade, sendo opcional na Atenção Primária.",
+      "organizada e registrada formalmente conforme as cinco etapas do Processo de Enfermagem.",
+      "documentada exclusivamente por meio de anotações pontuais de enfermagem sem plano assistencial.",
+      "substituída pela prescrição médica sempre que o usuário estiver estável em seguimento ambulatorial.",
+      "estruturada em apenas três etapas, dispensando o diagnóstico e a evolução na rede básica."
+    ],
+    "correct_index": 1,
+    "explanation": "Pelo Art. 5º da Resolução COFEN nº 736/2024, a Consulta de Enfermagem deve ser organizada e registrada conforme as cinco etapas do Processo de Enfermagem em todo contexto socioambiental onde ocorre o cuidado, incluindo a Atenção Primária.",
+    "legal_ref": "Resolução COFEN nº 736/2024, arts. 1º e 5º (revogou a Resolução COFEN nº 358/2009, revogada).",
+    "active": true
+  },
+  {
+    "id": "CE-302",
+    "discipline": "CE",
+    "topic_id": "CE-01",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao implantar o Processo de Enfermagem em um pronto-socorro municipal, a equipe discute qual fundamentação conceitual é exigida pela Resolução COFEN nº 736/2024. Segundo o Art. 2º dessa norma, o Processo de Enfermagem deve estar fundamentado em suporte teórico que",
+    "options": [
+      "se limite obrigatoriamente a uma única teoria clássica de enfermagem, vedada a associação de modelos.",
+      "exclua o uso de escalas de predição de risco, por serem instrumentos exclusivos da área médica.",
+      "substitua os Sistemas de Linguagem Padronizada por descrições livres sem padronização clínica.",
+      "se restrinja a protocolos administrativos locais, dispensando referenciais baseados em evidências.",
+      "possa associar teorias e modelos de cuidado, Sistemas de Linguagem Padronizada, escalas validadas e protocolos baseados em evidências."
+    ],
+    "correct_index": 4,
+    "explanation": "O Art. 2º da Resolução COFEN nº 736/2024 dispõe expressamente que o suporte teórico do Processo de Enfermagem pode associar entre si teorias e modelos de cuidado, Sistemas de Linguagem Padronizada, instrumentos validados de predição de risco e protocolos baseados em evidências.",
+    "legal_ref": "Resolução COFEN nº 736/2024, arts. 2º e 3º.",
+    "active": true
+  },
+  {
+    "id": "CE-303",
+    "discipline": "CE",
+    "topic_id": "CE-01",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "No registro do Processo de Enfermagem em prontuário eletrônico, conforme os Arts. 6º, 7º e 8º da Resolução COFEN nº 736/2024, cabe aos Técnicos e Auxiliares de Enfermagem, sob orientação e supervisão do Enfermeiro,",
+    "options": [
+      "realizar as Anotações de Enfermagem, implementar os cuidados prescritos e efetuar a respectiva checagem.",
+      "elaborar o Diagnóstico de Enfermagem em pacientes classificados como de cuidados mínimos.",
+      "redigir a Evolução de Enfermagem para revisar as metas assistenciais ao término de cada plantão.",
+      "definir a Prescrição de Enfermagem de rotina quando não houver enfermeiro disponível no setor.",
+      "assumir o registro integral de todas as cinco etapas do Processo de Enfermagem no prontuário."
+    ],
+    "correct_index": 0,
+    "explanation": "Diagnóstico e Prescrição de Enfermagem são privativos do Enfermeiro (Art. 6º), a quem compete também o registro integral das etapas do PE (Art. 8º). Técnicos e Auxiliares participam executando cuidados prescritos, checando-os e registrando as Anotações de Enfermagem.",
+    "legal_ref": "Resolução COFEN nº 736/2024, arts. 6º, 7º e 8º; Lei nº 7.498/1986, arts. 11, 12, 13 e 15.",
+    "active": true
+  },
+  {
+    "id": "CE-304",
+    "discipline": "CE",
+    "topic_id": "CE-01",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na admissão hospitalar de um idoso acamado, a enfermeira realiza entrevista, exame físico, analisa exames laboratoriais e aplica a escala de Braden. Quarenta e oito horas depois, ela compara a condição cutânea com os resultados esperados para decidir se mantém ou altera as intervenções. Pela Resolução COFEN nº 736/2024, essas duas ações correspondem, respectivamente, às etapas de",
+    "options": [
+      "Histórico de Enfermagem e Avaliação de Enfermagem.",
+      "Diagnóstico de Enfermagem e Planejamento de Enfermagem.",
+      "Avaliação de Enfermagem e Evolução de Enfermagem.",
+      "Coleta de Dados e Implementação de Enfermagem.",
+      "Planejamento de Enfermagem e Anotação de Enfermagem."
+    ],
+    "correct_index": 2,
+    "explanation": "A Resolução COFEN nº 736/2024 (que substituiu a Resolução COFEN nº 358/2009, revogada) denomina a 1ª etapa de Avaliação de Enfermagem (coleta de dados subjetivos e objetivos, exames e escalas) e a 5ª etapa de Evolução de Enfermagem (avaliação dos resultados alcançados para revisão do PE).",
+    "legal_ref": "Resolução COFEN nº 736/2024, art. 4º, §§ 1º e 5º (revogou a Resolução COFEN nº 358/2009, revogada).",
+    "active": true
+  },
+  {
+    "id": "CE-305",
+    "discipline": "CE",
+    "topic_id": "CE-01",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Durante atividade de educação permanente, a coordenação de enfermagem esclarece a distinção operacional entre SAE e Processo de Enfermagem (PE) à luz da legislação vigente. Assinale a afirmação correta.",
+    "options": [
+      "O Processo de Enfermagem ocorre em sequência linear rígida que se encerra definitivamente após a implementação.",
+      "A SAE corresponde ao julgamento clínico individual, enquanto o PE se limita à escala de pessoal da unidade.",
+      "A etapa de Implementação de Enfermagem é ato privativo exclusivo do enfermeiro, vedada a participação de técnicos.",
+      "O Processo de Enfermagem é método clínico cíclico de cinco etapas interdependentes, sendo privativos do enfermeiro o diagnóstico e a prescrição de enfermagem.",
+      "A Resolução COFEN nº 736/2024 manteve inalterados os nomes Histórico e Avaliação final da Resolução COFEN nº 358/2009, revogada."
+    ],
+    "correct_index": 3,
+    "explanation": "A SAE organiza método, pessoal e instrumentos do trabalho profissional, enquanto o PE é o método clínico cíclico, recorrente e interdependente em cinco etapas (Avaliação, Diagnóstico, Planejamento, Implementação e Evolução), com Diagnóstico e Prescrição privativos do enfermeiro.",
+    "legal_ref": "Resolução COFEN nº 736/2024, arts. 4º e 6º; Lei nº 7.498/1986, art. 11.",
+    "active": true
+  },
+  {
+    "id": "CE-306",
+    "discipline": "CE",
+    "topic_id": "CE-03",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "No acolhimento com classificação de risco de uma UPA 24h que adota o Protocolo de Manchester, um paciente com dor torácica intensa e sudorese é classificado na cor Laranja. Essa classificação corresponde ao nível de prioridade e ao tempo-alvo máximo de atendimento médico de",
+    "options": [
+      "Emergência — atendimento imediato (0 minuto).",
+      "Urgente — atendimento em até 60 minutos.",
+      "Muito urgente — atendimento em até 10 minutos.",
+      "Pouco urgente — atendimento em até 120 minutos.",
+      "Muito urgente — atendimento em até 30 minutos."
+    ],
+    "correct_index": 2,
+    "explanation": "No Sistema de Triagem de Manchester, a cor Laranja indica prioridade 'Muito urgente', com tempo-alvo máximo de até 10 minutos para o primeiro atendimento médico. Vermelho é 0 min, Amarelo 60 min, Verde 120 min e Azul 240 min.",
+    "legal_ref": "Protocolo de Triagem de Manchester e MS, PNH: Acolhimento e Classificação de Risco nos Serviços de Urgência (2009).",
+    "active": true
+  },
+  {
+    "id": "CE-307",
+    "discipline": "CE",
+    "topic_id": "CE-03",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em um plantão movimentado de pronto-socorro, a gerência solicita que o enfermeiro responsável pela sala de classificação de risco administre medicações na sala de observação nos intervalos ou delegue a triagem a um técnico experiente. Segundo a Resolução COFEN nº 661/2021, essa solicitação é inadequada porque",
+    "options": [
+      "a classificação de risco é privativa do enfermeiro capacitado, que não deve exercer outras atividades de enfermagem concomitantemente.",
+      "a classificação de risco pode ser delegada ao técnico somente quando houver protocolo de Manchester informatizado.",
+      "o enfermeiro pode acumular a classificação com a sala de medicação desde que o tempo médio de triagem não ultrapasse cinco minutos.",
+      "a classificação de risco é atribuição exclusiva do médico plantonista, cabendo ao enfermeiro apenas aferir sinais vitais.",
+      "o técnico de enfermagem pode classificar usuários das cores verde e azul, reservando-se ao enfermeiro apenas os casos graves."
+    ],
+    "correct_index": 0,
+    "explanation": "A Resolução COFEN nº 661/2021 estabelece que a classificação de risco e priorização da assistência são privativas do enfermeiro na equipe de enfermagem, exigem capacitação específica e vedam o exercício concomitante de outras atividades de enfermagem durante essa função.",
+    "legal_ref": "Resolução COFEN nº 661/2021 e Lei nº 7.498/1986, art. 11, inciso I, alínea m.",
+    "active": true
+  },
+  {
+    "id": "CE-308",
+    "discipline": "CE",
+    "topic_id": "CE-03",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma equipe de suporte pré-hospitalar atende um motociclista vítima de colisão, consciente e agitado, que apresenta sangramento arterial pulsátil e volumoso em coxa direita. Aplicando a sequência primária XABCDE do atendimento ao trauma, a primeira intervenção imediata é",
+    "options": [
+      "realizar exame neurológico completo pela Escala de Coma de Glasgow antes de manipular o membro.",
+      "expor totalmente o corpo da vítima para pesquisar lesões secundárias em dorso.",
+      "instalar oxigênio sob máscara não reinalante e aguardar a imobilização da coluna cervical para comprimir o ferimento.",
+      "puncionar dois acessos venosos periféricos antes de qualquer medida de hemostasia local.",
+      "controlar imediatamente a hemorragia externa exsanguinante por pressão direta e, se necessário, torniquete acima da lesão."
+    ],
+    "correct_index": 4,
+    "explanation": "No protocolo XABCDE (PHTLS), o 'X' antecede a via aérea justamente para interromper de imediato hemorragias externas exsanguinantes — causa evitável de morte rápida no trauma — utilizando pressão direta, curativo hemostático ou torniquete quando indicado.",
+    "legal_ref": "PHTLS (Prehospital Trauma Life Support), avaliação primária XABCDE no trauma.",
+    "active": true
+  },
+  {
+    "id": "CE-309",
+    "discipline": "CE",
+    "topic_id": "CE-03",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Dois profissionais de saúde iniciam ressuscitação cardiopulmonar em uma criança de 4 anos na sala de emergência, ainda sem via aérea avançada. Conforme as diretrizes da American Heart Association (AHA), devem ser aplicadas",
+    "options": [
+      "30 compressões para 2 ventilações, com frequência de 80 a 100/min e profundidade de 3 cm.",
+      "15 compressões para 2 ventilações, com frequência de 100 a 120/min e profundidade de pelo menos um terço do diâmetro anteroposterior do tórax.",
+      "30 compressões para 2 ventilações, com profundidade fixa de 6 cm independentemente do porte da criança.",
+      "15 compressões para 1 ventilação, sem aguardar o retorno completo do tórax para aumentar o débito.",
+      "compressões contínuas combinadas com 1 ventilação a cada 6 segundos antes mesmo da intubação."
+    ],
+    "correct_index": 1,
+    "explanation": "Na RCP pediátrica com dois ou mais socorristas sem via aérea avançada, a AHA recomenda relação 15:2 (diferente de 30:2 com um socorrista ou em adultos), frequência de 100–120/min e profundidade de ao menos 1/3 do diâmetro anteroposterior do tórax (~5 cm em crianças).",
+    "legal_ref": "American Heart Association (AHA), Diretrizes de RCP e ACE (2020), suporte básico e avançado em pediatria.",
+    "active": true
+  },
+  {
+    "id": "CE-310",
+    "discipline": "CE",
+    "topic_id": "CE-03",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "De acordo com o Anexo III da Portaria de Consolidação GM/MS nº 3/2017, que consolida as normas da Rede de Atenção às Urgências e Emergências (RUE) no SUS, assinale a alternativa que apresenta exclusivamente componentes oficiais dessa rede.",
+    "options": [
+      "Atenção Básica, Farmácia Popular, Vigilância Sanitária Portuária e UPA 24h.",
+      "SAMU 192, Consultório na Rua, Centros de Especialidades Odontológicas e Hospitais-Dia.",
+      "UPA 24h, Central de Transplantes, Bancos de Leite Humano e Atenção Domiciliar.",
+      "Atenção Básica, SAMU 192 e Centrais de Regulação, Sala de Estabilização, UPA 24h e Atenção Domiciliar.",
+      "Apenas SAMU 192, UPA 24h e prontos-socorros hospitalares, pois a Atenção Básica não integra a RUE."
+    ],
+    "correct_index": 3,
+    "explanation": "A RUE (Anexo III da Portaria de Consolidação GM/MS nº 3/2017) possui 8 componentes: Promoção/Prevenção/Vigilância, Atenção Básica, SAMU 192 e Centrais de Regulação, Sala de Estabilização, Força Nacional do SUS, UPA 24h, Componente Hospitalar e Atenção Domiciliar.",
+    "legal_ref": "Portaria de Consolidação GM/MS nº 3/2017, Anexo III (Rede de Atenção às Urgências e Emergências - RUE).",
+    "active": true
+  },
+  {
+    "id": "CE-311",
+    "discipline": "CE",
+    "topic_id": "CE-04",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Homem de 62 anos chega à UPA relatando dor retroesternal opressiva há 40 minutos irradiada para o ombro esquerdo, associada a sudorese fria. Apresenta PA de 132/82 mmHg, FC de 92 bpm e SpO2 de 96% em ar ambiente, sem dispneia. Em consonância com as diretrizes de Síndrome Coronariana Aguda, a equipe de enfermagem deve priorizar",
+    "options": [
+      "a oferta imediata de oxigênio a 15 L/min em máscara não reinalante antes de realizar qualquer exame.",
+      "a coleta de enzimas cardíacas e a espera de seu resultado antes de registrar o eletrocardiograma.",
+      "a administração de nitrato sublingual sem monitorização pressórica prévia nem história medicamentosa.",
+      "a realização do ECG de 12 derivações em até 10 minutos, monitorização contínua e não administrar oxigênio rotineiro diante de SpO2 ≥ 90% sem desconforto.",
+      "o encaminhamento para aguardar consulta clínica de rotina por manter pressão arterial e saturação normais."
+    ],
+    "correct_index": 3,
+    "explanation": "Na suspeita de SCA/IAM, a meta porta-ECG é de até 10 minutos para identificar precocemente supradesnivelamento de ST e agilizar reperfusão. Oxigênio suplementar não é indicado rotineiramente quando SpO2 ≥ 90% sem desconforto respiratório.",
+    "legal_ref": "SBC, Diretriz de IAM com Supradesnivelamento do Segmento ST e AHA, Diretrizes de SCA.",
+    "active": true
+  },
+  {
+    "id": "CE-312",
+    "discipline": "CE",
+    "topic_id": "CE-04",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um paciente de 58 anos, hipertenso com baixa adesão terapêutica, procura a UBS para renovar receita e apresenta PA de 196/122 mmHg confirmada em duas medidas. Está lúcido, sem dor torácica, sem dispneia, sem déficit neurológico e sem alterações visuais. Pelas Diretrizes Brasileiras de Hipertensão Arterial, esse quadro caracteriza",
+    "options": [
+      "emergência hipertensiva, exigindo redução imediata da PA com nitroprussiato endovenoso em 30 minutos.",
+      "urgência hipertensiva, com indicação de redução gradual da PA por via oral ao longo de 24 a 48 horas e seguimento clínico.",
+      "emergência hipertensiva silenciosa, obrigando a normalização da PA para 120/80 mmHg ainda na primeira hora.",
+      "crise hipertensiva que requer administração imediata de nifedipino sublingual na sala de acolhimento.",
+      "hipertensão estágio 1 sem necessidade de ajuste medicamentoso nem reavaliação precoce."
+    ],
+    "correct_index": 1,
+    "explanation": "Elevação acentuada da PA (≥ 180/120 mmHg) na ausência de lesão aguda de órgão-alvo (LOA) configura urgência hipertensiva, cujo manejo visa redução gradual em 24 a 48 horas por via oral; reduções abruptas aumentam o risco de hipoperfusão cerebral e coronariana.",
+    "legal_ref": "SBC, Diretrizes Brasileiras de Hipertensão Arterial (2020), capítulo de crise hipertensiva.",
+    "active": true
+  },
+  {
+    "id": "CE-313",
+    "discipline": "CE",
+    "topic_id": "CE-04",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Idoso de 71 anos com DPOC grave chega ao pronto atendimento em exacerbação aguda, taquipneico, com uso de musculatura acessória e SpO2 de 82% em ar ambiente. Ao instituir oxigenoterapia suplementar controlada, a meta de saturação periférica para corrigir a hipoxemia sem precipitar hipercapnia e acidose respiratória é manter a SpO2 entre",
+    "options": [
+      "88% e 92%, com monitorização contínua do padrão ventilatório e do nível de consciência.",
+      "98% e 100%, utilizando máscara não reinalante em alto fluxo para maximizar a oferta de oxigênio.",
+      "80% e 84%, evitando qualquer oferta de oxigênio até o resultado da gasometria arterial.",
+      "95% e 99%, mantendo fluxo fixo elevado mesmo diante de sonolência progressiva.",
+      "75% e 82%, uma vez que pacientes com DPOC não se beneficiam de oxigênio suplementar."
+    ],
+    "correct_index": 0,
+    "explanation": "Na exacerbação do DPOC, a oxigenoterapia deve ser titulada com meta de SpO2 entre 88% e 92%. A hiperóxia descontrolada pode agravar a retenção de CO2 (hipercapnia) e precipitar acidose respiratória e rebaixamento da consciência.",
+    "legal_ref": "GOLD (Global Initiative for Chronic Obstructive Lung Disease) e MS, Protocolos Clínicos de Urgência do SAMU 192.",
+    "active": true
+  },
+  {
+    "id": "CE-314",
+    "discipline": "CE",
+    "topic_id": "CE-04",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Mulher de 68 anos dá entrada na emergência com dispneia súbita intensa, ortopneia, ansiedade, PA de 210/120 mmHg, estertores crepitantes até os ápices pulmonares e expectoração rósea espumosa. Diante do quadro compatível com Edema Agudo de Pulmão cardiogênico, qual posicionamento e conjunto inicial de cuidados de enfermagem são prioritários?",
+    "options": [
+      "Posição de Trendelenburg para melhorar o retorno venoso, hidratação vigorosa e controle térmico.",
+      "Decúbito dorsal horizontal rigoroso, jejum sem acesso venoso e observação por duas horas.",
+      "Decúbito ventral (prona), oferta hídrica oral e ausculta pulmonar após o término da medicação.",
+      "Posição de Sims esquerda, repouso em ambiente silencioso e suspensão da monitorização cardíaca.",
+      "Posição de Fowler elevada com pernas pendentes, oferta de O2/VNI, monitorização multiparamétrica e preparo de diurético e vasodilatador prescritos."
+    ],
+    "correct_index": 4,
+    "explanation": "No EAP, elevar a cabeceira em posição de Fowler com membros inferiores pendentes reduz o retorno venoso e a congestão pulmonar; associam-se oxigenoterapia/VNI, monitorização contínua, acesso venoso, diurético de alça, vasodilatador conforme prescrição e controle rigoroso de diurese.",
+    "legal_ref": "SBC, Diretriz Brasileira de Insuficiência Cardíaca Aguda e MS, Protocolos de Intervenção para o SAMU 192.",
+    "active": true
+  },
+  {
+    "id": "CE-315",
+    "discipline": "CE",
+    "topic_id": "CE-04",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Paciente de 54 anos com cirrose hepática chega à sala de emergência com hematêmese em aspecto de 'borra de café', melena, palidez cutânea, FC de 124 bpm e PA de 86/54 mmHg. Quanto à localização anatômica provável e à prioridade imediata de enfermagem, trata-se de",
+    "options": [
+      "hemorragia digestiva baixa, distal ao ângulo de Treitz, priorizando lavagem intestinal com solução salina.",
+      "hemorragia digestiva alta, priorizando alimentação pastosa fria para reduzir a acidez gástrica.",
+      "hemorragia digestiva alta, proximal ao ângulo de Treitz, priorizando estabilização hemodinâmica com dois acessos venosos calibrosos e jejum para endoscopia.",
+      "hemorragia digestiva baixa, priorizando coleta de urocultura e observação ambulatorial sem acesso venoso.",
+      "sangramento retal benigno sem repercussão sistêmica, indicando alta após antiemético oral."
+    ],
+    "correct_index": 2,
+    "explanation": "Hematêmese e melena são manifestações típicas de hemorragia digestiva alta (proximal ao ângulo de Treitz). Diante de taquicardia e hipotensão, a prioridade absoluta é a estabilização hemodinâmica com dois acessos venosos calibrosos, reposição volêmica, tipagem/reserva sanguínea e jejum para endoscopia.",
+    "legal_ref": "MS, Protocolos de Intervenção para o SAMU 192 (Clínico Adulto) e Manual de Urgências e Emergências Clínicas.",
+    "active": true
+  },
+  {
+    "id": "CE-316",
+    "discipline": "CE",
+    "topic_id": "CE-05",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Vítima de traumatismo cranioencefálico é avaliada pela enfermeira por meio da Escala de Coma de Glasgow com resposta pupilar (ECG-P). O paciente abre os olhos apenas à pressão (estímulo doloroso), emite somente sons incompreensíveis, localiza o estímulo doloroso e apresenta apenas uma pupila fotorreagente. Qual é a pontuação final da ECG-P?",
+    "options": [
+      "8 pontos.",
+      "9 pontos.",
+      "10 pontos.",
+      "7 pontos.",
+      "11 pontos."
+    ],
+    "correct_index": 0,
+    "explanation": "Na ECG tradicional: abertura ocular à pressão = 2; resposta verbal com sons incompreensíveis = 2; resposta motora localizando estímulo = 5 (soma = 9). Na ECG-P, apenas uma pupila reativa implica subtrair 1 ponto (9 - 1 = 8 pontos), indicando gravidade e alerta para proteção da via aérea.",
+    "legal_ref": "Teasdale et al. (2018), Escala de Coma de Glasgow com Resposta Pupilar (ECG-P) e ATLS.",
+    "active": true
+  },
+  {
+    "id": "CE-317",
+    "discipline": "CE",
+    "topic_id": "CE-05",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um adulto apresenta subitamente crise convulsiva tônico-clônica generalizada na sala de espera da UBS. Durante a fase ativa da crise, a conduta correta da equipe de enfermagem é",
+    "options": [
+      "introduzir uma espátula envolta em gaze entre os dentes para impedir mordedura da língua.",
+      "conter firmemente os membros superiores e inferiores contra o solo para interromper os abalos.",
+      "oferecer água ou anticonvulsivante por via oral assim que diminuir a rigidez muscular.",
+      "proteger a cabeça contra impactos, afastar objetos próximos, cronometrar a duração e posicionar em decúbito lateral quando seguro.",
+      "aguardar trinta minutos de crise contínua antes de considerar estado de mal epiléptico e acionar o SAMU."
+    ],
+    "correct_index": 3,
+    "explanation": "Durante a crise convulsiva, protege-se a cabeça, afastam-se objetos, cronometra-se o episódio e lateraliza-se o paciente quando seguro para evitar aspiração. Nunca se introduzem objetos na boca nem se contêm os membros; crise ≥ 5 minutos já caracteriza estado de mal epiléptico.",
+    "legal_ref": "MS, Protocolos de Intervenção para o SAMU 192 (Crise Convulsiva) e ILAE (Estado de Mal Epiléptico).",
+    "active": true
+  },
+  {
+    "id": "CE-318",
+    "discipline": "CE",
+    "topic_id": "CE-05",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Paciente com fratura fechada de tíbia imobilizada com aparelho gessado circular há oito horas queixa-se de dor intensa e desproporcional que não melhora com opioide e se agrava intensamente à extensão passiva dos dedos, além de parestesia local, embora o pulso pedioso ainda seja palpável. A suspeita prioritária e a conduta imediata são",
+    "options": [
+      "dor pós-traumática esperada; manter o gesso fechado, elevar a perna acima do coração e aplicar bolsa de gelo.",
+      "trombose venosa superficial; administrar analgésico oral e reavaliar somente após doze horas, pois o pulso presente descarta isquemia.",
+      "síndrome compartimental aguda; abrir ou retirar o gesso e ataduras até a pele, manter o membro ao nível do coração e acionar a ortopedia para avaliação de fasciotomia.",
+      "infecção de partes moles; reforçar o enfaixamento compressivo e aguardar hemograma antes de retirar o gesso.",
+      "lesão nervosa irreversível tardia; aguardar desaparecimento do pulso pedioso para confirmar o diagnóstico."
+    ],
+    "correct_index": 2,
+    "explanation": "Dor desproporcional refratária que piora ao estiramento passivo é o sinal mais precoce da síndrome compartimental aguda, enquanto a perda de pulso é achado tardio. A ação imediata é abrir toda constrição até a pele, manter o membro ao nível do coração (sem elevar nem aplicar gelo) e acionar ortopedia.",
+    "legal_ref": "ATLS (Advanced Trauma Life Support), capítulo de trauma musculoesquelético — síndrome compartimental aguda.",
+    "active": true
+  },
+  {
+    "id": "CE-319",
+    "discipline": "CE",
+    "topic_id": "CE-05",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Paciente com doença renal crônica em atraso dialítico dá entrada com fraqueza intensa, potássio sérico de 7,1 mEq/L e eletrocardiograma mostrando ondas T apiculadas ('em tenda') e alargamento do complexo QRS. Qual medida endovenosa tem ação imediata para estabilizar a membrana miocárdica e prevenir parada cardíaca?",
+    "options": [
+      "Cloreto de potássio diluído em solução fisiológica sob bomba de infusão.",
+      "Furosemida em bolus isolada, por ser a única droga que antagoniza imediatamente a excitabilidade cardíaca.",
+      "Resina trocadora de íons por via oral, cujo efeito protetor miocárdico ocorre em menos de um minuto.",
+      "Glicose hipertônica isolada sem insulina, capaz de eliminar o excesso de potássio pela urina em segundos.",
+      "Gluconato de cálcio a 10% endovenoso, que protege o miocárdio de imediato sem reduzir a concentração sérica de potássio."
+    ],
+    "correct_index": 4,
+    "explanation": "Na hipercalemia grave com alterações eletrocardiográficas (onda T em tenda, alargamento do QRS), o gluconato de cálcio EV é a primeira medida para estabilizar a membrana celular miocárdica rapidamente, sendo seguido por medidas de redistribuição (insulina + glicose, beta-2 agonista) e eliminação.",
+    "legal_ref": "AHA, Diretrizes de Suporte Avançado de Vida Cardiovascular (ACLS — causas reversíveis/hipercalemia) e MS, Protocolos SAMU 192.",
+    "active": true
+  },
+  {
+    "id": "CE-320",
+    "discipline": "CE",
+    "topic_id": "CE-05",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Jovem de 19 anos com diabetes mellitus tipo 1 chega à emergência desidratado, com hálito cetônico, respiração de Kussmaul, glicemia de 460 mg/dL, pH arterial de 7,18 e potássio sérico inicial de 3,0 mEq/L. No manejo inicial da cetoacidose diabética, a equipe deve",
+    "options": [
+      "iniciar imediatamente insulina regular em bolus elevado antes de hidratar ou corrigir o potássio.",
+      "iniciar reposição volêmica com SF 0,9% e repor potássio antes de iniciar a infusão de insulina regular endovenosa.",
+      "administrar bicarbonato de sódio em bolus de rotina para normalizar o pH sem reposição volêmica.",
+      "infundir cloreto de potássio puro em bolus venoso rápido para agilizar o início da insulina.",
+      "manter restrição hídrica rigorosa até que a glicemia caia espontaneamente abaixo de 200 mg/dL."
+    ],
+    "correct_index": 1,
+    "explanation": "Na cetoacidose diabética, a hidratação venosa com SF 0,9% é a primeira prioridade. Como a insulina desloca potássio para o meio intracelular, valores de K+ < 3,3 mEq/L exigem reposição diluída e controlada de potássio ANTES de iniciar a insulinoterapia, prevenindo arritmias fatais.",
+    "legal_ref": "Sociedade Brasileira de Diabetes (SBD), Diretriz Oficial: Emergências Hiperglicêmicas (Cetoacidose Diabética).",
+    "active": true
+  },
+  {
+    "id": "CE-321",
+    "discipline": "CE",
+    "topic_id": "CE-07",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na organização da agenda de puericultura de uma UBS, uma mãe primípara pergunta quantas consultas de rotina seu recém-nascido saudável de risco habitual deve realizar no primeiro ano de vida. De acordo com o Caderno de Atenção Básica nº 33 do Ministério da Saúde, o calendário mínimo preconiza",
+    "options": [
+      "quatro consultas trimestrais fixas aos 3º, 6º, 9º e 12º meses de vida.",
+      "doze consultas mensais obrigatórias independentemente da vulnerabilidade clínica.",
+      "cinco consultas realizadas apenas quando houver atualização vacinal.",
+      "seis consultas bimestrais, dispensando o atendimento na primeira semana pós-parto.",
+      "sete consultas realizadas na 1ª semana, 1º, 2º, 4º, 6º, 9º e 12º meses de vida."
+    ],
+    "correct_index": 4,
+    "explanation": "O Ministério da Saúde (CAB nº 33) recomenda o calendário mínimo de 7 consultas no 1º ano de vida (1ª semana, 1º, 2º, 4º, 6º, 9º e 12º meses), 2 consultas no 2º ano (18º e 24º meses) e consultas anuais a partir dos 2 anos, ampliando a frequência se houver risco.",
+    "legal_ref": "Ministério da Saúde, Caderno de Atenção Básica nº 33: Saúde da Criança — Crescimento e Desenvolvimento (2012).",
+    "active": true
+  },
+  {
+    "id": "CE-322",
+    "discipline": "CE",
+    "topic_id": "CE-07",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma puérpera recebe alta hospitalar com seu recém-nascido de 36 horas de vida em aleitamento materno e procura orientação sobre o melhor momento para a coleta do Teste do Pezinho na UBS. Segundo o Programa Nacional de Triagem Neonatal (PNTN/MS), a coleta ideal deve ocorrer",
+    "options": [
+      "ainda nas primeiras 12 horas de vida, antes da primeira mamada, para evitar interferência do leite.",
+      "somente após completar 30 dias de vida, quando há maturação enzimática completa.",
+      "entre o 3º e o 5º dia de vida, após 48 horas e início da alimentação proteica, assegurando confiabilidade na triagem.",
+      "exclusivamente na maternidade antes de 24 horas de vida, sendo contraindicada a coleta após a alta.",
+      "apenas em recém-nascidos prematuros ou com história familiar de doença metabólica."
+    ],
+    "correct_index": 2,
+    "explanation": "Pelo PNTN/MS (ampliado escalonadamente pela Lei nº 14.154/2021), o período ideal de coleta do Teste do Pezinho é entre o 3º e o 5º dia de vida (após 48 h e início da alimentação), pois coletas precoces aumentam falsos-negativos em erros inatos do metabolismo como a fenilcetonúria.",
+    "legal_ref": "Ministério da Saúde, Programa Nacional de Triagem Neonatal (PNTN) e Lei nº 14.154/2021.",
+    "active": true
+  },
+  {
+    "id": "CE-323",
+    "discipline": "CE",
+    "topic_id": "CE-07",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao registrar o peso de um lactente de 8 meses nos gráficos da OMS na Caderneta da Criança, a enfermeira observa que o ponto permanece entre os escores-Z -2 e +2, mas o traçado da curva ficou horizontal nos últimos dois meses. Essa evolução deve ser interpretada como",
+    "options": [
+      "sinal de alerta que demanda investigação alimentar, clínica e social precoce, pois a estagnação do ganho ponderal preocupa mesmo dentro da faixa normal.",
+      "evolução fisiológica esperada após o sexto mês, dispensando investigação enquanto permanecer acima do escore-Z -2.",
+      "diagnóstico imediato de obesidade infantil, indicando restrição da alimentação complementar.",
+      "erro obrigatório de calibração da balança, devendo-se aguardar mais seis meses antes de qualquer conduta.",
+      "indicação automática de suspensão do aleitamento materno e introdução de fórmula hipercalórica."
+    ],
+    "correct_index": 0,
+    "explanation": "Na avaliação das curvas de crescimento da OMS (Caderneta da Criança / CAB nº 33), a inclinação do traçado é mais sensível que um ponto isolado: uma curva horizontal ou descendente indica ganho insuficiente e exige investigação precoce mesmo ainda situada entre os escores-Z -2 e +2.",
+    "legal_ref": "Ministério da Saúde, Caderneta da Criança e Caderno de Atenção Básica nº 33 (2012).",
+    "active": true
+  },
+  {
+    "id": "CE-324",
+    "discipline": "CE",
+    "topic_id": "CE-07",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Lactente de 9 meses é levado à UBS com tosse há três dias e febre baixa. Com a criança calma no colo materno, a enfermeira conta a frequência respiratória durante um minuto completo e obtém 54 irpm, sem tiragem subcostal, sem estridor em repouso e sem sinais gerais de perigo. Pela estratégia AIDPI/MS, esse achado indica",
+    "options": [
+      "frequência respiratória normal para a idade, pois a taquipneia abaixo de 1 ano só é definida a partir de 60 irpm.",
+      "taquipneia para a faixa de 2 a 11 meses (ponto de corte ≥ 50 irpm), compatível com classificação clínica de pneumonia.",
+      "doença muito grave exigindo intubação imediata na UBS apenas pelo valor da frequência respiratória.",
+      "resfriado comum sem necessidade de avaliação médica, já que não há tiragem subcostal.",
+      "quadro inconclusivo, pois a contagem deveria ter sido feita em 15 segundos com a criança chorando."
+    ],
+    "correct_index": 1,
+    "explanation": "Pela estratégia AIDPI/MS, os cortes de taquipneia em 1 minuto completo com criança calma são: ≥ 60 irpm (< 2 meses), ≥ 50 irpm (2 a 11 meses) e ≥ 40 irpm (1 a 4 anos). Assim, 54 irpm em criança de 9 meses com tosse caracteriza taquipneia compatível com pneumonia.",
+    "legal_ref": "Ministério da Saúde / OPAS, Estratégia AIDPI e Caderno de Atenção Básica nº 33.",
+    "active": true
+  },
+  {
+    "id": "CE-325",
+    "discipline": "CE",
+    "topic_id": "CE-07",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Criança de 2 anos apresenta diarreia aquosa há dois dias, sem sangue nas fezes e sem febre alta. No exame físico está alerta, olhos normais, boca úmida, sinal da prega desaparece rapidamente e bebe líquidos normalmente. Conforme as diretrizes do Ministério da Saúde para manejo da diarreia aguda, qual conduta corresponde corretamente ao Plano A?",
+    "options": [
+      "Internação imediata para hidratação venosa rápida com solução fisiológica e suspensão da dieta por 24 horas.",
+      "Administração obrigatória de antidiarreico e antibiótico empírico por cinco dias no domicílio.",
+      "Observação obrigatória na unidade por seis horas com SRO por sonda nasogástrica em fluxo contínuo.",
+      "Tratamento domiciliar com aumento de líquidos e SRO após cada evacuação, manutenção da alimentação habitual, zinco por 10 a 14 dias e orientação de sinais de alerta.",
+      "Substituição de todos os alimentos sólidos por refrigerante sem gás e jejum proteico até cessar a diarreia."
+    ],
+    "correct_index": 3,
+    "explanation": "Sem sinais de desidratação, aplica-se o Plano A no domicílio: aumentar líquidos e oferecer SRO após cada evacuação, manter alimentação habitual (e aleitamento se aplicável), suplementar zinco por 10–14 dias e ensinar sinais de alerta para retorno. Antidiarreicos não devem ser usados em crianças.",
+    "legal_ref": "Ministério da Saúde, Manejo do Paciente com Diarreia: Avaliação do Estado de Hidratação e Planos A, B e C (2023).",
+    "active": true
+  },
+  {
+    "id": "CE-326",
+    "discipline": "CE",
+    "topic_id": "CE-08",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "De acordo com o Caderno de Atenção Básica nº 32 do Ministério da Saúde, o acompanhamento pré-natal de baixo risco deve assegurar o número mínimo e a periodicidade de consultas correspondentes a",
+    "options": [
+      "quatro consultas no total, com alta definitiva do pré-natal ao completar 36 semanas de gestação.",
+      "oito consultas bimestrais até a 32ª semana, sem necessidade de retorno após a 36ª semana.",
+      "no mínimo seis consultas, sendo mensais até a 28ª semana, quinzenais da 28ª à 36ª semana e semanais da 36ª semana até o parto.",
+      "no mínimo seis consultas, sendo todas realizadas exclusivamente por médico obstetra na atenção secundária.",
+      "cinco consultas mensais no 2º trimestre, dispensando acompanhamento no 1º trimestre em gestações saudáveis."
+    ],
+    "correct_index": 2,
+    "explanation": "O Ministério da Saúde (CAB nº 32) estabelece mínimo de 6 consultas no pré-natal de baixo risco (intercaladas entre médico e enfermeiro na APS): mensais até 28 semanas, quinzenais entre 28 e 36 semanas e semanais da 36ª semana até o parto — não existe 'alta do pré-natal'.",
+    "legal_ref": "Ministério da Saúde, Caderno de Atenção Básica nº 32: Atenção ao Pré-Natal de Baixo Risco (2012).",
+    "active": true
+  },
+  {
+    "id": "CE-327",
+    "discipline": "CE",
+    "topic_id": "CE-08",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na primeira consulta de pré-natal na UBS, uma gestante de 10 semanas realiza teste rápido para sífilis com resultado reagente e não relata tratamento anterior. Conforme o PCDT do Ministério da Saúde, a conduta imediata do enfermeiro deve ser",
+    "options": [
+      "aguardar o resultado do exame VDRL laboratorial confirmatório antes de iniciar qualquer antibiótico.",
+      "encaminhar ao pré-natal de alto risco hospitalar e adiar o tratamento para depois do primeiro trimestre.",
+      "repetir o teste rápido em 30 dias e tratar somente se surgirem lesões genitais ou cutâneas.",
+      "prescrever antibiótico oral alternativo para evitar o uso de penicilina no início da gestação.",
+      "iniciar imediatamente o tratamento com penicilina G benzatina na UBS, coletar exame não treponêmico para seguimento e convocar a parceria sexual."
+    ],
+    "correct_index": 4,
+    "explanation": "Na gestante, o teste rápido reagente para sífilis impõe início imediato do tratamento com penicilina G benzatina (único fármaco eficaz para prevenir sífilis congênita), sem aguardar exame confirmatório, coletando-se VDRL/RPR para monitoramento e tratando também a parceria sexual.",
+    "legal_ref": "Ministério da Saúde, PCDT para Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais.",
+    "active": true
+  },
+  {
+    "id": "CE-328",
+    "discipline": "CE",
+    "topic_id": "CE-08",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Gestante de baixo risco inicia o pré-natal na 8ª semana, com hemoglobina normal e sem histórico de defeitos do tubo neural. Quanto à suplementação profilática recomendada pelo Ministério da Saúde e pelo Programa Nacional de Suplementação de Ferro (PNSF), orienta-se",
+    "options": [
+      "ácido fólico 5 mg/dia apenas no terceiro trimestre e suspensão do ferro quando não houver anemia.",
+      "ácido fólico 400 mcg/dia até o final do 1º trimestre e sulfato ferroso 40 mg de ferro elementar/dia durante a gestação e no pós-parto.",
+      "sulfato ferroso apenas após a 36ª semana e dispensa do ácido fólico em gestantes abaixo de 30 anos.",
+      "ácido fólico 400 mcg/dia exclusivamente no puerpério para prevenir hemorragia pós-parto.",
+      "suplementação de ferro apenas se a hemoglobina cair abaixo de 9 g/dL, evitando uso profilático."
+    ],
+    "correct_index": 1,
+    "explanation": "Pelas diretrizes do MS/PNSF, indica-se ácido fólico 400 mcg (0,4 mg)/dia no período periconcepcional até o fim do 1º trimestre para prevenção de defeitos do tubo neural (dose de 5 mg reserva-se a alto risco) e sulfato ferroso 40 mg de ferro elementar/dia como profilaxia de anemia ferropriva na gestação e pós-parto.",
+    "legal_ref": "Ministério da Saúde, Programa Nacional de Suplementação de Ferro — PNSF (2022) e CAB nº 32.",
+    "active": true
+  },
+  {
+    "id": "CE-329",
+    "discipline": "CE",
+    "topic_id": "CE-08",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma puérpera e seu recém-nascido recebem alta da maternidade após parto vaginal sem intercorrências. Pela estratégia Primeira Semana Saúde Integral do Ministério da Saúde, quando deve ocorrer o primeiro acompanhamento na Atenção Primária e qual o foco da avaliação materna?",
+    "options": [
+      "Na primeira semana após a alta (em até 3 dias se RN de risco) com retorno/consulta precoce entre 7 e 10 dias pós-parto, avaliando mamas, amamentação, involução uterina, lóquios, períneo/cicatriz, estado emocional e anticoncepção.",
+      "Apenas no 42º dia pós-parto na consulta de revisão final, sendo desnecessária visita precoce em partos normais.",
+      "Somente após o retorno da menstruação, com foco restrito à escolha de método anticoncepcional.",
+      "Exclusivamente se a puérpera apresentar febre ou sangramento intenso, não havendo consulta de rotina na 1ª semana.",
+      "Aos 30 dias pós-parto, avaliando apenas o recém-nascido enquanto a mulher aguarda consulta ginecológica anual."
+    ],
+    "correct_index": 0,
+    "explanation": "Segundo o CAB nº 32 (MS) e a Primeira Semana Saúde Integral, recomenda-se visita domiciliar na 1ª semana após a alta (em até 3 dias se o RN for classificado como de risco) e retorno da mulher e do RN à unidade entre 7 e 10 dias pós-parto para identificar intercorrências precoces, complementados pela consulta de puerpério até o 42º dia.",
+    "legal_ref": "Ministério da Saúde, Caderno de Atenção Básica nº 32 (Pré-Natal e Puerpério) e Primeira Semana Saúde Integral.",
+    "active": true
+  },
+  {
+    "id": "CE-330",
+    "discipline": "CE",
+    "topic_id": "CE-08",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Mulher assintomática de 32 anos, sexualmente ativa e sem histórico familiar de risco elevado, traz à UBS dois exames citopatológicos do colo do útero anuais consecutivos com resultado normal e pergunta quando deve repetir o preventivo e iniciar a mamografia de rastreamento. Pelas diretrizes oficiais do INCA/MS, a enfermeira deve orientar que",
+    "options": [
+      "o citopatológico deve permanecer anual até os 64 anos e a mamografia anual inicia-se aos 40 anos.",
+      "o citopatológico só é indicado a partir dos 35 anos e a mamografia bienal inicia-se aos 45 anos.",
+      "o autoexame mensal das mamas substitui a mamografia até os 60 anos e o preventivo repete-se a cada cinco anos.",
+      "o próximo citopatológico deve ser realizado em três anos (rastreamento dos 25 aos 64 anos) e a mamografia de rastreamento para risco padrão é bienal dos 50 aos 69 anos.",
+      "ambos os exames devem ser repetidos semestralmente para mulheres acima de 30 anos na Atenção Primária."
+    ],
+    "correct_index": 3,
+    "explanation": "Pelas diretrizes oficiais do INCA/MS, o rastreamento do câncer do colo do útero abrange mulheres de 25 a 64 anos que já tiveram atividade sexual, passando a trienal após dois exames anuais consecutivos normais; para o câncer de mama em risco padrão, recomenda-se mamografia bienal de 50 a 69 anos.",
+    "legal_ref": "INCA/MS, Diretrizes Brasileiras para o Rastreamento do Câncer do Colo do Útero (2016) e Diretrizes para a Detecção Precoce do Câncer de Mama (2015).",
+    "active": true
+  }
+]

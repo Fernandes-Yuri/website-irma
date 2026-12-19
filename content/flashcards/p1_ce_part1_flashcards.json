@@ -1,0 +1,218 @@
+[
+  {
+    "id": "FC3-CE-01-01",
+    "topic_id": "CE-01",
+    "front": "Quais atos do Processo de Enfermagem são privativos do Enfermeiro segundo a Resolução COFEN nº 736/2024?",
+    "back": "O Diagnóstico de Enfermagem e a Prescrição de Enfermagem (Art. 6º), cabendo também ao Enfermeiro o registro integral das cinco etapas do PE no prontuário.",
+    "hint": "Art. 6º da COFEN 736/2024 e Lei nº 7.498/1986.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-01-02",
+    "topic_id": "CE-01",
+    "front": "Como a Resolução COFEN nº 736/2024 renomeou a 1ª e a 5ª etapas do PE em relação à Resolução COFEN nº 358/2009, revogada?",
+    "back": "A 1ª etapa passou de Histórico para Avaliação de Enfermagem (coleta de dados), e a 5ª etapa passou de Avaliação para Evolução de Enfermagem (análise dos resultados alcançados).",
+    "hint": "Revogada a 358/2009: começa com Avaliação e termina com Evolução.",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-01-03",
+    "topic_id": "CE-01",
+    "front": "Qual é a atribuição dos Técnicos e Auxiliares de Enfermagem no Processo de Enfermagem pela Resolução COFEN nº 736/2024?",
+    "back": "Implementar os cuidados prescritos, efetuar a checagem da prescrição e registrar as Anotações de Enfermagem, sempre sob orientação e supervisão do Enfermeiro.",
+    "hint": "Arts. 7º e 8º: Anotação ≠ Evolução.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-01-04",
+    "topic_id": "CE-01",
+    "front": "Como deve ser estruturada a Consulta de Enfermagem segundo o Art. 5º da Resolução COFEN nº 736/2024?",
+    "back": "Deve ser organizada e registrada formalmente conforme as cinco etapas do Processo de Enfermagem em todo contexto onde ocorre o cuidado.",
+    "hint": "Vale na UBS, ambulatório, domicílio e hospital.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-03-01",
+    "topic_id": "CE-03",
+    "front": "Quais são as cinco cores e os tempos-alvo máximos do Protocolo de Manchester?",
+    "back": "Vermelho: 0 min (emergência); Laranja: até 10 min (muito urgente); Amarelo: até 60 min (urgente); Verde: até 120 min (pouco urgente); Azul: até 240 min (não urgente).",
+    "hint": "0 – 10 – 60 – 120 – 240 minutos.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-03-02",
+    "topic_id": "CE-03",
+    "front": "O que determina a Resolução COFEN nº 661/2021 sobre a Classificação de Risco pela equipe de enfermagem?",
+    "back": "É atividade privativa do Enfermeiro capacitado no protocolo institucional, sendo vedado exercer outras atividades de enfermagem concomitantemente durante a classificação.",
+    "hint": "Privativa, capacitação obrigatória e dedicação exclusiva.",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-03-03",
+    "topic_id": "CE-03",
+    "front": "O que representa o 'X' na avaliação primária XABCDE do paciente traumatizado (PHTLS)?",
+    "back": "Controle imediato de hemorragia externa exsanguinante (pressão direta, curativo hemostático ou torniquete), realizado antes mesmo da abordagem da via aérea.",
+    "hint": "X = eXsanguinação externa grave.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-03-04",
+    "topic_id": "CE-03",
+    "front": "Na RCP pediátrica (AHA), qual a relação compressão/ventilação sem via aérea avançada e a frequência de ventilação com via aérea avançada?",
+    "back": "Sem via aérea avançada: 30:2 com 1 socorrista e 15:2 com 2 ou mais socorristas (profundidade ≥ 1/3 do diâmetro AP). Com via aérea avançada: 1 ventilação a cada 2 a 3 segundos (20–30/min).",
+    "hint": "2 socorristas em pediatria = 15:2; no adulto com VA avançada é 1 a cada 6 s.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-04-01",
+    "topic_id": "CE-04",
+    "front": "Qual a meta porta-ECG na suspeita de SCA/IAM e quando indicar oxigênio suplementar?",
+    "back": "Realizar e interpretar o ECG de 12 derivações em até 10 minutos; administrar oxigênio suplementar apenas se SpO2 < 90% ou houver desconforto respiratório.",
+    "hint": "Não ofertar O2 rotineiro em paciente normoxêmico.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-04-02",
+    "topic_id": "CE-04",
+    "front": "Qual o critério que diferencia emergência hipertensiva de urgência hipertensiva e como muda a conduta?",
+    "back": "Presença de lesão aguda de órgão-alvo (LOA): emergência (com LOA) exige anti-hipertensivo EV em UTI (redução controlada ≤ 25% na 1ª h); urgência (sem LOA) usa via oral com redução gradual em 24–48 h.",
+    "hint": "Emergência = com LOA (EV); Urgência = sem LOA (VO).",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-04-03",
+    "topic_id": "CE-04",
+    "front": "Qual é a faixa-alvo de SpO2 na oxigenoterapia controlada do DPOC exacerbado e qual risco se evita?",
+    "back": "Manter SpO2 entre 88% e 92%, evitando hiperóxia que pode agravar a retenção de CO2 (hipercapnia) e precipitar acidose respiratória.",
+    "hint": "DPOC retentor de CO2: 88% a 92%.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-04-04",
+    "topic_id": "CE-04",
+    "front": "Qual marco anatômico separa hemorragia digestiva alta (HDA) de baixa (HDB) e quais suas apresentações típicas?",
+    "back": "O ângulo de Treitz: HDA é proximal (hematêmese em 'borra de café'/sangue vivo e melena); HDB é distal (enterorragia/hematoquezia).",
+    "hint": "Treitz divide: acima = hematêmese/melena; abaixo = sangue vivo nas fezes.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-05-01",
+    "topic_id": "CE-05",
+    "front": "Como se calcula a Escala de Coma de Glasgow com resposta pupilar (ECG-P) e qual sua variação total?",
+    "back": "Soma-se AO (1–4) + RV (1–5) + RM (1–6) e subtrai-se o escore pupilar: 0 (duas reativas), 1 (apenas uma reativa) ou 2 (nenhuma reativa), variando de 1 a 15 pontos.",
+    "hint": "Pupila sempre SUBTRAI (0, 1 ou 2); nunca soma.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-05-02",
+    "topic_id": "CE-05",
+    "front": "Quais são as condutas imediatas de enfermagem na chegada de um paciente com suspeita de AVC agudo?",
+    "back": "Registrar a última hora visto bem (janela de trombólise EV ≤ 4,5 h no AVCi), aferir glicemia capilar imediatamente, agilizar TC de crânio sem contraste e manter jejum até triagem de disfagia.",
+    "hint": "Glicemia, horário, TC sem contraste e jejum.",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-05-03",
+    "topic_id": "CE-05",
+    "front": "Qual é o sinal mais precoce da síndrome compartimental aguda e qual a conduta imediata de enfermagem?",
+    "back": "Dor intensa e desproporcional refratária à analgesia que piora ao estiramento passivo; abrir gesso/ataduras até a pele, manter o membro ao nível do coração (sem elevar nem pôr gelo) e acionar ortopedia.",
+    "hint": "Ausência de pulso é sinal tardio; não espere perder o pulso.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-05-04",
+    "topic_id": "CE-05",
+    "front": "Qual a função imediata do gluconato de cálcio EV na hipercalemia grave com alteração ao ECG?",
+    "back": "Estabilizar rapidamente a membrana miocárdica para prevenir arritmias fatais (sem reduzir o potássio sérico), enquanto se iniciam medidas de redistribuição e eliminação.",
+    "hint": "Protege o coração em minutos; insulina+glicose deslocam K+ para dentro da célula.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-07-01",
+    "topic_id": "CE-07",
+    "front": "Qual o calendário mínimo de consultas de puericultura nos primeiros dois anos de vida segundo o MS (CAB nº 33)?",
+    "back": "7 consultas no 1º ano (1ª semana, 1º, 2º, 4º, 6º, 9º e 12º meses), 2 consultas no 2º ano (18º e 24º meses) e consultas anuais a partir dos 2 anos.",
+    "hint": "7 no 1º ano (1ª sem, 1-2-4-6-9-12m) e 2 no 2º ano (18-24m).",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-07-02",
+    "topic_id": "CE-07",
+    "front": "Qual é a janela ideal de coleta do Teste do Pezinho (PNTN/MS) e por que evitar coleta antes de 48 horas?",
+    "back": "Entre o 3º e o 5º dia de vida; antes de 48 h o recém-nascido ainda não teve ingestão proteica suficiente, elevando o risco de falso-negativo para doenças como a fenilcetonúria.",
+    "hint": "3º ao 5º dia de vida (Lei nº 14.154/2021 ampliou o PNTN).",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-07-03",
+    "topic_id": "CE-07",
+    "front": "Quais são os pontos de corte de taquipneia na criança segundo a estratégia AIDPI/MS?",
+    "back": "Menores de 2 meses: ≥ 60 irpm (gravidade); 2 a 11 meses: ≥ 50 irpm; 1 a 4 anos: ≥ 40 irpm — sempre contados durante 1 minuto inteiro com a criança calma.",
+    "hint": "Regra decrescente: 60 – 50 – 40 irpm.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-07-04",
+    "topic_id": "CE-07",
+    "front": "Qual o volume, tempo e local de administração da SRO no Plano B da diarreia aguda (MS)?",
+    "back": "50 a 100 mL/kg de Solução de Reidratação Oral administrados em 4 a 6 horas, obrigatoriamente na unidade de saúde sob observação e reavaliação frequente.",
+    "hint": "Plano A = domicílio; Plano B = unidade (50–100 mL/kg em 4–6 h); Plano C = EV.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-08-01",
+    "topic_id": "CE-08",
+    "front": "Qual o número mínimo e a periodicidade das consultas de pré-natal de baixo risco no SUS (CAB nº 32)?",
+    "back": "Mínimo de 6 consultas: mensais até a 28ª semana, quinzenais entre a 28ª e a 36ª semanas e semanais da 36ª semana até o parto (não há alta do pré-natal).",
+    "hint": "Mensal (<28s) → Quinzenal (28–36s) → Semanal (>36s até parir).",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-08-02",
+    "topic_id": "CE-08",
+    "front": "Quais as doses profiláticas de ácido fólico e sulfato ferroso recomendadas no pré-natal de baixo risco (MS/PNSF)?",
+    "back": "Ácido fólico: 400 mcg (0,4 mg)/dia desde ≥ 30 dias antes da concepção até o fim do 1º trimestre; sulfato ferroso: 40 mg de ferro elementar/dia na gestação e pós-parto.",
+    "hint": "400 mcg de ácido fólico (baixo risco) e 40 mg de ferro elementar.",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-08-03",
+    "topic_id": "CE-08",
+    "front": "Qual a população-alvo e a periodicidade do rastreamento do câncer do colo do útero segundo o INCA/MS?",
+    "back": "Mulheres de 25 a 64 anos que já tiveram atividade sexual; após dois exames citopatológicos anuais consecutivos normais, o intervalo passa a ser trienal (a cada 3 anos).",
+    "hint": "25–64 anos; 2 anuais normais → a cada 3 anos (gestantes também fazem).",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-08-04",
+    "topic_id": "CE-08",
+    "front": "Qual a faixa etária e a periodicidade recomendadas para mamografia de rastreamento em risco padrão (INCA/MS)?",
+    "back": "Mamografia bienal (a cada 2 anos) para mulheres assintomáticas de 50 a 69 anos; o autoexame das mamas não substitui a mamografia de rastreamento.",
+    "hint": "50 a 69 anos, bienal (a cada 2 anos).",
+    "order_index": 4,
+    "active": true
+  }
+]

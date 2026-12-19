@@ -1,0 +1,529 @@
+[
+  {
+    "id": "CE-09",
+    "discipline": "CE",
+    "order_index": 9,
+    "title": "Hipertensão arterial e diabetes mellitus na atenção básica",
+    "priority": 1,
+    "summary_md": "### Hipertensão arterial: diagnóstico, técnica e metas\nNa Atenção Básica, diagnostica-se HAS em consultório com **PA >= 140/90 mmHg** em ao menos duas ocasiões, usando MAPA/MRPA para descartar efeito do avental branco ou detectar hipertensão mascarada. A **técnica correta** exige repouso sentado >= 5 minutos, bexiga vazia, sem exercício físico há 60 minutos e sem café, álcool, alimentos ou fumo há 30 minutos. O paciente fica com dorso apoiado, pernas descruzadas, pés no chão e braço apoiado no nível do coração. A bolsa do manguito deve ter **largura ~40% e comprimento 80% a 100%** da circunferência do braço (manguito estreito superestima a PA). Estime a PAS pelo método palpatório e insufle 20 a 30 mmHg acima do desaparecimento do pulso radial (evitando erro pelo hiato auscultatório), desinsuflando a 2 mmHg/s (Korotkoff I = PAS; V = PAD). As metas são individualizadas: em geral < 140/90 mmHg no baixo/moderado risco e < 130/80 mmHg em alto risco ou diabetes.\n### Diabetes mellitus, insulinoterapia e complicações\nO **DM1** decorre de destruição autoimune das células beta (insulinodependência absoluta); o **DM2** envolve resistência à insulina e deficiência relativa. Critérios diagnósticos: glicemia de jejum >= 126 mg/dL, HbA1c >= 6,5%, TOTG 2h >= 200 mg/dL (confirmados) ou glicemia ao acaso >= 200 mg/dL com sintomas clássicos. Meta geral de HbA1c em adultos não gestantes: < 7,0%.\nNa **insulinoterapia subcutânea** (abdome, braços, coxas, glúteos), o **rodízio** a cada 2 a 3 cm previne **lipohipertrofia** e absorção irregular. Homogeneíze a NPH por rolamento suave; ao associar na mesma seringa, aspire primeiro a **Regular** e depois a **NPH**.\nNa **hipoglicemia (< 70 mg/dL)** consciente, aplique a **regra dos 15**: 15 g de carboidrato rápido e reavalie em 15 minutos; se inconsciente, jamais dê via oral (use glicose hipertônica EV ou glucagon). No **pé diabético**, rastreie pulsos, lesões e Perda da Sensibilidade Protetora com **monofilamento de 10 g**, orientando secar entre os dedos, cortar unhas retas, não andar descalço e não passar creme nos espaços interdigitais.",
+    "key_points": [
+      "Manguito adequado cobre ~40% (largura) e 80% a 100% (comprimento) da circunferência do braço; manguito estreito superestima a PA.",
+      "Antes de aferir PA: repouso >= 5 min, bexiga vazia, sem exercício físico há 60 min e sem cafeína, álcool ou tabaco há 30 min.",
+      "Ao associar insulinas na mesma seringa, aspirar primeiro a Regular (límpida) e depois a NPH (leitosa), homogeneizada por rolamento suave.",
+      "Rodízio subcutâneo (espaçamento de 2 a 3 cm) previne lipohipertrofia, que prejudica a absorção da insulina e descompensa a glicemia.",
+      "Hipoglicemia consciente (< 70 mg/dL): regra dos 15 (15 g de carboidrato rápido + reavaliar em 15 min); inconsciente: nunca oferecer via oral.",
+      "Pé diabético: triagem de perda da sensibilidade protetora com monofilamento de 10 g, palpação de pulsos e orientações de autocuidado."
+    ],
+    "legal_refs": [
+      "Ministério da Saúde, Caderno de Atenção Básica nº 36: Estratégias para o cuidado da pessoa com doença crônica — Diabetes Mellitus (2013).",
+      "Ministério da Saúde, Caderno de Atenção Básica nº 37: Estratégias para o cuidado da pessoa com doença crônica — Hipertensão Arterial Sistêmica (2013).",
+      "Sociedade Brasileira de Cardiologia (SBC), Diretrizes Brasileiras de Hipertensão Arterial.",
+      "Sociedade Brasileira de Diabetes (SBD), Diretriz Oficial da Sociedade Brasileira de Diabetes."
+    ],
+    "vunesp_traps": [
+      "Trocar a ordem de aspiração na seringa: aspirar NPH antes da Regular contamina o frasco de insulina de ação rápida.",
+      "Oferecer suco ou água com açúcar por via oral a paciente hipoglicêmico sonolento ou inconsciente (risco grave de broncoaspiração).",
+      "Recomendar aplicação de creme hidratante entre os dedos do pé diabético (favorece maceração e micose) ou escalda-pés quente (risco de queimadura).",
+      "Ignorar o método palpatório antes da ausculta da PA (pode subestimar a PAS em presença de hiato auscultatório)."
+    ],
+    "quick_tables": [
+      {
+        "title": "Preparo e técnica de aferição da PA",
+        "headers": [
+          "Parâmetro",
+          "Recomendação oficial",
+          "Erro comum"
+        ],
+        "rows": [
+          [
+            "Repouso e postura",
+            "Sentado >= 5 min, dorso apoiado, pernas descruzadas, braço no nível do coração",
+            "Braço pendente ou pernas cruzadas elevam falsamente a PA"
+          ],
+          [
+            "Abstinências prévias",
+            "Sem exercício há 60 min; sem café, álcool, alimentos ou fumo há 30 min",
+            "Aferir logo após caminhada, café ou com bexiga cheia"
+          ],
+          [
+            "Manguito",
+            "Largura ~40% e comprimento 80% a 100% da circunferência do braço",
+            "Manguito estreito em braço obeso superestima a PA"
+          ],
+          [
+            "Insuflação / ausculta",
+            "Estimar PAS palpatória + 20 a 30 mmHg; desinsuflar a 2 mmHg/s",
+            "Omitir método palpatório e errar pelo hiato auscultatório"
+          ]
+        ]
+      },
+      {
+        "title": "Manejo de enfermagem no Diabetes Mellitus",
+        "headers": [
+          "Eixo clínico",
+          "Conduta correta"
+        ],
+        "rows": [
+          [
+            "Insulina Regular + NPH",
+            "Rolar suavemente a NPH; aspirar Regular primeiro, NPH depois"
+          ],
+          [
+            "Rodízio subcutâneo",
+            "Alternar pontos a 2-3 cm de distância para prevenir lipohipertrofia"
+          ],
+          [
+            "Hipoglicemia consciente",
+            "Regra dos 15: 15 g de carboidrato rápido e reavaliar em 15 min"
+          ],
+          [
+            "Pé diabético",
+            "Monofilamento 10 g, unhas retas, secar entre dedos, nunca descalço"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-10",
+    "discipline": "CE",
+    "order_index": 10,
+    "title": "Queimaduras e intoxicações exógenas",
+    "priority": 1,
+    "summary_md": "### Queimaduras: profundidade, extensão e Parkland\nClassificam-se em **1º grau** (epiderme: eritema, dor, sem bolhas; não entra na %SCQ), **2º grau** (epiderme e derme: flictenas, dor intensa, leito róseo/úmido na superficial ou mais pálido na profunda) e **3º grau** (espessura total: aspecto seco, coriáceo, esbranquiçado ou enegrecido, **indolor** no centro). Em adultos, usa-se a **Regra dos 9 de Wallace** (cabeça 9%, cada MS 9%, tronco anterior 18%, posterior 18%, cada MI 18%, períneo 1%; palma + dedos ≈ 1%). Em **crianças**, prefira a **Tabela de Lund-Browder**, que corrige as proporções corporais por idade.\nNa reposição volêmica, a **Fórmula de Parkland** calcula **4 mL × kg × %SCQ** (2º e 3º graus) em 24h com **Ringer com Lactato**: **metade (50%) nas primeiras 8 horas contadas do momento da queimadura** e a outra metade nas 16h seguintes, guiada pela diurese (0,5 a 1 mL/kg/h em adultos). Suspeite de **lesão inalatória** em ambiente fechado, queimadura facial, vibrissas chamuscadas, escarro carbonáceo ou rouquidão — prioridade absoluta à via aérea e O2 em alto fluxo. Nos **primeiros socorros**, resfrie com **água corrente em temperatura ambiente**, retire roupas não aderidas e adornos; **nunca** aplique gelo, água gelada, pasta de dente, óleo ou pomadas caseiras, nem rompa bolhas.\n### Intoxicações exógenas: ABCDE, descontaminação e antídotos\nEstabilize primeiro **via aérea, ventilação e circulação (ABCDE)**. O **carvão ativado** adsorve tóxicos no TGI (mais eficaz em 1-2h), mas é contraindicado se via aérea desprotegida, cáusticos, hidrocarbonetos, álcoois e metais pesados. A **lavagem gástrica** é **formalmente contraindicada** em **cáusticos/corrosivos** (risco de perfuração), **hidrocarbonetos** (pneumonite química por aspiração) e via aérea desprotegida; nunca induza vômito. Antídotos clássicos: **naloxona** (opioides), **flumazenil** (benzodiazepínicos, com cautela pelo risco convulsivo), **atropina** (organofosforados/carbamatos) e **N-acetilcisteína** (paracetamol). Todo caso suspeito ou confirmado exige **notificação compulsória no SINAN**.",
+    "key_points": [
+      "Queimadura de 1º grau não entra no cálculo de %SCQ da Fórmula de Parkland; 3º grau é seca, coriácea e indolor na área central.",
+      "Em crianças, preferir a Tabela de Lund-Browder à Regra dos 9 de Wallace devido às proporções corporais pediátricas.",
+      "Fórmula de Parkland: 4 mL × kg × %SCQ com Ringer com Lactato; 50% nas primeiras 8 horas contadas da HORA DA QUEIMADURA.",
+      "Sinais de lesão inalatória (ambiente fechado, vibrissas chamuscadas, escarro carbonáceo, rouquidão) impõem prioridade à via aérea.",
+      "Primeiros socorros em queimaduras: água corrente em temperatura ambiente; jamais aplicar gelo, pasta de dente, óleo ou pomada caseira.",
+      "Intoxicações exógenas: priorizar ABCDE; lavagem gástrica e carvão ativado são contraindicados em cáusticos, hidrocarbonetos e via aérea desprotegida.",
+      "Antídotos: naloxona (opioides), flumazenil (benzodiazepínicos), atropina (organofosforados/carbamatos) e N-acetilcisteína (paracetamol); notificar no SINAN."
+    ],
+    "legal_refs": [
+      "Ministério da Saúde, Cartilha para Tratamento de Emergência das Queimaduras (2012).",
+      "Ministério da Saúde, Guia de Vigilância em Saúde — Vigilância de Intoxicações Exógenas e notificação no SINAN.",
+      "Portaria de Consolidação GM/MS nº 4/2017 (Lista Nacional de Notificação Compulsória de doenças, agravos e eventos de saúde pública)."
+    ],
+    "vunesp_traps": [
+      "Contar as primeiras 8 horas da Fórmula de Parkland a partir da admissão no hospital em vez do horário exato da queimadura.",
+      "Aplicar gelo ou água muito gelada sobre a queimadura (provoca vasoconstrição e aprofunda a necrose tecidual).",
+      "Indicar lavagem gástrica ou indução de vômito após ingestão de soda cáustica (perfuração) ou querosene/gasolina (pneumonite química).",
+      "Usar flumazenil indiscriminadamente em intoxicações mistas com antidepressivos tricíclicos ou em dependentes de benzodiazepínicos (risco de convulsão)."
+    ],
+    "quick_tables": [
+      {
+        "title": "Classificação de profundidade das queimaduras",
+        "headers": [
+          "Grau",
+          "Camadas atingidas",
+          "Achados clínicos típicos",
+          "Entra na %SCQ?"
+        ],
+        "rows": [
+          [
+            "1º grau",
+            "Epiderme",
+            "Eritema, dor, pele seca, sem flictenas",
+            "Não"
+          ],
+          [
+            "2º grau",
+            "Epiderme e derme (parcial)",
+            "Flictenas, dor intensa, leito róseo/úmido (superficial) ou pálido (profunda)",
+            "Sim"
+          ],
+          [
+            "3º grau",
+            "Toda a derme até subcutâneo/estruturas profundas",
+            "Aspecto seco, coriáceo, esbranquiçado ou enegrecido; indolor no centro",
+            "Sim"
+          ]
+        ]
+      },
+      {
+        "title": "Antídotos clássicos em intoxicações exógenas",
+        "headers": [
+          "Agente tóxico",
+          "Síndrome / risco principal",
+          "Antídoto"
+        ],
+        "rows": [
+          [
+            "Opioides (morfina, fentanil)",
+            "Miose puntiforme, depressão respiratória e coma",
+            "Naloxona"
+          ],
+          [
+            "Benzodiazepínicos",
+            "Sedação e depressão do SNC",
+            "Flumazenil (uso criterioso)"
+          ],
+          [
+            "Organofosforados / carbamatos",
+            "Síndrome colinérgica (miose, sialorreia, broncorreia, bradicardia)",
+            "Atropina"
+          ],
+          [
+            "Paracetamol (acetaminofeno)",
+            "Hepatotoxicidade / necrose hepática aguda",
+            "N-acetilcisteína (NAC)"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-11",
+    "discipline": "CE",
+    "order_index": 11,
+    "title": "Picadas de animais peçonhentos e mordeduras: soros e vacinas",
+    "priority": 1,
+    "summary_md": "### Acidentes ofídicos, escorpionismo e araneísmo\nNos **acidentes ofídicos**, a síndrome orienta o soro: **Botrópico** (*Bothrops*, jararaca) causa dor, edema intenso, equimoses, necrose e sangramento (**SAB**); **Crotálico** (*Crotalus*, cascavel) tem poucos sinais locais, **fácies miastênica** (ptose, visão turva), mialgia e **urina escura** por mioglobinúria (**SAC**); **Laquético** (*Lachesis*, surucucu) soma quadro local semelhante ao botrópico com **síndrome vagal** (bradicardia, hipotensão, diarreia, sudorese — **SABL**); **Elapídico** (*Micrurus*, coral-verdadeira) causa bloqueio neuromuscular puro e risco rápido de **insuficiência respiratória aguda**, sendo todo caso potencialmente grave (**SAELa**).\nNo **escorpionismo** (*Tityus serrulatus*), casos leves geram dor intensa; moderados/graves — mais críticos em **crianças** — apresentam vômitos profusos, sudorese, sialorreia e risco de edema pulmonar (**Soro Antiescorpiônico**). No araneísmo, ***Phoneutria*** (armadeira) causa dor imediata irradiada (**Soro Antiaracnídico**); ***Loxosceles*** (aranha-marrom) tem picada inicialmente discreta evoluindo para **placa marmórea**, necrose e possível **hemólise intravascular** (**SAAra** ou **Soro Antiloxoscélico**). Lave com água e sabão e encaminhe ao hospital; **são proibidos** torniquete, corte, sucção oral e produtos caseiros.\n### Mordeduras e profilaxia da raiva humana (MS)\nLave imediatamente com **água e sabão** em abundância, avalie antitetânica e evite suturar ferimentos profundos. Pela **Nota Técnica nº 8/2022 do MS**, a vacinação pós-exposição usa **4 doses (dias 0, 3, 7 e 14)** via IM no deltoide ou vasto lateral (< 2 anos) — **nunca no glúteo**. Se o **cão ou gato for saudável e observável**, observe por **10 dias** sem vacinar de imediato. Em **acidentes graves** (cabeça, face, pescoço, mãos, polpas digitais, planta dos pés, ferimentos profundos/múltiplos, mucosas ou **qualquer acidente com morcego/silvestre**) sem animal observável, associe **Soro Antirrábico (SAR) ou IGHAR** infiltrado na lesão + **vacina (0, 3, 7 e 14)** em sítio distinto.",
+    "key_points": [
+      "Botrópico: dor, edema, necrose e sangramento (SAB); Laquético: quadro local semelhante + síndrome vagal (SABL).",
+      "Crotálico: fácies miastênica, mialgia e urina escura por rabdomiólise (SAC); Elapídico: neurotóxico puro com risco de parada respiratória (SAELa).",
+      "Loxosceles (aranha-marrom): picada inicialmente discreta que evolui com placa marmórea, necrose e possível hemólise intravascular.",
+      "Condutas proibidas em animais peçonhentos: torniquete/garrote, corte/incisão, sucção oral e aplicação de pó de café, álcool ou folhas.",
+      "Profilaxia da raiva pós-exposição (NT nº 8/2022 MS): 4 doses de vacina (dias 0, 3, 7 e 14) no deltoide ou vasto lateral (< 2 anos); glúteo é contraindicado.",
+      "Cão/gato saudável e observável: observar por 10 dias sem iniciar vacina de imediato; qualquer contato/acidente com morcego exige SAR/IGHAR + vacina."
+    ],
+    "legal_refs": [
+      "Ministério da Saúde, Manual de Diagnóstico e Tratamento de Acidentes por Animais Peçonhentos (FUNASA/MS).",
+      "Ministério da Saúde, Guia de Vigilância em Saúde — Acidentes por Animais Peçonhentos e Raiva.",
+      "Ministério da Saúde, Nota Técnica nº 8/2022-CGZV/DEIDT/SVS/MS (Atualização do Protocolo de Profilaxia Pré, Pós e Reexposição da Raiva Humana)."
+    ],
+    "vunesp_traps": [
+      "Indicar torniquete para conter a disseminação do veneno ofídico (na verdade agrava isquemia, edema e risco de necrose/amputação).",
+      "Aplicar vacina antirrábica na região glútea (contraindicada por gerar resposta imune inadequada).",
+      "Iniciar vacina antirrábica imediatamente em acidente por cão doméstico saudável e passível de observação (pela NT 8/2022, observa-se por 10 dias primeiro).",
+      "Confundir acidente botrópico com laquético (esquecendo a síndrome vagal — bradicardia, hipotensão e diarreia — característica do laquético)."
+    ],
+    "quick_tables": [
+      {
+        "title": "Acidentes ofídicos e soroterapia específica",
+        "headers": [
+          "Acidente",
+          "Serpente",
+          "Quadro clínico-chave",
+          "Soro específico"
+        ],
+        "rows": [
+          [
+            "Botrópico",
+            "Bothrops (jararaca)",
+            "Dor, edema intenso, equimoses, necrose, sangramento",
+            "SAB (Antibotrópico)"
+          ],
+          [
+            "Crotálico",
+            "Crotalus (cascavel)",
+            "Fácies miastênica, mialgia, urina escura (mioglobinúria)",
+            "SAC (Anticrotálico)"
+          ],
+          [
+            "Laquético",
+            "Lachesis (surucucu)",
+            "Lesão local + síndrome vagal (bradicardia, hipotensão, diarreia)",
+            "SABL (Antibotrópico-Laquético)"
+          ],
+          [
+            "Elapídico",
+            "Micrurus (coral-verdadeira)",
+            "Ptose, oftalmoplegia, risco de insuficiência respiratória aguda",
+            "SAELa (Antielapídico)"
+          ]
+        ]
+      },
+      {
+        "title": "Profilaxia da raiva humana pós-exposição (NT nº 8/2022 MS)",
+        "headers": [
+          "Cenário / Animal",
+          "Conduta indicada"
+        ],
+        "rows": [
+          [
+            "Cão/gato saudável e observável",
+            "Lavar com água e sabão + observar o animal por 10 dias (não vacinar de imediato)"
+          ],
+          [
+            "Acidente leve por cão/gato não observável ou suspeito",
+            "Lavar + vacina 4 doses (dias 0, 3, 7 e 14)"
+          ],
+          [
+            "Acidente grave por cão/gato não observável ou suspeito",
+            "Lavar + SAR (40 UI/kg) ou IGHAR (20 UI/kg) + vacina 4 doses (0, 3, 7, 14)"
+          ],
+          [
+            "Qualquer acidente com morcego ou animal silvestre",
+            "Sempre grave: lavar + SAR ou IGHAR infiltrado na lesão + vacina 4 doses (0, 3, 7, 14)"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-15",
+    "discipline": "CE",
+    "order_index": 15,
+    "title": "Meios de desinfecção e esterilização",
+    "priority": 1,
+    "summary_md": "### Classificação de Spaulding, limpeza e fluxo do CME\nA **RDC ANVISA nº 15/2012** regulamenta o Centro de Material e Esterilização (CME) adotando a **Classificação de Spaulding**: produtos **críticos** penetram tecidos estéreis ou sistema vascular (instrumentais cirúrgicos, implantes) e exigem **esterilização**; **semicríticos** tocam mucosas íntegras ou pele não íntegra (endoscópios, lâminas de laringoscópio) e requerem, no mínimo, **desinfecção de alto nível**; **não críticos** tocam apenas pele íntegra (estetoscópios, esfigmomanômetros), exigindo **limpeza** e, conforme risco, desinfecção de baixo ou médio nível.\nA **limpeza** é **etapa obrigatória e anterior** a toda desinfecção ou esterilização, pois matéria orgânica protege microrganismos e bloqueia o vapor ou saneante. O CME segue **fluxo unidirecional** sem cruzamento: área suja (recepção/limpeza) → área limpa (preparo/acondicionamento) → esterilização → armazenamento e distribuição. O **Art. 92** **proíbe o uso de estufas** (calor seco) para esterilizar produtos para a saúde.\n### Autoclave a vapor e monitoramento da esterilização\nA **autoclave a vapor saturado sob pressão** é o método de primeira escolha para artigos termorresistentes, destruindo inclusive esporos por calor úmido. A RDC 15/2012 exige monitoramento integrado:\n- **Físicos (Art. 97):** registro de temperatura, pressão e tempo **a cada ciclo**.\n- **Químicos (Classes 1 a 6):** Classe 1 (fita externa — indica só exposição, não esterilidade); Classe 2 (**Bowie-Dick** — avalia remoção de ar na autoclave pré-vácuo, obrigatório **diariamente no 1º ciclo do dia** em câmara vazia, **Art. 93**); Classe 3 (variável única); Classe 4 (multiparamétrico); Classe 5 (integrador) e Classe 6 (emulador). O **Art. 96** exige pacote-desafio com **integrador Classe 5 ou 6 em cada carga**.\n- **Biológico (Arts. 98 e 99):** esporos de ***Geobacillus stearothermophilus*** no vapor sob pressão, com uso **diário** no ponto de maior desafio e **em toda carga com implantáveis**, sendo proibida a liberação antes da leitura negativa.",
+    "key_points": [
+      "Spaulding: críticos exigem esterilização; semicríticos exigem no mínimo desinfecção de alto nível; não críticos exigem limpeza e desinfecção baixo/médio nível.",
+      "Limpeza prévia é obrigatória antes de desinfecção ou esterilização — matéria orgânica protege microrganismos e bloqueia agentes esterilizantes.",
+      "Fluxo do CME é unidirecional: área suja (limpeza) → área limpa (preparo/acondicionamento) → esterilização → armazenamento/distribuição.",
+      "A RDC 15/2012 (Art. 92) proíbe o uso de estufas (calor seco) para esterilização de produtos para a saúde.",
+      "Teste de Bowie-Dick (Classe 2) avalia remoção de ar em autoclave pré-vácuo e é obrigatório diariamente no 1º ciclo do dia (Art. 93).",
+      "Cada carga deve ter registro físico (Art. 97) e pacote-desafio com integrador químico Classe 5 ou 6 (Art. 96); fita Classe 1 só indica exposição.",
+      "Indicador biológico da autoclave a vapor usa Geobacillus stearothermophilus: diário na rotina (Art. 99) e em toda carga com implantes, aguardando leitura negativa (Art. 98)."
+    ],
+    "legal_refs": [
+      "ANVISA, Resolução RDC nº 15, de 15 de março de 2012 (Boas práticas para o processamento de produtos para saúde — Arts. 4º, 11-13, 92, 93, 96-99).",
+      "ABNT NBR ISO 11140-1 (Esterilização de produtos para saúde — Indicadores químicos, Classes 1 a 6).",
+      "ANVISA, Segurança do Paciente em Serviços de Saúde: Limpeza e Desinfecção de Superfícies."
+    ],
+    "vunesp_traps": [
+      "Afirmar que a mudança de cor da fita zebrada (Classe 1) comprova que o pacote está estéril (ela apenas diferencia exposto de não exposto).",
+      "Achar que o Teste de Bowie-Dick avalia esterilidade ou substitui o indicador biológico (ele avalia exclusivamente a remoção de ar/vácuo no 1º ciclo do dia).",
+      "Liberar material implantável logo após o término do ciclo baseando-se apenas no integrador químico (Art. 98 proíbe liberar antes da leitura negativa do IB).",
+      "Indicar estufa de calor seco para esterilizar instrumentais cirúrgicos ou imersão química direta sem limpeza prévia."
+    ],
+    "quick_tables": [
+      {
+        "title": "Classificação de Spaulding (RDC ANVISA nº 15/2012)",
+        "headers": [
+          "Categoria",
+          "Contato anatômico",
+          "Exemplos",
+          "Processamento mínimo"
+        ],
+        "rows": [
+          [
+            "Crítico",
+            "Tecidos estéreis, sistema vascular ou cavidades estéreis",
+            "Pinças cirúrgicas, tesouras, implantes, pinças de biópsia",
+            "Limpeza + Esterilização"
+          ],
+          [
+            "Semicrítico",
+            "Mucosas íntegras colonizadas ou pele não íntegra",
+            "Endoscópios, lâminas de laringoscópio, espéculos reutilizáveis",
+            "Limpeza + Desinfecção de alto nível (ou esterilização)"
+          ],
+          [
+            "Não crítico",
+            "Apenas pele íntegra ou sem contato direto com o paciente",
+            "Estetoscópios, esfigmomanômetros, termômetros axilares",
+            "Limpeza + Desinfecção de baixo ou médio nível"
+          ]
+        ]
+      },
+      {
+        "title": "Monitoramento da autoclave a vapor (RDC nº 15/2012)",
+        "headers": [
+          "Tipo de indicador",
+          "O que monitora",
+          "Frequência normativa"
+        ],
+        "rows": [
+          [
+            "Físico (Art. 97)",
+            "Temperatura, pressão e tempo",
+            "A cada ciclo"
+          ],
+          [
+            "Químico Classe 2 — Bowie-Dick (Art. 93)",
+            "Desempenho da bomba de vácuo / remoção de ar",
+            "Diariamente, no 1º ciclo do dia (câmara vazia)"
+          ],
+          [
+            "Químico Classe 5 ou 6 (Art. 96)",
+            "Parâmetros críticos da carga (pacote-desafio)",
+            "A cada carga"
+          ],
+          [
+            "Biológico — Geobacillus stearothermophilus (Arts. 98-99)",
+            "Letalidade real contra esporos",
+            "Diariamente na rotina e em toda carga com implantáveis (aguardar leitura negativa)"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-18",
+    "discipline": "CE",
+    "order_index": 18,
+    "title": "Código de Ética dos Profissionais de Enfermagem e legislação COFEN/COREN",
+    "priority": 1,
+    "summary_md": "### Exercício profissional e Sistema COFEN/COREN\nA **Lei nº 7.498/1986** e o **Decreto nº 94.406/1987** regulamentam Enfermeiros, Técnicos, Auxiliares de Enfermagem e Parteiras. Pelo **Art. 11, I**, são **privativas do Enfermeiro**: direção e chefia de serviço; planejamento, organização, coordenação, execução e avaliação da assistência; consultoria, auditoria e parecer; **consulta de enfermagem**; **prescrição da assistência de enfermagem**; **cuidados diretos a pacientes graves com risco de vida**; e cuidados de maior complexidade técnica com base científica e decisões imediatas. Como **integrante da equipe de saúde (Art. 11, II)**, destaca-se a **prescrição de medicamentos em programas de saúde pública e rotina institucional aprovada**. Pelo **Art. 15**, Técnicos (Art. 12) e Auxiliares (Art. 13) só atuam em instituições e programas de saúde sob **orientação e supervisão de Enfermeiro**.\nA **Lei nº 5.905/1973** criou o Sistema COFEN/COREN: o **COFEN (Art. 8º)** normatiza, elabora o Código de Ética, aprova regimentos e julga recursos; o **COREN (Art. 15)** concede/cancela inscrições, expede a carteira com fé pública nacional e fiscaliza o exercício.\n### Código de Ética (Resolução COFEN nº 564/2017)\nPrevê **direitos** como recusar atividades fora de sua competência ou sem segurança (**Art. 22**); **deveres** como assistência livre de **imperícia, negligência ou imprudência (Art. 45)** e **sigilo profissional (Art. 52)**, inclusive após o óbito, salvo exceções legais; e **proibições** como administrar fármacos sem conhecer indicação, ação, via e riscos (**Art. 78**) e assinar ações não executadas (**Art. 88**).\nO **Art. 111** classifica infrações em **leves** (sem debilidade), **moderadas** (debilidade temporária), **graves** (perigo de morte, debilidade permanente ou dano moral irremediável) e **gravíssimas** (morte, debilidade permanente ou dano moral irremediável). As **penalidades (Arts. 108-109)** são **advertência verbal** (com 2 testemunhas), **multa** (1 a 10 anuidades), **censura** e **suspensão** (até **90 dias**), aplicadas pelo **COREN**; e **cassação** (até **30 anos**), **exclusiva do COFEN**.",
+    "key_points": [
+      "Lei 7.498/1986, Art. 11, I (privativas do Enfermeiro): consulta de enfermagem, prescrição da assistência de enfermagem, cuidados diretos a pacientes graves com risco de vida e cuidados de maior complexidade técnica.",
+      "Prescrição de medicamentos em programas de saúde pública e rotina institucional aprovada pertence ao Art. 11, II (integrante da equipe de saúde), não ao inciso I.",
+      "Art. 15 da Lei 7.498/1986: Técnicos e Auxiliares só atuam em instituições e programas de saúde sob orientação e supervisão de Enfermeiro.",
+      "Lei 5.905/1973: COFEN normatiza, elabora o Código de Ética e julga recursos; COREN registra, expede carteira com fé pública e fiscaliza o exercício.",
+      "COFEN 564/2017: direito de recusa por falta de competência/segurança (Art. 22); dever de cuidado livre de imperícia, negligência e imprudência (Art. 45) e sigilo (Art. 52); proibido assinar ação não executada (Art. 88).",
+      "Penalidades (Arts. 108-109): advertência verbal, multa (1-10 anuidades), censura e suspensão (até 90 dias) cabem ao COREN; cassação (até 30 anos) é exclusiva do COFEN."
+    ],
+    "legal_refs": [
+      "Lei nº 7.498, de 25 de junho de 1986 (Dispõe sobre a regulamentação do exercício da Enfermagem — Arts. 11, 12, 13 e 15).",
+      "Decreto nº 94.406, de 8 de junho de 1987 (Regulamenta a Lei nº 7.498/1986).",
+      "Lei nº 5.905, de 12 de julho de 1973 (Dispõe sobre a criação dos Conselhos Federal e Regionais de Enfermagem — Arts. 8º e 15).",
+      "Resolução COFEN nº 564/2017 (Aprova o Código de Ética dos Profissionais de Enfermagem — Arts. 22, 45, 52, 78, 88, 108, 109 e 111)."
+    ],
+    "vunesp_traps": [
+      "Atribuir ao COREN a competência para aplicar pena de cassação (pelo Art. 109 da Resolução 564/2017, a cassação de até 30 anos é exclusiva do COFEN).",
+      "Trocar o prazo máximo da suspensão (até 90 dias, não 30 dias — regra antiga!) ou da multa (1 a 10 anuidades).",
+      "Classificar a prescrição de medicamentos em programas de saúde pública como atribuição privativa (Art. 11, I), quando está no Art. 11, II (integrante da equipe de saúde).",
+      "Confundir infração grave (perigo de morte) com gravíssima (provoca a morte) ou afirmar que o sigilo profissional se encerra com o óbito do paciente."
+    ],
+    "quick_tables": [
+      {
+        "title": "Penalidades ético-disciplinares (Resolução COFEN nº 564/2017)",
+        "headers": [
+          "Penalidade",
+          "Características (Art. 108)",
+          "Competência (Art. 109)"
+        ],
+        "rows": [
+          [
+            "Advertência verbal",
+            "Admoestação reservada, registrada em prontuário, com 2 testemunhas",
+            "COREN"
+          ],
+          [
+            "Multa",
+            "Pagamento de 1 a 10 vezes o valor da anuidade da categoria",
+            "COREN"
+          ],
+          [
+            "Censura",
+            "Repreensão divulgada em publicações oficiais e jornais de grande circulação",
+            "COREN"
+          ],
+          [
+            "Suspensão",
+            "Proibição do exercício profissional por até 90 dias (divulgada e comunicada ao empregador)",
+            "COREN"
+          ],
+          [
+            "Cassação",
+            "Perda do direito ao exercício profissional por até 30 anos",
+            "Exclusiva do COFEN"
+          ]
+        ]
+      },
+      {
+        "title": "Classificação das infrações (Art. 111, COFEN nº 564/2017)",
+        "headers": [
+          "Grau",
+          "Critério principal de dano à pessoa"
+        ],
+        "rows": [
+          [
+            "Leve",
+            "Ofende integridade física, mental ou moral sem causar debilidade (ou difamação/dano patrimonial)"
+          ],
+          [
+            "Moderada",
+            "Provoca debilidade temporária de membro, sentido ou função"
+          ],
+          [
+            "Grave",
+            "Provoca perigo de morte, debilidade permanente ou dano moral irremediável"
+          ],
+          [
+            "Gravíssima",
+            "Provoca a morte, debilidade permanente ou dano moral irremediável"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-19",
+    "discipline": "CE",
+    "order_index": 19,
+    "title": "Segurança do paciente e prevenção de eventos adversos",
+    "priority": 1,
+    "summary_md": "### PNSP, Núcleo de Segurança do Paciente e cultura justa\nA **Portaria GM/MS nº 529/2013** criou o **Programa Nacional de Segurança do Paciente (PNSP)**, definindo: **near miss (quase erro)** é o incidente interceptado antes de atingir o paciente; **incidente sem dano** atingiu o paciente sem causar dano discernível; e **evento adverso** é o incidente que **resulta em dano ao paciente**. O PNSP adota a **cultura justa e não punitiva**, priorizando a análise sistêmica de falhas e o aprendizado organizacional em vez da culpabilização individual.\nA **RDC ANVISA nº 36/2013** tornou obrigatórios o **Núcleo de Segurança do Paciente (NSP)**, o Plano de Segurança do Paciente e a notificação no **Notivisa (Art. 10)**: **mensalmente até o 15º dia útil do mês subsequente** para eventos adversos em geral, e **em até 72 horas** quando evoluírem para **óbito**.\n### As 6 Metas Internacionais e Protocolos Básicos\n1. **Identificação do paciente:** mínimo de **2 identificadores** (ex.: nome completo e data de nascimento); **nunca** usar número do leito ou quarto.\n2. **Comunicação efetiva:** passagem de plantão estruturada (ex.: SBAR) e leitura de retorno (*read-back*) em resultados críticos e ordens verbais de urgência.\n3. **Segurança em medicamentos (Alta Vigilância — MAV):** segregação, alertas visuais, restrição de acesso (KCl concentrado, heparina, insulinas) e dupla checagem independente.\n4. **Cirurgia segura (Checklist OMS — 3 fases):** *Sign In* (**antes da indução anestésica**: identidade, sítio demarcado, alergias, via aérea); *Time Out* (**antes da incisão**: apresentação da equipe, confirmação verbal, antibiótico <= 60 min); e *Sign Out* (**antes de sair da sala**: procedimento registrado, **contagem de compressas, agulhas e instrumentais**, rótulo de amostras).\n5. **Higienização das mãos (5 Momentos da OMS):** antes de tocar o paciente; antes de procedimento limpo/asséptico; após risco de exposição a fluidos; após tocar o paciente; após tocar superfícies próximas.\n6. **Prevenção de quedas e LPP:** avaliação periódica de risco (Morse e Braden) e medidas preventivas sistematizadas.",
+    "key_points": [
+      "Portaria GM/MS 529/2013 (PNSP): evento adverso = incidente com dano ao paciente; near miss = interceptado antes de atingir o paciente; incidente sem dano = atingiu sem causar dano.",
+      "RDC ANVISA 36/2013 (Art. 10): notificação no Notivisa até o 15º dia útil do mês subsequente; se evoluir para óbito, notificar em até 72 horas.",
+      "Identificação do paciente exige mínimo de 2 identificadores (ex.: nome completo e data de nascimento); número do leito nunca serve como identificador.",
+      "Checklist de Cirurgia Segura da OMS tem 3 fases: antes da indução anestésica, antes da incisão cirúrgica e antes de o paciente sair da sala operatória.",
+      "Contagem de compressas, agulhas e instrumentais e rotulagem de espécimes ocorrem na 3ª fase (Sign Out, antes de sair da sala).",
+      "Medicamentos de Alta Vigilância (KCl concentrado, anticoagulantes, insulinas) exigem armazenamento segregado, alerta visual e dupla checagem independente.",
+      "Cultura justa e não punitiva incentiva notificação de incidentes para analisar falhas sistêmicas e fortalecer barreiras organizacionais."
+    ],
+    "legal_refs": [
+      "Ministério da Saúde, Portaria GM/MS nº 529, de 1º de abril de 2013 (Institui o Programa Nacional de Segurança do Paciente — PNSP).",
+      "ANVISA, Resolução RDC nº 36, de 25 de julho de 2013 (Institui ações para a segurança do paciente em serviços de saúde — NSP e Art. 10 sobre prazos no Notivisa).",
+      "Ministério da Saúde / ANVISA / Fiocruz, Protocolos Básicos de Segurança do Paciente (Portarias GM/MS nº 1.377/2013 e nº 2.095/2013).",
+      "Organização Mundial da Saúde (OMS), Segundo Desafio Global: Cirurgias Seguras Salvam Vidas e Estratégia Multimodal de Higienização das Mãos."
+    ],
+    "vunesp_traps": [
+      "Trocar os prazos do Notivisa na RDC 36/2013: óbito é em até 72 horas (não 24h nem 7 dias), e demais eventos adversos até o 15º dia útil do mês subsequente.",
+      "Confundir near miss (não atingiu o paciente) com incidente sem dano (atingiu o paciente, mas não gerou dano).",
+      "Usar número do leito ou diagnóstico como um dos dois identificadores obrigatórios do paciente.",
+      "Reduzir a gestão de eventos adversos à punição individual do profissional que errou, omitindo a investigação das falhas de processo pelo NSP."
+    ],
+    "quick_tables": [
+      {
+        "title": "Fases do Checklist de Cirurgia Segura (OMS)",
+        "headers": [
+          "Fase",
+          "Momento",
+          "Verificações essenciais"
+        ],
+        "rows": [
+          [
+            "Sign In (Entrada)",
+            "Antes da indução anestésica",
+            "Identidade, consentimento, sítio demarcado, alergias, via aérea e risco de sangramento"
+          ],
+          [
+            "Time Out (Pausa)",
+            "Antes da incisão cirúrgica",
+            "Apresentação da equipe, confirmação verbal do sítio/procedimento, antibiótico <= 60 min"
+          ],
+          [
+            "Sign Out (Saída)",
+            "Antes de o paciente sair da sala",
+            "Procedimento registrado, contagem de compressas/agulhas/instrumentais, rótulo de amostras"
+          ]
+        ]
+      },
+      {
+        "title": "Taxonomia e prazos de notificação (PNSP / RDC nº 36/2013)",
+        "headers": [
+          "Conceito / Evento",
+          "Definição ou prazo normativo"
+        ],
+        "rows": [
+          [
+            "Near miss (quase erro)",
+            "Incidente interceptado antes de atingir o paciente"
+          ],
+          [
+            "Incidente sem dano",
+            "Atingiu o paciente, porém não resultou em dano discernível"
+          ],
+          [
+            "Evento adverso",
+            "Incidente que resulta em dano ao paciente"
+          ],
+          [
+            "Notivisa — regra geral (Art. 10)",
+            "Notificação mensal até o 15º dia útil do mês subsequente"
+          ],
+          [
+            "Notivisa — óbito (Art. 10, parágrafo único)",
+            "Notificação obrigatória em até 72 horas a partir da ocorrência"
+          ]
+        ]
+      }
+    ]
+  }
+]

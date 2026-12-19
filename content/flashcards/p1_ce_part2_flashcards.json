@@ -1,0 +1,218 @@
+[
+  {
+    "id": "FC3-CE-09-01",
+    "topic_id": "CE-09",
+    "front": "Qual a proporção ideal da bolsa do manguito para aferir PA e o que ocorre com manguito estreito demais?",
+    "back": "Largura de ~40% e comprimento de 80% a 100% da circunferência do braço; manguito estreito superestima (eleva falsamente) a PA.",
+    "hint": "40% largura × 80-100% comprimento",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-09-02",
+    "topic_id": "CE-09",
+    "front": "Ao associar insulina Regular e NPH na mesma seringa, qual aspirar primeiro e como homogeneizar a NPH?",
+    "back": "Homogeneizar a NPH por rolamento suave entre as mãos (sem agitar) e aspirar primeiro a Regular (límpida) e depois a NPH (leitosa).",
+    "hint": "Límpida antes da leitosa",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-09-03",
+    "topic_id": "CE-09",
+    "front": "Como aplicar a Regra dos 15 na hipoglicemia (< 70 mg/dL) em paciente consciente e o que muda se estiver inconsciente?",
+    "back": "Consciente: ofertar 15 g de carboidrato de absorção rápida e reavaliar glicemia em 15 minutos (repetir se < 70 mg/dL). Inconsciente: nunca dar via oral (usar glicose hipertônica EV ou glucagon).",
+    "hint": "15 g → 15 min → reavaliar",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-09-04",
+    "topic_id": "CE-09",
+    "front": "Para que serve o rodízio de pontos na aplicação subcutânea de insulina e qual o espaçamento recomendado?",
+    "back": "Previne lipohipertrofia e absorção irregular da insulina; manter espaçamento de 2 a 3 cm entre os pontos de aplicação.",
+    "hint": "Evita nódulos e oscilações glicêmicas",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-10-01",
+    "topic_id": "CE-10",
+    "front": "Como calcular e fracionar a Fórmula de Parkland no grande queimado?",
+    "back": "4 mL × peso (kg) × %SCQ (2º e 3º graus) em 24h com Ringer com Lactato: 50% nas primeiras 8 horas contadas a partir do momento da queimadura e 50% nas 16 horas seguintes.",
+    "hint": "O relógio das 8h começa na hora do acidente, não na chegada",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-10-02",
+    "topic_id": "CE-10",
+    "front": "Qual método é preferível à Regra dos 9 de Wallace para estimar %SCQ em crianças e por quê?",
+    "back": "Tabela de Lund-Browder, pois ajusta os percentuais conforme a faixa etária (cabeça proporcionalmente maior e membros inferiores menores na infância).",
+    "hint": "Padrão-ouro pediátrico",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-10-03",
+    "topic_id": "CE-10",
+    "front": "Quais substâncias contraindicam formalmente lavagem gástrica e indução de vômito nas intoxicações exógenas?",
+    "back": "Substâncias cáusticas/corrosivas (risco de perfuração esofágica/gástrica) e hidrocarbonetos (risco de aspiração e pneumonite química), além de via aérea desprotegida.",
+    "hint": "Primeiro sempre ABCDE",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-10-04",
+    "topic_id": "CE-10",
+    "front": "Relacione os 4 antídotos clássicos aos agentes tóxicos: naloxona, flumazenil, atropina e N-acetilcisteína.",
+    "back": "Naloxona → opioides; Flumazenil → benzodiazepínicos (cuidado com convulsões); Atropina → organofosforados/carbamatos (síndrome colinérgica); N-acetilcisteína → paracetamol.",
+    "hint": "Intoxicação exógena exige notificação no SINAN",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-11-01",
+    "topic_id": "CE-11",
+    "front": "O que diferencia clinicamente o acidente ofídico laquético (Lachesis) do botrópico (Bothrops) e qual o soro do laquético?",
+    "back": "Ambos causam dor, edema, necrose e coagulopatia, mas o laquético associa síndrome vagal (bradicardia, hipotensão, cólicas, diarreia e sudorese); usa-se Soro Antibotrópico-Laquético (SABL).",
+    "hint": "Laquético = Botrópico + Vagal",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-11-02",
+    "topic_id": "CE-11",
+    "front": "Qual o quadro clássico do araneísmo por Loxosceles (aranha-marrom) e sua principal complicação sistêmica?",
+    "back": "Picada inicialmente pouco dolorosa que evolui em horas para placa marmórea e úlcera necrótica; na forma cutâneo-hemolítica, provoca hemólise intravascular com risco de lesão renal aguda.",
+    "hint": "Soro Antiaracnídico ou Antiloxoscélico nos casos moderados/graves",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-11-03",
+    "topic_id": "CE-11",
+    "front": "Qual o esquema vacinal pós-exposição da raiva humana (NT nº 8/2022 MS) e qual sítio muscular é contraindicado?",
+    "back": "4 doses por via IM nos dias 0, 3, 7 e 14 no deltoide (ou vasto lateral da coxa em < 2 anos); a aplicação na região glútea é contraindicada por menor imunogenicidade.",
+    "hint": "0-3-7-14; nunca no glúteo",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-11-04",
+    "topic_id": "CE-11",
+    "front": "Na profilaxia da raiva pós-exposição (NT nº 8/2022 MS), como agir diante de cão saudável observável vs acidente com morcego?",
+    "back": "Cão/gato saudável e observável: lavar com água e sabão e observar por 10 dias (sem iniciar vacina de imediato). Qualquer acidente com morcego: sempre grave → lavar + SAR/IGHAR infiltrado na lesão + 4 doses de vacina (0, 3, 7, 14).",
+    "hint": "Lavagem imediata com água e sabão em todos os casos",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-15-01",
+    "topic_id": "CE-15",
+    "front": "Como a Classificação de Spaulding (RDC nº 15/2012) define produtos críticos, semicríticos e não críticos e seu processamento mínimo?",
+    "back": "Críticos (tecido estéril/vascular): limpeza + esterilização; Semicríticos (mucosa íntegra/pele não íntegra): limpeza + mínimo desinfecção de alto nível; Não críticos (pele íntegra): limpeza + desinfecção de baixo/médio nível.",
+    "hint": "Limpeza sempre vem antes",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-15-02",
+    "topic_id": "CE-15",
+    "front": "Qual a classe, a finalidade e a obrigatoriedade do Teste de Bowie-Dick na RDC ANVISA nº 15/2012?",
+    "back": "Indicador químico Classe 2 que avalia o sistema de remoção de ar (bomba de vácuo) em autoclaves pré-vácuo; obrigatório diariamente no 1º ciclo do dia, sem carga (Art. 93).",
+    "hint": "Testa vácuo, não comprova esterilidade",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-15-03",
+    "topic_id": "CE-15",
+    "front": "Qual microrganismo compõe o indicador biológico da autoclave a vapor e qual a regra para produtos implantáveis (RDC nº 15/2012)?",
+    "back": "Esporos de Geobacillus stearothermophilus; monitoramento diário na rotina (Art. 99) e em toda carga com implantáveis, sendo proibida a liberação antes da leitura negativa (Art. 98).",
+    "hint": "Implantável só sai com IB negativo",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-15-04",
+    "topic_id": "CE-15",
+    "front": "Qual a diferença entre indicador químico Classe 1 e integradores Classes 5 e 6 na rotina do CME (RDC nº 15/2012)?",
+    "back": "Classe 1 (fita externa) apenas diferencia pacotes expostos dos não expostos; integradores Classe 5 ou 6 são obrigatórios em pacote-desafio para monitorar cada carga (Art. 96). Estufas são proibidas (Art. 92).",
+    "hint": "Classe 1 = processo externo; Classes 5/6 = carga",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-18-01",
+    "topic_id": "CE-18",
+    "front": "Quais são as 5 penalidades da Resolução COFEN nº 564/2017 (Arts. 108-109) e qual é exclusiva do COFEN?",
+    "back": "Advertência verbal (com 2 testemunhas), multa (1 a 10 anuidades), censura e suspensão (até 90 dias) — aplicadas pelo COREN; cassação (até 30 anos) — competência exclusiva do COFEN.",
+    "hint": "Suspensão <= 90 dias (COREN); Cassação <= 30 anos (COFEN)",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-18-02",
+    "topic_id": "CE-18",
+    "front": "Como o Art. 111 (§§ 1º a 4º) da Resolução COFEN nº 564/2017 classifica infrações leves, moderadas, graves e gravíssimas quanto ao dano à pessoa?",
+    "back": "Art. 111 (§§ 1º a 4º): Leve (§1º): ofende integridade sem causar debilidade; Moderada (§2º): debilidade temporária; Grave (§3º): perigo de morte, debilidade permanente ou dano moral irremediável; Gravíssima (§4º): provoca a morte, debilidade permanente ou dano moral irremediável.",
+    "hint": "Sem debilidade → temporária → perigo de morte → morte",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-18-03",
+    "topic_id": "CE-18",
+    "front": "Na Lei nº 7.498/1986 (Art. 11), a prescrição de medicamentos em programas de saúde pública é atividade privativa ou como integrante da equipe de saúde?",
+    "back": "É atribuição como integrante da equipe de saúde (Art. 11, II, desde que em programas de saúde pública e rotina institucional aprovada). Privativas (Art. 11, I) incluem consulta e prescrição da assistência de enfermagem.",
+    "hint": "Pegadinha clássica da VUNESP no Art. 11",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-18-04",
+    "topic_id": "CE-18",
+    "front": "Segundo a Lei nº 5.905/1973, quais as competências distintivas do COFEN (Art. 8º) e dos CORENs (Art. 15)?",
+    "back": "COFEN: órgão normativo superior, aprova regimentos, elabora/altera o Código de Ética e julga recursos. COREN: concede/cancela inscrições, expede carteira com fé pública nacional e fiscaliza o exercício profissional.",
+    "hint": "COFEN normatiza/julga recursos; COREN inscreve/fiscaliza",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-19-01",
+    "topic_id": "CE-19",
+    "front": "Quais os prazos de notificação de eventos adversos no Notivisa previstos no Art. 10 da RDC ANVISA nº 36/2013?",
+    "back": "Mensalmente, até o 15º dia útil do mês subsequente para eventos adversos em geral; em até 72 horas a partir da ocorrência quando evoluírem para óbito.",
+    "hint": "15º dia útil (regra geral) vs 72 horas (óbito)",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-19-02",
+    "topic_id": "CE-19",
+    "front": "Quais são as 3 fases do Checklist de Cirurgia Segura da OMS e quando ocorre a contagem de compressas e instrumentais?",
+    "back": "1) Antes da indução anestésica (Sign In); 2) Antes da incisão cirúrgica (Time Out); 3) Antes de o paciente sair da sala (Sign Out) — fase em que se conferem compressas, agulhas, instrumentais e rótulos de amostras.",
+    "hint": "Indução → Incisão → Saída da sala",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-19-03",
+    "topic_id": "CE-19",
+    "front": "Qual a diferença entre near miss (quase erro), incidente sem dano e evento adverso na Portaria GM/MS nº 529/2013?",
+    "back": "Near miss: interceptado antes de atingir o paciente; Incidente sem dano: atingiu o paciente sem gerar dano discernível; Evento adverso: incidente que resulta em dano ao paciente.",
+    "hint": "Interceptado → atingiu sem dano → causou dano",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-CE-19-04",
+    "topic_id": "CE-19",
+    "front": "Quais barreiras de segurança são prioritárias para Medicamentos de Alta Vigilância (MAV) e identificação do paciente?",
+    "back": "MAV (KCl concentrado, heparina, insulina): acesso restrito, armazenamento segregado com alerta visual e dupla checagem independente. Identificação: mínimo de 2 identificadores (nunca o número do leito).",
+    "hint": "Barreiras sistêmicas + cultura justa não punitiva",
+    "order_index": 4,
+    "active": true
+  }
+]

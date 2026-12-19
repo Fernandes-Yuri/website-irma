@@ -101,7 +101,7 @@ def validate(root=ROOT):
                 else:
                     data.append(item)
                 if kind == "questions":
-                    exam = re.fullmatch(r"simulado_fechado_([12])", path.stem)
+                    exam = re.fullmatch(r"simulado_fechado_([123])", path.stem)
                     if exam:
                         disc = "LP" if number <= 15 else "PS" if number <= 25 else "CE"
                         if (len(batch) != 50 or item.get("discipline") != disc

@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "PS-301",
+    "discipline": "PS",
+    "topic_id": "PS-03",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao elaborar o plano anual de saúde, uma Secretaria Municipal utiliza taxas de incidência de dengue e de internações por condições sensíveis à atenção primária para definir onde implantar novas equipes e alocar recursos financeiros. Segundo o art. 7º da Lei nº 8.080/1990, essa conduta concretiza expressamente o princípio ou diretriz da",
+    "options": [
+      "preservação da autonomia das pessoas na defesa de sua integridade física e moral.",
+      "organização dos serviços públicos de modo a evitar duplicidade de meios para fins idênticos.",
+      "utilização da epidemiologia para o estabelecimento de prioridades, a alocação de recursos e a orientação programática.",
+      "conjugação dos recursos financeiros, tecnológicos, materiais e humanos das três esferas de governo.",
+      "divulgação de informações quanto ao potencial dos serviços de saúde e sua utilização pelo usuário."
+    ],
+    "correct_index": 2,
+    "explanation": "O art. 7º, inciso VII, da Lei nº 8.080/1990 prevê expressamente a utilização da epidemiologia para o estabelecimento de prioridades, a alocação de recursos e a orientação programática. As demais alternativas citam outros incisos do art. 7º sem correspondência com o uso de indicadores epidemiológicos para planejar alocação.",
+    "legal_ref": "Lei nº 8.080/1990, art. 7º, inciso VII.",
+    "active": true
+  },
+  {
+    "id": "PS-302",
+    "discipline": "PS",
+    "topic_id": "PS-03",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "De acordo com a repartição de competências estabelecida nos arts. 16 a 18 da Lei nº 8.080/1990, assinale a alternativa que relaciona corretamente a esfera de direção do SUS à sua atribuição legal.",
+    "options": [
+      "À direção estadual compete prestar apoio técnico e financeiro aos Municípios e executar supletivamente ações e serviços de saúde.",
+      "À direção nacional compete gerir e executar diretamente todas as unidades básicas de saúde instaladas nos Municípios.",
+      "À direção municipal compete definir e coordenar nacionalmente o Sistema Nacional de Sangue e a rede de alta complexidade do País.",
+      "À direção estadual compete substituir permanentemente o Município na celebração de contratos com prestadores locais de atenção básica.",
+      "À direção municipal compete executar exclusivamente ações de atenção primária, sendo vedada sua atuação em vigilância sanitária."
+    ],
+    "correct_index": 0,
+    "explanation": "Nos termos do art. 17, inciso III, da Lei nº 8.080/1990, cabe à direção estadual prestar apoio técnico e financeiro aos Municípios e executar supletivamente ações e serviços de saúde. A gestão e execução direta dos serviços públicos locais, inclusive vigilância sanitária e epidemiológica, compete ao Município (art. 18), enquanto a coordenação nacional de sistemas como o de sangue cabe à União (art. 16).",
+    "legal_ref": "Lei nº 8.080/1990, arts. 16, 17 (inciso III) e 18.",
+    "active": true
+  },
+  {
+    "id": "PS-303",
+    "discipline": "PS",
+    "topic_id": "PS-03",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um município constata que sua rede pública própria não possui capacidade instalada suficiente para realizar exames de imagem demandados pela população. Com base nos arts. 24 a 26 da Lei nº 8.080/1990 e no art. 199 da Constituição Federal, a contratação da iniciativa privada pelo SUS",
+    "options": [
+      "possui caráter substitutivo da rede pública e dispensa observância das normas de direito público.",
+      "deve conceder prioridade às clínicas privadas com fins lucrativos que apresentem maior faturamento.",
+      "autoriza a destinação de recursos públicos para auxílios ou subvenções a instituições privadas com fins lucrativos.",
+      "permite que o proprietário da clínica contratada acumule cargo de chefia na Secretaria Municipal de Saúde.",
+      "tem caráter complementar, formaliza-se por contrato ou convênio e dá preferência às entidades filantrópicas e sem fins lucrativos."
+    ],
+    "correct_index": 4,
+    "explanation": "Os arts. 24 e 25 da Lei nº 8.080/1990 estabelecem que a participação privada ocorre em caráter complementar quando as disponibilidades do SUS forem insuficientes, mediante contrato ou convênio sob normas de direito público, com preferência às entidades filantrópicas e sem fins lucrativos. É vedada a subvenção a instituições com fins lucrativos (CF, art. 199, § 2º) e o exercício de cargo de chefia ou função de confiança no SUS por dirigentes de serviços contratados (Lei 8.080/1990, art. 26, § 4º).",
+    "legal_ref": "Lei nº 8.080/1990, arts. 24, 25 e 26, § 4º; CF/1988, art. 199, §§ 1º e 2º.",
+    "active": true
+  },
+  {
+    "id": "PS-304",
+    "discipline": "PS",
+    "topic_id": "PS-03",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em relação às instâncias colegiadas de participação da comunidade previstas na Lei nº 8.142/1990, assinale a afirmação correta.",
+    "options": [
+      "A Conferência de Saúde possui caráter permanente e deliberativo, devendo aprovar mensalmente os balancetes do Fundo de Saúde.",
+      "A Conferência de Saúde reúne-se a cada quatro anos para avaliar a situação de saúde e propor diretrizes, podendo ser convocada extraordinariamente por ela mesma ou pelo Conselho de Saúde.",
+      "O Conselho de Saúde tem composição dividida igualmente em um terço de usuários, um terço de gestores e um terço de trabalhadores.",
+      "As decisões do Conselho de Saúde produzem efeitos imediatos sem necessidade de homologação pelo chefe do Poder Executivo local.",
+      "O Conselho de Saúde restringe sua atuação a temas assistenciais, sendo vedado o controle sobre aspectos econômicos e financeiros."
+    ],
+    "correct_index": 1,
+    "explanation": "Segundo o art. 1º, § 1º, da Lei nº 8.142/1990, a Conferência de Saúde reúne-se a cada quatro anos para avaliar a situação de saúde e propor diretrizes, convocada pelo Poder Executivo ou, extraordinariamente, por ela mesma ou pelo Conselho de Saúde. O Conselho é permanente e deliberativo, atua inclusive nos aspectos econômicos e financeiros, tem decisões homologadas pelo chefe do Executivo e possui composição paritária de 50% usuários, 25% trabalhadores e 25% gestores/prestadores.",
+    "legal_ref": "Lei nº 8.142/1990, art. 1º, §§ 1º, 2º e 4º; Resolução CNS nº 453/2012.",
+    "active": true
+  },
+  {
+    "id": "PS-305",
+    "discipline": "PS",
+    "topic_id": "PS-03",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Conforme o art. 4º da Lei nº 8.142/1990, para receber de forma regular e automática os recursos transferidos fundo a fundo, o Município deve atender a requisitos específicos. Assinale a alternativa que apresenta corretamente requisitos exigidos por esse dispositivo e a consequência de seu descumprimento.",
+    "options": [
+      "Fundo de Saúde, Conselho de Saúde consultivo e Plano Diretor Urbano; em caso de descumprimento, os recursos são cancelados definitivamente.",
+      "Apenas Fundo de Saúde e aprovação da Câmara Municipal; em caso de descumprimento, os valores retornam ao Tesouro Nacional sem aplicação na área.",
+      "Conselho de Saúde sem paridade, hospital próprio e Plano de Saúde; em caso de descumprimento, o Ministério Público passa a gerir o fundo.",
+      "Fundo de Saúde, Conselho de Saúde com composição paritária, Plano de Saúde, relatórios de gestão, contrapartida orçamentária e comissão de elaboração do PCCS; se descumpridos pelo Município, os recursos são administrados pelo Estado.",
+      "Relatório quadrienal da Conferência, auditoria privada e convênio filantrópico; em caso de descumprimento, a União transfere os recursos diretamente às clínicas privadas."
+    ],
+    "correct_index": 3,
+    "explanation": "O art. 4º da Lei nº 8.142/1990 exige: I) Fundo de Saúde; II) Conselho de Saúde paritário; III) Plano de Saúde; IV) relatórios de gestão; V) contrapartida de recursos no orçamento; e VI) comissão de elaboração do PCCS. Pelo parágrafo único, o não atendimento pelo Município implica que os recursos concernentes sejam administrados pelo Estado (e, se descumprido por Estado ou DF, pela União).",
+    "legal_ref": "Lei nº 8.142/1990, art. 4º, incisos I a VI e parágrafo único.",
+    "active": true
+  },
+  {
+    "id": "PS-306",
+    "discipline": "PS",
+    "topic_id": "PS-04",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Pelo Decreto nº 7.508/2011, uma Região de Saúde é instituída pelo Estado em articulação com os Municípios limítrofes e precisa ofertar um conjunto mínimo de ações e serviços para ser constituída. Qual grupo apresenta integralmente os cinco requisitos mínimos do art. 5º?",
+    "options": [
+      "Atenção primária; urgência e emergência; atenção psicossocial; serviços especiais de acesso aberto; e assistência farmacêutica hospitalar.",
+      "Atenção primária; atenção hospitalar de alta complexidade; vigilância sanitária; telemedicina; e atenção domiciliar.",
+      "Urgência e emergência; atenção psicossocial; serviços especiais de acesso aberto; vigilância em saúde; e auditoria clínica.",
+      "Atenção primária; atenção ambulatorial especializada; vigilância epidemiológica; saúde suplementar; e atenção odontológica.",
+      "Atenção primária; urgência e emergência; atenção psicossocial; atenção ambulatorial especializada e hospitalar; e vigilância em saúde."
+    ],
+    "correct_index": 4,
+    "explanation": "O art. 5º do Decreto nº 7.508/2011 fixa exatamente cinco ações e serviços mínimos para instituir uma Região de Saúde: I) atenção primária; II) urgência e emergência; III) atenção psicossocial; IV) atenção ambulatorial especializada e hospitalar; e V) vigilância em saúde. Serviços especiais de acesso aberto integram o rol de Portas de Entrada (art. 9º), não o do art. 5º.",
+    "legal_ref": "Decreto nº 7.508/2011, arts. 4º e 5º.",
+    "active": true
+  },
+  {
+    "id": "PS-307",
+    "discipline": "PS",
+    "topic_id": "PS-04",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um usuário procura diretamente um ambulatório de especialidades para consulta eletiva em ortopedia sem passar por avaliação prévia. À luz dos arts. 8º a 11 do Decreto nº 7.508/2011, sobre o acesso às ações e serviços do SUS, é correto afirmar que",
+    "options": [
+      "os serviços ambulatoriais especializados e hospitalares constituem Portas de Entrada preferenciais para casos eletivos.",
+      "os serviços ambulatoriais especializados e hospitalares são referenciados pelas Portas de Entrada, sendo o acesso ordenado pela atenção primária com base na gravidade do risco e no critério cronológico.",
+      "a vigilância em saúde atua como Porta de Entrada responsável por emitir encaminhamentos para consultas especializadas.",
+      "o acesso na rede regionalizada obedece exclusivamente à ordem cronológica de chegada, vedada a priorização por risco clínico.",
+      "as populações indígenas submetem-se obrigatoriamente às mesmas regras de acesso sem qualquer adaptação específica."
+    ],
+    "correct_index": 1,
+    "explanation": "Pelo art. 10 do Decreto nº 7.508/2011, serviços hospitalares e ambulatoriais especializados são referenciados pelas Portas de Entrada (art. 9º: atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto). Pelo art. 11, o acesso é ordenado pela atenção primária e fundado na gravidade do risco individual e coletivo e no critério cronológico, com regramento diferenciado à população indígena (parágrafo único).",
+    "legal_ref": "Decreto nº 7.508/2011, arts. 8º a 11.",
+    "active": true
+  },
+  {
+    "id": "PS-308",
+    "discipline": "PS",
+    "topic_id": "PS-04",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Quanto ao planejamento da saúde e ao Mapa da Saúde disciplinados no Decreto nº 7.508/2011, assinale a alternativa correta.",
+    "options": [
+      "O planejamento da saúde é descendente, partindo do Ministério da Saúde para os Municípios, e obrigatório tanto para o setor público quanto para a iniciativa privada.",
+      "O Mapa da Saúde registra exclusivamente a capacidade instalada de unidades públicas municipais, desconsiderando a rede privada.",
+      "O planejamento é facultativo para os Municípios pequenos e dispensa a oitiva dos respectivos Conselhos de Saúde.",
+      "O planejamento é ascendente e integrado, obrigatório para os entes públicos e indutor de políticas para a iniciativa privada, orientado pelo Mapa da Saúde, que inclui serviços públicos e privados.",
+      "O Mapa da Saúde substitui o Plano de Saúde na definição de metas anuais e na aprovação orçamentária do ente federativo."
+    ],
+    "correct_index": 3,
+    "explanation": "O art. 15 do Decreto nº 7.508/2011 determina que o planejamento é obrigatório para os entes públicos, indutor de políticas para a iniciativa privada, ascendente e integrado do nível local ao federal, ouvidos os Conselhos de Saúde. Pelo art. 2º, V, e art. 17, o Mapa da Saúde descreve recursos humanos, ações e serviços ofertados pelo SUS e pela iniciativa privada.",
+    "legal_ref": "Decreto nº 7.508/2011, arts. 2º (inciso V), 15 e 17.",
+    "active": true
+  },
+  {
+    "id": "PS-309",
+    "discipline": "PS",
+    "topic_id": "PS-04",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Sobre a Relação Nacional de Ações e Serviços de Saúde (RENASES) e a Relação Nacional de Medicamentos Essenciais (RENAME) no Decreto nº 7.508/2011, assinale a alternativa correta.",
+    "options": [
+      "Tanto a RENASES quanto a RENAME devem ser atualizadas pelo Ministério da Saúde a cada dois anos, admitindo-se relações específicas e complementares por Estados, Distrito Federal e Municípios.",
+      "A RENASES reúne apenas medicamentos estratégicos de alto custo, enquanto a RENAME lista procedimentos cirúrgicos e ambulatoriais.",
+      "A RENAME tem caráter taxativo e nacional único, sendo vedado aos Municípios adotar relações complementares de medicamentos.",
+      "A atualização da RENAME ocorre a cada quatro anos durante a Conferência Nacional de Saúde, acompanhada do Mapa da Saúde.",
+      "Para acesso à assistência farmacêutica pelo SUS, basta apresentar receita emitida por qualquer serviço particular, ainda que o usuário não seja assistido pelo SUS."
+    ],
+    "correct_index": 0,
+    "explanation": "Conforme os arts. 21 a 27 do Decreto nº 7.508/2011, a RENASES compreende todas as ações e serviços do SUS e a RENAME seleciona e padroniza os medicamentos essenciais (acompanhada do Formulário Terapêutico Nacional); ambas são consolidadas e atualizadas pelo Ministério da Saúde a cada 2 anos, podendo Estados, DF e Municípios adotar relações específicas e complementares. O art. 28 exige que o usuário seja assistido pelo SUS e a prescrição seja emitida por profissional no exercício regular no SUS.",
+    "legal_ref": "Decreto nº 7.508/2011, arts. 21 a 28.",
+    "active": true
+  },
+  {
+    "id": "PS-310",
+    "discipline": "PS",
+    "topic_id": "PS-04",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "No âmbito da articulação interfederativa prevista no Decreto nº 7.508/2011, os gestores de uma Região de Saúde desejam pactuar fluxos de referência e formalizar metas, recursos e responsabilidades entre os entes federativos. Sobre as Comissões Intergestores e o Contrato Organizativo da Ação Pública da Saúde (COAP), é correto afirmar que",
+    "options": [
+      "a Comissão Intergestores Regional (CIR) vincula-se administrativamente ao Ministério da Saúde e possui 50% de assentos reservados aos usuários.",
+      "a Comissão Intergestores Tripartite (CIT) atua em âmbito estadual e substitui o Conselho Estadual de Saúde na fiscalização financeira.",
+      "as Comissões Intergestores (CIT, CIB e CIR) são instâncias de pactuação consensual entre gestores, vinculando-se a CIR à Secretaria Estadual de Saúde, e o cumprimento do COAP é fiscalizado pelo Sistema Nacional de Auditoria.",
+      "o COAP é um contrato administrativo de terceirização firmado exclusivamente entre o Município e hospitais privados sem participação estadual ou federal.",
+      "a Comissão Intergestores Bipartite (CIB) reúne apenas a União e os Municípios, ficando o Estado excluído de sua composição."
+    ],
+    "correct_index": 2,
+    "explanation": "Nos arts. 30 a 32 do Decreto nº 7.508/2011, CIT (União/MS), CIB (Estado/SES) e CIR (Regional, vinculada à SES para efeitos administrativos e operacionais) são espaços de pactuação consensual entre gestores — sem participação de usuários. O COAP (arts. 33 a 41) é acordo de colaboração entre entes federativos na Região de Saúde, controlado e fiscalizado pelo Sistema Nacional de Auditoria (SNA).",
+    "legal_ref": "Decreto nº 7.508/2011, arts. 30 a 41.",
+    "active": true
+  },
+  {
+    "id": "PS-311",
+    "discipline": "PS",
+    "topic_id": "PS-05",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A Política Nacional de Atenção Básica (Portaria GM/MS nº 2.436/2017, consolidada no Anexo XXII da PRC nº 2/2017) distingue expressamente os princípios do SUS operacionalizados na Atenção Básica de suas diretrizes organizativas. Assinale a alternativa que apresenta exclusivamente os três princípios listados na norma.",
+    "options": [
+      "Territorialização, resolutividade e população adscrita.",
+      "Universalidade, equidade e integralidade.",
+      "Longitudinalidade, coordenação do cuidado e ordenação da rede.",
+      "Universalidade, cuidado centrado na pessoa e participação da comunidade.",
+      "Equidade, regionalização e hierarquização."
+    ],
+    "correct_index": 1,
+    "explanation": "O art. 3º da PNAB 2017 estabelece exatamente três princípios (universalidade, equidade e integralidade) e nove diretrizes (regionalização e hierarquização; territorialização; população adscrita; cuidado centrado na pessoa; resolutividade; longitudinalidade do cuidado; coordenação do cuidado; ordenação da rede; e participação da comunidade).",
+    "legal_ref": "Portaria GM/MS nº 2.436/2017 (Anexo XXII da PRC GM/MS nº 2/2017), art. 3º.",
+    "active": true
+  },
+  {
+    "id": "PS-312",
+    "discipline": "PS",
+    "topic_id": "PS-05",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma equipe de Saúde da Família que atende uma comunidade com expressiva população imigrante adapta materiais educativos ao idioma local, escuta práticas tradicionais de cuidado e negocia o plano terapêutico respeitando valores religiosos e costumes alimentares das famílias. Segundo a classificação dos atributos da Atenção Primária à Saúde de Barbara Starfield adotada pelo Ministério da Saúde, essa prática expressa prioritariamente o atributo",
+    "options": [
+      "essencial da longitudinalidade.",
+      "essencial da coordenação do cuidado.",
+      "essencial do acesso de primeiro contato.",
+      "derivado da competência cultural.",
+      "essencial da orientação comunitária."
+    ],
+    "correct_index": 3,
+    "explanation": "A competência cultural é um dos três atributos derivados da APS (junto com orientação familiar e orientação comunitária) e refere-se à capacidade da equipe de reconhecer e respeitar especificidades culturais, linguísticas e de valores da população para facilitar o cuidado. Os quatro atributos essenciais são acesso de primeiro contato, longitudinalidade, integralidade e coordenação do cuidado.",
+    "legal_ref": "Starfield, B. Atenção Primária (UNESCO/MS, 2002); PNAB (Anexo XXII da PRC GM/MS nº 2/2017).",
+    "active": true
+  },
+  {
+    "id": "PS-313",
+    "discipline": "PS",
+    "topic_id": "PS-05",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em relação à composição mínima das equipes e aos parâmetros populacionais da Atenção Básica previstos na PNAB (Portaria GM/MS nº 2.436/2017) e atualizações posteriores (Portaria GM/MS nº 2.539/2019), assinale a alternativa correta.",
+    "options": [
+      "A Equipe de Saúde da Família (eSF) é composta minimamente por médico, enfermeiro, auxiliar e/ou técnico de enfermagem e Agente Comunitário de Saúde (ACS), com população adscrita recomendada de 2.000 a 3.500 pessoas por equipe.",
+      "A eSF tem população adscrita obrigatória entre 5.000 e 8.000 pessoas, dispensando a presença do enfermeiro na equipe mínima.",
+      "Em áreas de grande dispersão territorial e vulnerabilidade social, cada ACS deve cobrir no mínimo 1.500 pessoas.",
+      "A Equipe de Atenção Primária (eAP) exige obrigatoriamente cirurgião-dentista, psicólogo e quatro ACS em jornada de 40 horas semanais.",
+      "A PNAB determina que a Estratégia Saúde da Família seja substituída gradualmente por policlínicas especializadas sem adscrição de território."
+    ],
+    "correct_index": 0,
+    "explanation": "A PNAB 2017 mantém a ESF como estratégia prioritária, define a composição mínima da eSF com médico, enfermeiro, auxiliar/técnico de enfermagem e ACS (40h semanais), recomenda população adscrita de 2.000 a 3.500 pessoas por equipe e fixa teto máximo de 750 pessoas por ACS em áreas de risco/vulnerabilidade. A eAP (Portaria 2.539/2019) compõe-se minimamente de médico e enfermeiro (20h ou 30h).",
+    "legal_ref": "Portaria GM/MS nº 2.436/2017 (Anexo XXII da PRC nº 2/2017), item 3; Portaria GM/MS nº 2.539/2019.",
+    "active": true
+  },
+  {
+    "id": "PS-314",
+    "discipline": "PS",
+    "topic_id": "PS-05",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Durante reunião de equipe em uma Unidade Básica de Saúde, discute-se o escopo de atuação da enfermeira segundo o item 4.2.1 da PNAB (Portaria GM/MS nº 2.436/2017). Assinale a alternativa que descreve corretamente atribuições específicas do enfermeiro na Atenção Básica.",
+    "options": [
+      "Realizar apenas triagem administrativa e curativos simples, sendo vedada a solicitação de exames laboratoriais mesmo quando previstos em protocolo municipal.",
+      "Prescrever livremente qualquer medicamento de controle especial, independentemente de protocolos, diretrizes clínicas ou normativas técnicas vigentes.",
+      "Realizar consulta de enfermagem, procedimentos, solicitar exames complementares e prescrever medicações conforme protocolos e normativas técnicas, além de planejar, gerenciar, avaliar e supervisionar as ações dos técnicos/auxiliares de enfermagem e dos ACS.",
+      "Delegar integralmente a supervisão clínica dos técnicos de enfermagem ao Agente Comunitário de Saúde nos dias de maior demanda.",
+      "Limitar suas atividades ao consultório interno da UBS, ficando impedido de realizar atendimentos domiciliares ou ações coletivas no território."
+    ],
+    "correct_index": 2,
+    "explanation": "O item 4.2.1 da PNAB 2017 prevê que o enfermeiro atua na UBS, no domicílio e nos demais espaços comunitários, realizando consulta de enfermagem, procedimentos, solicitação de exames complementares e prescrição de medicações conforme protocolos e diretrizes estabelecidos pelos gestores, além de planejar, gerenciar, avaliar e supervisionar as ações de técnicos/auxiliares de enfermagem e ACS.",
+    "legal_ref": "Portaria GM/MS nº 2.436/2017 (Anexo XXII da PRC nº 2/2017), item 4.2.1; Lei nº 7.498/1986, art. 11.",
+    "active": true
+  },
+  {
+    "id": "PS-315",
+    "discipline": "PS",
+    "topic_id": "PS-05",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma UBS distribuía dez senhas diárias às 7 horas para demanda espontânea e dispensava os demais moradores sem ouvir suas queixas, orientando-os a retornar no dia seguinte. À luz das diretrizes da PNAB sobre território e acolhimento, essa rotina deve ser reformulada porque",
+    "options": [
+      "a UBS deve atender exclusivamente consultas agendadas, encaminhando toda demanda espontânea diretamente ao pronto-socorro hospitalar.",
+      "o acolhimento consiste em atividade burocrática restrita ao recepcionista, que deve priorizar os usuários rigorosamente por ordem de chegada.",
+      "o território adscrito representa apenas um limite cartográfico fixo que dispensa análise de vulnerabilidades sociais no acesso.",
+      "as senhas devem ser mantidas, porém distribuídas exclusivamente pelo enfermeiro ao final da tarde.",
+      "o acolhimento é uma prática de escuta qualificada com avaliação de risco e vulnerabilidade conduzida por toda a equipe para garantir acesso resolutivo à demanda espontânea e programada."
+    ],
+    "correct_index": 4,
+    "explanation": "Na PNAB e nos Cadernos de Atenção Básica sobre Acolhimento à Demanda Espontânea, o acolhimento não é distribuição excludente de senhas nem tarefa exclusiva da recepção: é diretriz ético-política e tecnológica de escuta qualificada, com classificação de risco e vulnerabilidade e responsabilização de toda a equipe no território vivo.",
+    "legal_ref": "Portaria GM/MS nº 2.436/2017 (Anexo XXII da PRC nº 2/2017); MS, Cadernos de Atenção Básica nº 28 (Acolhimento à Demanda Espontânea).",
+    "active": true
+  },
+  {
+    "id": "PS-316",
+    "discipline": "PS",
+    "topic_id": "PS-06",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "De acordo com o Anexo I da Portaria de Consolidação GM/MS nº 3/2017, as Redes de Atenção à Saúde (RAS) propõem superar o modelo assistencial fragmentado e piramidal. Nessa concepção contemporânea, a relação entre os pontos de atenção caracteriza-se por ser",
+    "options": [
+      "hierárquica verticalizada, na qual os hospitais terciários exercem comando administrativo sobre as UBS.",
+      "fragmentada e episódica, com atuação isolada de cada serviço para responder apenas a eventos agudos.",
+      "exclusivamente centrada na atenção ambulatorial especializada, deixando a atenção primária como nível subordinado.",
+      "poliárquica e horizontal, com diferentes densidades tecnológicas articuladas entre si e a Atenção Primária à Saúde atuando como centro de comunicação e coordenadora do cuidado.",
+      "competitiva entre os níveis assistenciais, dispensando mecanismos de integração logística ou de governança."
+    ],
+    "correct_index": 3,
+    "explanation": "O Anexo I da Portaria de Consolidação GM/MS nº 3/2017 (oriundo da Portaria nº 4.279/2010) define a RAS como sistema poliárquico de relações horizontais entre pontos de diferentes densidades tecnológicas, sem subordinação verticalizada, no qual a APS desempenha o papel de centro de comunicação e coordenação do cuidado.",
+    "legal_ref": "Portaria de Consolidação GM/MS nº 3/2017, Anexo I.",
+    "active": true
+  },
+  {
+    "id": "PS-317",
+    "discipline": "PS",
+    "topic_id": "PS-06",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Conforme as diretrizes para organização das Redes de Atenção à Saúde (Anexo I da Portaria de Consolidação GM/MS nº 3/2017), toda RAS estrutura-se a partir de três elementos constitutivos fundamentais. Assinale a alternativa que os indica corretamente.",
+    "options": [
+      "Unidade hospitalar, central de ambulâncias e fundo financeiro estadual.",
+      "Atenção secundária, vigilância sanitária e iniciativa privada complementar.",
+      "População (em região definida), estrutura operacional e modelos de atenção à saúde.",
+      "Conferência de saúde, conselho municipal e contrato de terceirização.",
+      "Prontuário de papel, triagem por senha e financiamento por produção de procedimentos."
+    ],
+    "correct_index": 2,
+    "explanation": "Baseado no referencial de Eugênio Vilaça Mendes incorporado ao Anexo I da PRC GM/MS nº 3/2017, os três elementos constitutivos das RAS são: 1) População (cadastrada e estratificada por risco em uma região de saúde); 2) Estrutura operacional (composta por cinco componentes); e 3) Modelos de atenção à saúde (para condições agudas e crônicas).",
+    "legal_ref": "Portaria de Consolidação GM/MS nº 3/2017, Anexo I.",
+    "active": true
+  },
+  {
+    "id": "PS-318",
+    "discipline": "PS",
+    "topic_id": "PS-06",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A estrutura operacional das Redes de Atenção à Saúde contempla cinco componentes, entre os quais os sistemas de apoio e os sistemas logísticos. Segundo o Anexo I da Portaria de Consolidação GM/MS nº 3/2017, assinale a alternativa que apresenta apenas exemplos de sistemas logísticos.",
+    "options": [
+      "Assistência farmacêutica, laboratório de análises clínicas e serviço de diagnóstico por imagem.",
+      "Cartão de identificação dos usuários do SUS, prontuário clínico eletrônico, sistemas de acesso regulado e sistemas de transporte em saúde.",
+      "Unidade Básica de Saúde, Centro de Atenção Psicossocial e hospital geral de referência.",
+      "Comissão Intergestores Regional, Plano Municipal de Saúde e Conselho Municipal de Saúde.",
+      "Apoio diagnóstico e terapêutico, telemedicina diagnóstica e vigilância sanitária de produtos."
+    ],
+    "correct_index": 1,
+    "explanation": "Na estrutura operacional das RAS, os sistemas logísticos ancorados em tecnologia da informação garantem organização racional dos fluxos e contrafluxos de pessoas, produtos e informações: cartão de identificação do usuário, prontuário clínico eletrônico, sistemas de acesso regulado e sistemas de transporte em saúde. Já SADT (exames), assistência farmacêutica e sistemas de informação integram os sistemas de apoio; CIT/CIB/CIR integram o sistema de governança.",
+    "legal_ref": "Portaria de Consolidação GM/MS nº 3/2017, Anexo I.",
+    "active": true
+  },
+  {
+    "id": "PS-319",
+    "discipline": "PS",
+    "topic_id": "PS-06",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Sobre a Rede de Atenção às Urgências e Emergências (RUE), consolidada no Anexo III da Portaria de Consolidação GM/MS nº 3/2017, assinale a alternativa correta quanto aos seus componentes.",
+    "options": [
+      "A RUE restringe-se exclusivamente ao SAMU 192 e aos prontos-socorros hospitalares terciários.",
+      "A Atenção Básica não compõe a RUE, devendo encaminhar casos agudos sem realizar acolhimento nem primeiros cuidados.",
+      "A Atenção Domiciliar (Programa Melhor em Casa) foi excluída dos componentes da RUE por atuar apenas em ações preventivas.",
+      "As Unidades de Pronto Atendimento (UPA 24h) substituem integralmente a necessidade de retaguarda hospitalar na Região de Saúde.",
+      "A RUE integra promoção, prevenção e vigilância à saúde, Atenção Básica, SAMU 192, Sala de Estabilização, Força Nacional de Saúde do SUS, UPA 24h, componente hospitalar e Atenção Domiciliar."
+    ],
+    "correct_index": 4,
+    "explanation": "O Anexo III da PRC GM/MS nº 3/2017 elenca como componentes da RUE: promoção, prevenção e vigilância à saúde; Atenção Básica em Saúde; SAMU 192 e suas Centrais de Regulação Médica; Sala de Estabilização; Força Nacional de Saúde do SUS; UPA 24h e conjunto de serviços de urgência 24h; Hospitalar; e Atenção Domiciliar.",
+    "legal_ref": "Portaria de Consolidação GM/MS nº 3/2017, Anexo III (RUE).",
+    "active": true
+  },
+  {
+    "id": "PS-320",
+    "discipline": "PS",
+    "topic_id": "PS-06",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "No conjunto das redes temáticas consolidadas na Portaria de Consolidação GM/MS nº 3/2017 e suas atualizações normativas recentes, a rede originalmente estruturada como Rede Cegonha e reestruturada em 2024 como Rede Alyne (Portaria GM/MS nº 5.350/2024) tem como finalidade central",
+    "options": [
+      "organizar o cuidado integral materno-infantil — do pré-natal ao parto, nascimento, puerpério e atenção à criança — com forte foco na redução da mortalidade materna e das desigualdades étnico-raciais.",
+      "centralizar o cuidado em saúde mental em hospitais psiquiátricos especializados de longa permanência.",
+      "ofertar exclusivamente serviços de reabilitação física e fornecimento de órteses e próteses em Centros Especializados em Reabilitação.",
+      "substituir a Atenção Primária no acompanhamento longitudinal de hipertensão arterial e diabetes mellitus em adultos.",
+      "limitar o atendimento obstétrico a gestantes com plano de saúde suplementar vinculadas à rede privada."
+    ],
+    "correct_index": 0,
+    "explanation": "O Anexo II da PRC GM/MS nº 3/2017, atualizado pela Portaria GM/MS nº 5.350/2024 que instituiu a Rede Alyne em reestruturação à Rede Cegonha, volta-se à atenção humanizada e integral à gestante, puérpera e criança, priorizando a redução da mortalidade materna e neonatal e o enfrentamento das desigualdades étnico-raciais. Saúde mental compete à RAPS (Anexo V); reabilitação à RCPD (Anexo VI); e HAS/DM à Rede de Doenças Crônicas (Anexo IV).",
+    "legal_ref": "Portaria de Consolidação GM/MS nº 3/2017, Anexo II; Portaria GM/MS nº 5.350/2024 (Rede Alyne).",
+    "active": true
+  },
+  {
+    "id": "PS-321",
+    "discipline": "PS",
+    "topic_id": "PS-08",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em um município, a ampliação do acesso a uma terapia contínua para determinada doença crônica reduziu drasticamente os óbitos e prolongou a sobrevida dos pacientes, sem promover cura definitiva e sem alterar o ritmo anual de surgimento de casos novos. Sob a ótica epidemiológica, espera-se que, nessa população,",
+    "options": [
+      "a prevalência da doença aumente, pois cresce a duração média dos casos existentes, enquanto a incidência permanece estável.",
+      "a incidência aumente proporcionalmente ao tempo de sobrevida, enquanto a prevalência diminui.",
+      "tanto a incidência quanto a prevalência caiam pela metade no primeiro ano.",
+      "a prevalência diminua rapidamente, uma vez que menos pessoas vão a óbito.",
+      "a incidência passe a incluir obrigatoriamente os casos antigos em tratamento contínuo."
+    ],
+    "correct_index": 0,
+    "explanation": "Em situação estável, Prevalência ≈ Incidência × Duração média da doença. Um tratamento que prolonga a sobrevida sem curar aumenta a duração média dos casos existentes, elevando a prevalência, sem aumentar a incidência (que computa exclusivamente casos novos no período).",
+    "legal_ref": "Ministério da Saúde, Guia de Vigilância em Saúde (6ª ed., 2024); RIPSA, Indicadores Básicos para a Saúde no Brasil.",
+    "active": true
+  },
+  {
+    "id": "PS-322",
+    "discipline": "PS",
+    "topic_id": "PS-08",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em um município com 100.000 habitantes, um surto de determinada doença infecciosa restrito a um bairro registrou, ao longo de um mês, 200 casos confirmados e 10 óbitos causados por essa doença. A taxa de letalidade dessa enfermidade nesse episódio e o significado desse indicador correspondem, respectivamente, a",
+    "options": [
+      "0,01%, medindo o risco de toda a população do município morrer pela doença.",
+      "0,2%, medindo a proporção de casos novos na população exposta ao risco.",
+      "20%, medindo a fração de óbitos infantis entre os nascidos vivos do bairro.",
+      "10 por 100.000 habitantes, medindo o peso relativo dessa causa sobre o total de mortes.",
+      "5%, medindo a gravidade da doença entre as pessoas efetivamente acometidas por ela."
+    ],
+    "correct_index": 4,
+    "explanation": "A taxa de letalidade divide o número de óbitos pela doença pelo total de casos confirmados dessa mesma doença, multiplicado por 100: (10 ÷ 200) × 100 = 5%. Ela expressa a gravidade/virulência da doença entre os doentes. Já 10 ÷ 100.000 (10 por 100.000 hab.) corresponde ao coeficiente de mortalidade específica na população.",
+    "legal_ref": "RIPSA, Indicadores Básicos para a Saúde no Brasil; MS, Guia de Vigilância em Saúde (6ª ed., 2024).",
+    "active": true
+  },
+  {
+    "id": "PS-323",
+    "discipline": "PS",
+    "topic_id": "PS-08",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao analisar o boletim epidemiológico municipal, a enfermeira observa aumento expressivo dos óbitos de recém-nascidos ocorridos nos primeiros 6 dias completos de vida e elevação da Razão de Mortalidade Materna. Acerca desses indicadores, assinale a afirmação correta.",
+    "options": [
+      "Óbitos entre 0 e 6 dias compõem a mortalidade pós-neonatal e utilizam como denominador a população total de menores de cinco anos.",
+      "A Razão de Mortalidade Materna considera apenas óbitos ocorridos durante o trabalho de parto e usa como denominador o total de mulheres em idade fértil.",
+      "Óbitos entre 0 e 6 dias compõem o componente neonatal precoce da mortalidade infantil (por 1.000 nascidos vivos), fortemente ligado à assistência ao pré-natal e ao parto; já a Razão de Mortalidade Materna contabiliza óbitos maternos até 42 dias após o término da gestação por 100.000 nascidos vivos.",
+      "O componente neonatal tardio abrange óbitos de 28 a 364 dias e reflete sobretudo malformações congênitas sem relação com condições socioambientais.",
+      "Tanto a Taxa de Mortalidade Infantil quanto a Razão de Mortalidade Materna são expressas na mesma base de 1.000 habitantes."
+    ],
+    "correct_index": 2,
+    "explanation": "A Taxa de Mortalidade Infantil (óbitos < 1 ano por 1.000 nascidos vivos) subdivide-se em neonatal precoce (0 a 6 dias, sensível à qualidade do pré-natal, parto e assistência neonatal), neonatal tardia (7 a 27 dias) e pós-neonatal (28 a 364 dias, ligada a fatores socioambientais). A Razão de Mortalidade Materna inclui óbitos por causas obstétricas diretas e indiretas durante a gestação, parto ou até 42 dias após o término da gestação, por 100.000 nascidos vivos.",
+    "legal_ref": "RIPSA, Indicadores Básicos para a Saúde no Brasil; MS, Guia de Vigilância Epidemiológica do Óbito Materno e Infantil.",
+    "active": true
+  },
+  {
+    "id": "PS-324",
+    "discipline": "PS",
+    "topic_id": "PS-08",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na Atenção Primária, uma equipe de Saúde da Família avalia um adulto jovem assintomático e sem fatores de risco que solicita uma bateria extensa de exames de imagem de corpo inteiro \"para checar tudo\". Após escuta qualificada, a enfermeira e o médico explicam os riscos de achados incidentais, cascatas diagnósticas e procedimentos invasivos desnecessários, acordando seguimento clínico sem solicitar exames sem evidência. Nos níveis de prevenção em saúde, essa conduta exemplifica a",
+    "options": [
+      "prevenção primária, na etapa de proteção específica.",
+      "prevenção secundária, na etapa de rastreamento populacional.",
+      "prevenção terciária, voltada à reabilitação de sequelas motoras.",
+      "prevenção quaternária, voltada a evitar a hipermedicalização e intervenções iatrogênicas desnecessárias.",
+      "vigilância passiva de eventos pandêmicos."
+    ],
+    "correct_index": 3,
+    "explanation": "A prevenção quaternária (conceituada por Marc Jamoulle e amplamente adotada na APS) visa identificar pessoas em risco de medicalização excessiva, protegendo-as de intervenções diagnósticas ou terapêuticas desnecessárias e potencialmente iatrogênicas. Prevenção primária atua antes da doença (promoção/vacinas); secundária busca diagnóstico precoce/rastreamento baseado em evidência e tratamento imediato; terciária atua na reabilitação.",
+    "legal_ref": "Leavell, H. R.; Clark, E. G. Medicina Preventiva; Jamoulle, M. (Prevenção Quaternária na APS); MS, Cadernos de Atenção Básica nº 29 (Rastreamento).",
+    "active": true
+  },
+  {
+    "id": "PS-325",
+    "discipline": "PS",
+    "topic_id": "PS-08",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma Secretaria Municipal planeja adotar um teste rápido para triagem inicial (rastreamento) de uma infecção transmissível grave em gestantes atendidas na Atenção Primária, seguida de exame confirmatório nos casos reagentes. Para a primeira etapa de triagem, deve-se priorizar um teste com",
+    "options": [
+      "baixa sensibilidade, para diminuir o número total de gestantes encaminhadas ao exame confirmatório.",
+      "alta sensibilidade, pois identifica elevada proporção de verdadeiros positivos entre os doentes e minimiza resultados falsos-negativos.",
+      "alta especificidade e baixa sensibilidade, pois o principal objetivo da triagem inicial é deixar passar casos leves sem detecção.",
+      "baixo valor preditivo negativo, garantindo que resultados negativos indiquem alta probabilidade de doença.",
+      "alta especificidade como critério único, já que testes específicos eliminam por completo os resultados falsos-negativos."
+    ],
+    "correct_index": 1,
+    "explanation": "Para rastreamento/triagem inicial de agravo relevante (especialmente na gestação), prioriza-se teste de alta sensibilidade, capaz de detectar a maior proporção possível de verdadeiros positivos entre os doentes e reduzir ao máximo os falsos-negativos (não deixar doentes sem diagnóstico). Já o teste de alta especificidade é priorizado na etapa confirmatória, para minimizar falsos-positivos.",
+    "legal_ref": "MS, Cadernos de Atenção Básica nº 29 (Rastreamento); Gordis, L. Epidemiologia.",
+    "active": true
+  },
+  {
+    "id": "LP-301",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "Criado por servidoras de uma unidade de saúde, o projeto \"Leitura na Espera\" finalmente deixou de depender apenas de doações avulsas de moradores e passou a receber verba regular do orçamento municipal. Além de renovar o acervo mensalmente, a equipe agora consegue adquirir livros em letra ampliada para leitores idosos.",
+    "stem": "Considerando as informações explícitas e implícitas (pressupostos) do texto, é correto inferir que",
+    "options": [
+      "o projeto sempre contou com recursos regulares da prefeitura desde sua fundação.",
+      "a renovação mensal do acervo só beneficia os usuários idosos da unidade.",
+      "anteriormente, o projeto sustentava-se exclusivamente por doações esporádicas e demorou a conquistar financiamento regular.",
+      "os moradores deixaram de frequentar a sala de espera após a compra de livros em letra ampliada.",
+      "os livros doados pela comunidade foram descartados por não atenderem às normas da biblioteca municipal."
+    ],
+    "correct_index": 2,
+    "explanation": "O verbo \"deixou de depender\" pressupõe que antes o projeto dependia apenas de doações avulsas, e o advérbio \"finalmente\" pressupõe uma espera demorada até obter verba regular. As demais opções contradizem o texto (A), reduzem seu alcance (B) ou extrapolam informações ausentes (D e E).",
+    "legal_ref": "Compreensão e interpretação de textos: informações explícitas, pressupostos e inferências (Fiorin & Savioli).",
+    "active": true
+  },
+  {
+    "id": "LP-302",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Embora as consultas por vídeo agilizem orientações simples e evitem deslocamentos desnecessários em casos de baixo risco, elas não substituem o vínculo presencial na Atenção Primária. Grande parte dos pacientes idosos enfrenta barreiras de conectividade, e muitos diagnósticos ainda dependem do exame físico cuidadoso e da observação direta do contexto familiar.",
+    "stem": "A tese central defendida pelo autor do texto é a de que",
+    "options": [
+      "as consultas por vídeo devem ser proibidas na rede pública por não trazerem benefício algum.",
+      "os pacientes idosos recusam qualquer modalidade de atendimento que envolva tecnologia digital.",
+      "o exame físico tornou-se dispensável diante da velocidade das orientações remotas.",
+      "as orientações simples constituem a única demanda relevante das unidades básicas de saúde.",
+      "o atendimento remoto, apesar de útil em situações específicas, é incapaz de substituir o cuidado presencial na Atenção Primária."
+    ],
+    "correct_index": 4,
+    "explanation": "O autor inicia com uma concessão (\"Embora agilizem...\") para logo apresentar sua tese central: as consultas por vídeo não substituem o vínculo presencial na Atenção Primária, sustentando-a com argumentos sobre barreiras digitais em idosos e necessidade de exame físico. As opções A, B e D extrapolam/absolutizam, e C contradiz o texto.",
+    "legal_ref": "Leitura de textos argumentativos: identificação de tese, concessão e argumentos (Koch & Elias).",
+    "active": true
+  },
+  {
+    "id": "LP-303",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Um levantamento feito em três bairros próximos a vias expressas apontou queda de 18% nas internações infantis por crises asmáticas dois anos após a criação de corredores arborizados e o controle mais rígido das emissões veiculares. Os pesquisadores ressaltam, porém, que o mofo doméstico e o tabagismo passivo dentro de casa continuam sendo gatilhos decisivos.",
+    "stem": "Assinale a alternativa que está estritamente de acordo com as informações do texto, sem incorrer em extrapolação, redução ou contradição.",
+    "options": [
+      "Medidas ambientais urbanas coincidiram com a diminuição das internações infantis por asma nos bairros estudados, sem eliminar a relevância de fatores domiciliares.",
+      "A arborização das vias expressas erradicou definitivamente as crises asmáticas em toda a cidade.",
+      "O tabagismo passivo deixou de influenciar a saúde respiratória das crianças após o controle das emissões veiculares.",
+      "O estudo comprovou que o mofo doméstico é a única causa das internações hospitalares infantis.",
+      "A queda de 18% nas internações ocorreu antes mesmo de qualquer intervenção nas vias expressas."
+    ],
+    "correct_index": 0,
+    "explanation": "A alternativa A parafraseia fielmente tanto o resultado observado nos bairros estudados quanto a ressalva dos pesquisadores (\"porém...\"). B extrapola (erradicou em toda a cidade), C e E contradizem o texto, e D promove redução indevida (\"única causa\").",
+    "legal_ref": "Leitura de texto não literário informativo: paráfrase fiel, ressalvas e desvios de leitura (extrapolação, redução e contradição).",
+    "active": true
+  },
+  {
+    "id": "LP-304",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "\"Que sistema admiravelmente moderno implantaram no setor!\", comentou o funcionário enquanto encarava a tela congelada pela quarta vez na manhã. \"Para economizar uma folha de papel, basta preencher três cadastros digitais, imprimir o protocolo de confirmação e aguardar o suporte técnico chegar na terça-feira.\"",
+    "stem": "No fragmento, a fala do funcionário constrói seu efeito crítico principalmente por meio de",
+    "options": [
+      "uma descrição estritamente técnica e neutra das vantagens da informatização.",
+      "uma homenagem literal à rapidez e à sustentabilidade do novo programa.",
+      "um argumento de autoridade baseado em dados oficiais de economia de papel.",
+      "ironia, evidenciada pelo contraste entre o elogio aparente e os fatos que expõem burocracia e ineficiência.",
+      "contradição involuntária, já que o funcionário não percebe que a tela está travada."
+    ],
+    "correct_index": 3,
+    "explanation": "O adjetivo \"admiravelmente moderno\" e a ideia de \"economizar uma folha\" entram em choque direto com a tela congelada, os três cadastros, a impressão obrigatória do protocolo e a demora do suporte, caracterizando ironia com intenção crítica.",
+    "legal_ref": "Interpretação de textos: ironia, implícitos e efeitos de sentido no discurso (Platão & Fiorin).",
+    "active": true
+  },
+  {
+    "id": "LP-305",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "A madrugada dobrava devagar seus lençóis cinzentos junto à janela da enfermaria. Pelo corredor, o silêncio ainda respirava em passos miúdos, e o tilintar distante de uma bandeja anunciava que o dia começava a acender suas primeiras lâmpadas na memória cansada do plantão.",
+    "stem": "Considerando as diferenças entre texto literário e texto não literário, o trecho acima classifica-se como literário principalmente por",
+    "options": [
+      "apresentar normas operacionais objetivas sobre a troca de turnos em enfermarias.",
+      "empregar linguagem predominantemente conotativa e imagética, com função estética e expressiva.",
+      "privilegiar a função referencial, evitando qualquer uso de metáforas ou personificações.",
+      "relatar estatísticas verificáveis sobre o ruído hospitalar no período noturno.",
+      "restringir cada palavra ao seu sentido rigorosamente dicionarizado e unívoco."
+    ],
+    "correct_index": 1,
+    "explanation": "Expressões como \"a madrugada dobrava seus lençóis cinzentos\" e \"o silêncio ainda respirava\" evidenciam linguagem conotativa/figurada (personificação e metáfora) voltada à expressividade estética, marcas típicas do texto literário em contraste com a denotação e referencialidade do texto técnico/não literário.",
+    "legal_ref": "Gêneros textuais: linguagem conotativa e função poética no texto literário vs função referencial no texto não literário (Fiorin & Savioli).",
+    "active": true
+  },
+  {
+    "id": "LP-306",
+    "discipline": "LP",
+    "topic_id": "LP-04",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "Após meses de planejamento conjunto com o conselho local, os profissionais da unidade básica de saúde do Jardim Alvorada reorganizaram a sala de vacinação e ampliaram o horário de atendimento aos trabalhadores do bairro.",
+    "stem": "Assinale a alternativa em que a reescrita de uma passagem baseada no texto respeita integralmente a norma-padrão de pontuação.",
+    "options": [
+      "Os profissionais da unidade básica de saúde do Jardim Alvorada reorganizaram a sala de vacinação e ampliaram o horário de atendimento.",
+      "Os profissionais da unidade básica de saúde do Jardim Alvorada, reorganizaram a sala de vacinação e ampliaram o horário de atendimento.",
+      "Os profissionais da unidade básica de saúde do Jardim Alvorada reorganizaram, a sala de vacinação e ampliaram o horário de atendimento.",
+      "Os profissionais da unidade básica de saúde do Jardim Alvorada reorganizaram a sala de vacinação e, ampliaram o horário de atendimento.",
+      "Os profissionais da unidade básica de saúde do Jardim Alvorada reorganizaram a sala de vacinação e ampliaram, o horário de atendimento."
+    ],
+    "correct_index": 0,
+    "explanation": "Pela regra de ouro da pontuação sintática, não se separa por vírgula única o sujeito do verbo (erro em B), o verbo de seu objeto direto (erros em C e E) nem a conjunção aditiva \"e\" do verbo seguinte sem expressão intercalada (erro em D). A alternativa A mantém a ordem direta limpa e correta.",
+    "legal_ref": "Gramática normativa: proibição de vírgula entre sujeito e verbo e entre verbo e complemento (Bechara; Cunha & Cintra).",
+    "active": true
+  },
+  {
+    "id": "LP-307",
+    "discipline": "LP",
+    "topic_id": "LP-04",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Caros colegas, a Dra. Helena, coordenadora da rede de atenção básica de Jandira, enviou o calendário atualizado da campanha contra a gripe. Confiram os lotes disponíveis antes do início do expediente.",
+    "stem": "No primeiro período do texto, as vírgulas que isolam a expressão \"coordenadora da rede de atenção básica de Jandira\" justificam-se por destacar um",
+    "options": [
+      "vocativo destinado a chamar a atenção dos leitores.",
+      "adjunto adverbial de tempo deslocado para o meio da oração.",
+      "sujeito composto formado por dois núcleos distintos.",
+      "aposto explicativo que esclarece quem é a Dra. Helena.",
+      "objeto direto pleonástico exigido pelo verbo enviar."
+    ],
+    "correct_index": 3,
+    "explanation": "A expressão \"coordenadora da rede de atenção básica de Jandira\" explica e identifica o termo anterior (\"a Dra. Helena\"), exercendo função de aposto explicativo, que deve vir obrigatoriamente isolado por vírgulas (ou travessões/parênteses). Já \"Caros colegas\" é o vocativo do período.",
+    "legal_ref": "Gramática normativa: emprego da vírgula no aposto explicativo e no vocativo (Rocha Lima; Bechara).",
+    "active": true
+  },
+  {
+    "id": "LP-308",
+    "discipline": "LP",
+    "topic_id": "LP-04",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "Durante a auditoria trimestral da rede de frio, a equipe técnica inspecionou o lote recém-entregue pelo almoxarifado. Segundo o relatório final, os frascos, que apresentavam rótulo danificado, foram recolhidos pela vigilância sanitária.",
+    "stem": "Caso as vírgulas que isolam a oração \"que apresentavam rótulo danificado\" fossem suprimidas, o período permaneceria gramaticalmente correto, mas sofreria alteração de sentido porque passaria a indicar que",
+    "options": [
+      "todos os frascos do lote estavam danificados e foram igualmente recolhidos.",
+      "apenas os frascos com rótulo danificado foram recolhidos, pressupondo-se que havia outros frascos sem esse defeito.",
+      "nenhum frasco do lote chegou a ser inspecionado pela vigilância sanitária.",
+      "o recolhimento dos frascos ocorreu antes da entrega feita pelo almoxarifado.",
+      "a vigilância sanitária foi responsável por danificar os rótulos durante a inspeção."
+    ],
+    "correct_index": 1,
+    "explanation": "Com vírgulas, trata-se de oração subordinada adjetiva explicativa, indicando que todos os frascos mencionados tinham rótulo danificado e foram recolhidos. Sem vírgulas, torna-se oração subordinada adjetiva restritiva, limitando o recolhimento somente à parcela dos frascos que apresentava rótulo danificado.",
+    "legal_ref": "Gramática normativa: pontuação e efeito de sentido em orações subordinadas adjetivas explicativas e restritivas (Cunha & Cintra).",
+    "active": true
+  },
+  {
+    "id": "LP-309",
+    "discipline": "LP",
+    "topic_id": "LP-04",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Na madrugada de domingo, a procura por atendimento cresceu abruptamente devido à queda de temperatura; a equipe de enfermagem, contudo, manteve a escuta qualificada e reorganizou os fluxos sem interromper o serviço.",
+    "stem": "Assinale a alternativa que reescreve a ideia central do texto mantendo o sentido de oposição e respeitando integralmente a pontuação da norma-padrão.",
+    "options": [
+      "Na madrugada de domingo a procura cresceu abruptamente, mas, a equipe de enfermagem manteve a escuta qualificada.",
+      "Na madrugada de domingo, a procura cresceu abruptamente; a equipe de enfermagem contudo, manteve a escuta qualificada.",
+      "A procura cresceu abruptamente na madrugada de domingo; a equipe, de enfermagem, porém manteve a escuta qualificada.",
+      "Embora a procura tenha crescido na madrugada de domingo a equipe de enfermagem, manteve a escuta qualificada.",
+      "Embora a procura tenha crescido abruptamente na madrugada de domingo, a equipe de enfermagem manteve a escuta qualificada."
+    ],
+    "correct_index": 4,
+    "explanation": "Na alternativa E, a oração subordinada adverbial concessiva anteposta à principal vem corretamente separada por vírgula, sem quebrar sujeito e verbo. Em A há vírgula indevida após \"mas\"; em B e C faltam vírgulas do par obrigatório na conjunção adversativa deslocada (além de separação indevida em \"equipe, de enfermagem\"); em D falta a vírgula após a oração anteposta e há vírgula proibida entre sujeito e verbo.",
+    "legal_ref": "Gramática normativa: vírgula em orações adverbiais antepostas e conjunções adversativas deslocadas (Bechara; Rocha Lima).",
+    "active": true
+  },
+  {
+    "id": "LP-310",
+    "discipline": "LP",
+    "topic_id": "LP-04",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Três conferências evitam erros graves — conforme orienta o protocolo institucional de segurança — antes da administração de qualquer medicamento: verificar a identificação do usuário, confirmar a dose prescrita e checar a via correta.",
+    "stem": "No período apresentado, os travessões e os dois-pontos desempenham, respectivamente, a função de",
+    "options": [
+      "indicar mudança de interlocutor em diálogo e encerrar uma oração subordinada.",
+      "separar o sujeito de seu predicado e introduzir uma oposição de ideias.",
+      "isolar uma expressão intercalada explicativa e anunciar uma enumeração.",
+      "marcar uma citação direta de autor e substituir uma vírgula facultativa antes do verbo.",
+      "introduzir um vocativo formal e assinalar a elipse de um verbo já mencionado."
+    ],
+    "correct_index": 2,
+    "explanation": "O par de travessões isola a oração intercalada conformativa (\"conforme orienta o protocolo institucional de segurança\"), exercendo função equivalente à de duas vírgulas ou parênteses com maior destaque. Já os dois-pontos introduzem a enumeração das três conferências mencionadas anteriormente.",
+    "legal_ref": "Gramática normativa: emprego dos travessões em intercalações e dos dois-pontos em enumerações (Cunha & Cintra).",
+    "active": true
+  },
+  {
+    "id": "LP-311",
+    "discipline": "LP",
+    "topic_id": "LP-06",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "A reforma do pronto atendimento municipal completou cinco anos em abril. Nesse período, ocorreram melhorias visíveis na sala de observação, e a secretaria informou que novas contratações de enfermeiros estão previstas para o segundo semestre.",
+    "stem": "Assinale a alternativa que reescreve as informações do texto mantendo a concordância verbal estritamente de acordo com a norma-padrão.",
+    "options": [
+      "Fazem cinco anos que ocorreu a reforma, e devem haver novas contratações de enfermeiros neste semestre.",
+      "Faz cinco anos que houveram reformas na unidade, e pode existir novas contratações neste semestre.",
+      "Fazem cinco anos desde a reforma, período em que houve melhorias e devem haver novas contratações.",
+      "Há cinco anos ocorreram reformas na unidade, e poderão haver novas contratações no segundo semestre.",
+      "Faz cinco anos que houve reformas estruturais na unidade, e deve haver novas contratações de enfermeiros neste semestre."
+    ],
+    "correct_index": 4,
+    "explanation": "\"Fazer\" indicando tempo decorrido e \"haver\" no sentido de existir/ocorrer são impessoais e ficam sempre na 3ª pessoa do singular, transmitindo essa impessoalidade ao verbo auxiliar da locução (\"Faz cinco anos\", \"houve reformas\", \"deve haver novas contratações\"). As demais opções flexionam indevidamente \"fazer\", \"haver\" ou seus auxiliares (\"fazem\", \"houveram\", \"devem haver\", \"poderão haver\") ou deixam \"existir\" (pessoal) no singular com sujeito plural (\"pode existir novas contratações\").",
+    "legal_ref": "Gramática normativa: concordância verbal dos verbos impessoais haver e fazer e do verbo pessoal existir (Bechara; Cegalla).",
+    "active": true
+  },
+  {
+    "id": "LP-312",
+    "discipline": "LP",
+    "topic_id": "LP-06",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "O laboratório central da rede municipal ampliou a coleta de exames preventivos neste trimestre. Apesar do avanço no volume de análises concluídas, a coordenação destacou que a unidade ainda precisa de equipamentos modernos para agilizar os laudos.",
+    "stem": "Com base nas informações do texto, assinale a alternativa em que o emprego do pronome \"se\" e a concordância verbal seguem rigorosamente a norma-padrão.",
+    "options": [
+      "Realiza-se exames preventivos diariamente, mas ainda se necessitam de equipamentos modernos.",
+      "Realizam-se exames preventivos diariamente, porém tratam-se de demandas que exigem equipamentos modernos.",
+      "Realizam-se exames preventivos diariamente, mas ainda se necessita de equipamentos modernos na unidade.",
+      "Ampliou-se as coletas preventivas neste trimestre, embora se confiem na aquisição de novos equipamentos.",
+      "Concluiu-se diversas análises no trimestre, pois se precisam de equipamentos modernos para os laudos."
+    ],
+    "correct_index": 2,
+    "explanation": "Em \"Realizam-se exames preventivos\", o verbo \"realizar\" é transitivo direto e \"se\" é partícula apassivadora, exigindo plural em concordância com o sujeito paciente (\"exames preventivos são realizados\"). Em \"necessita-se de equipamentos modernos\", o verbo \"necessitar\" é transitivo indireto e \"se\" é índice de indeterminação do sujeito, impondo 3ª pessoa do singular. As demais opções invertem uma ou ambas as regras (\"Realiza-se exames\", \"necessitam-se de\", \"tratam-se de\", \"Ampliou-se as coletas\", \"confiem na\", \"Concluiu-se diversas análises\", \"precisam de\").",
+    "legal_ref": "Gramática normativa: concordância verbal com partícula apassivadora e índice de indeterminação do sujeito (Cunha & Cintra; Bechara).",
+    "active": true
+  },
+  {
+    "id": "LP-313",
+    "discipline": "LP",
+    "topic_id": "LP-06",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Logo após a abertura dos portões da praça central, a médica e o enfermeiro da estratégia saúde da família deram início ao mutirão de vacinação. Grande parte dos idosos da região compareceu ainda nas primeiras horas da manhã.",
+    "stem": "Assinale a alternativa que reescreve trechos inspirados no texto observando integralmente as regras de concordância verbal da norma-padrão.",
+    "options": [
+      "A médica e o enfermeiro iniciou o mutirão, pois a maioria dos idosos já aguardava na praça.",
+      "Faltou apenas três caixas térmicas quando a médica e o enfermeiro abriram o posto volante.",
+      "Existia muitos idosos na fila antes que a médica e o enfermeiro chegassem à praça.",
+      "Chegaram cedo a médica e o enfermeiro, e a maioria dos idosos compareceu logo no início da manhã.",
+      "A médica e o enfermeiro organizaram o mutirão, embora houvessem filas extensas na entrada."
+    ],
+    "correct_index": 3,
+    "explanation": "Em D, o sujeito composto posposto concorda corretamente no plural (\"Chegaram cedo a médica e o enfermeiro\"), e a expressão partitiva \"a maioria dos idosos\" admite singular (\"compareceu\") ou plural (\"compareceram\"). Em A, sujeito composto anteposto exige plural (\"iniciaram\"); em B, \"faltar\" concorda com \"três caixas térmicas\" (\"Faltaram\"); em C, \"existir\" é pessoal (\"Existiam\"); em E, \"haver\" impessoal exige singular (\"houvesse\").",
+    "legal_ref": "Gramática normativa: concordância verbal com sujeito composto e expressões partitivas (Rocha Lima; Cegalla).",
+    "active": true
+  },
+  {
+    "id": "LP-314",
+    "discipline": "LP",
+    "topic_id": "LP-06",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Duas enfermeiras responsáveis pela vigilância epidemiológica revisaram pessoalmente as planilhas de cobertura vacinal e enviaram um ofício formal à Secretaria Municipal de Saúde encerrando com agradecimento.",
+    "stem": "Assinale a alternativa que apresenta o desfecho adequado para o ofício redigido pelas duas enfermeiras, com concordância nominal inteiramente correta.",
+    "options": [
+      "Seguem anexas as planilhas revisadas por nós mesmas; desde já, muito obrigadas.",
+      "Seguem anexo as planilhas revisadas por nós mesmas; desde já, muito obrigadas.",
+      "Seguem em anexas as planilhas revisadas por nós mesmo; desde já, muito obrigado.",
+      "Seguem inclusos as planilhas revisadas por nós mesmas; desde já, muito obrigadas.",
+      "Seguem anexas as planilhas revisadas por nós mesmas; desde já, muito obrigado."
+    ],
+    "correct_index": 0,
+    "explanation": "Os adjetivos \"anexo\", \"incluso\", \"mesmo\" e \"obrigado\" concordam em gênero e número com o termo a que se referem: \"anexas\" concorda com \"as planilhas\"; \"mesmas\" e \"obrigadas\" concordam com as duas enfermeiras (feminino plural). Em B falta flexionar \"anexo\"; em C a locução \"em anexo\" é invariável (não existe \"em anexas\") e \"mesmo/obrigado\" estão incorretos; em D \"inclusos\" discorda de \"as planilhas\"; em E \"obrigado\" não concorda com as signatárias.",
+    "legal_ref": "Gramática normativa: concordância nominal de anexo, em anexo, incluso, mesmo e obrigado (Bechara; Cegalla).",
+    "active": true
+  },
+  {
+    "id": "LP-315",
+    "discipline": "LP",
+    "topic_id": "LP-06",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Em uma tarde de calor intenso, o movimento na sala de acolhimento surpreendeu a equipe da unidade. Apesar do cansaço, a recepcionista manteve a calma e acomodou uma senhora que se sentira levemente tonta em uma das muitas cadeiras disponíveis.",
+    "stem": "Assinale a alternativa que retrata a cena do texto em total conformidade com as regras de concordância nominal.",
+    "options": [
+      "As técnicas estavam bastantes cansadas, pois trabalharam meia hora além do turno previsto.",
+      "A senhora parecia meio tonta, mas havia bastantes cadeiras disponíveis e menos pessoas esperando do que pela manhã.",
+      "A paciente chegou meia tonta à recepção, onde é proibido a permanência de visitantes sem crachá.",
+      "Os servidores permaneceram alertas durante a tarde, embora houvesse menas filas no corredor.",
+      "As enfermeiras ficaram bastantes preocupadas e administraram meio dose do medicamento prescrito."
+    ],
+    "correct_index": 1,
+    "explanation": "Em B, \"meio\" é advérbio (= um pouco) e fica invariável; \"bastantes\" funciona como pronome indefinido/adjetivo (= muitas) antes de substantivo plural e varia corretamente; e \"menos\" é sempre invariável. Erros das demais: \"bastantes cansadas\" e \"bastantes preocupadas\" (advérbio invariável -> bastante), \"meia tonta\" (meio), \"é proibido a permanência\" (com artigo -> é proibida), \"alertas\" (invariável -> alerta), \"menas\" (não existe -> menos) e \"meio dose\" (numeral -> meia dose).",
+    "legal_ref": "Gramática normativa: concordância nominal de meio, bastante, menos, alerta e é proibido (Cunha & Cintra; Bechara).",
+    "active": true
+  },
+  {
+    "id": "LP-316",
+    "discipline": "LP",
+    "topic_id": "LP-07",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Durante a semana de educação permanente, as enfermeiras da atenção básica presenciaram uma palestra sobre pré-natal de alto risco. O programa municipal objetiva reduzir complicações obstétricas e ampliar o cuidado direto às gestantes acompanhadas nas unidades.",
+    "stem": "Assinale a alternativa que reescreve as informações do texto empregando a regência verbal dos verbos \"assistir\" e \"visar\" de acordo com a norma-padrão.",
+    "options": [
+      "As enfermeiras assistiram a palestra sobre pré-natal, cujo programa visa a redução de complicações obstétricas.",
+      "As enfermeiras assistiram à palestra sobre pré-natal; o programa visa à redução de complicações e, depois, elas assistiram as gestantes agendadas.",
+      "O programa visa a redução das complicações, e as enfermeiras assistiram-lhe com atenção antes de atenderem as gestantes.",
+      "As enfermeiras assistiram a palestra com interesse, pois a coordenação visou ao prontuário de cada gestante para rubricá-lo.",
+      "As enfermeiras assistiram na palestra sobre pré-natal, cujo programa visa pela redução de complicações obstétricas."
+    ],
+    "correct_index": 1,
+    "explanation": "\"Assistir\" no sentido de ver/presenciar é VTI com preposição \"a\" (\"assistiram à palestra\") e não admite o pronome \"lhe\" (erro em C); no sentido de prestar assistência/cuidar, emprega-se como VTD (\"assistiram as gestantes\"). \"Visar\" no sentido de objetivar/almejar é VTI com preposição \"a\" (\"visa à redução\"), enquanto no sentido de rubricar é VTD (\"visou o prontuário\", erro em D).",
+    "legal_ref": "Gramática normativa: regência verbal de assistir e visar (Luft; Bechara).",
+    "active": true
+  },
+  {
+    "id": "LP-317",
+    "discipline": "LP",
+    "topic_id": "LP-07",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "A ampliação do horário da unidade básica acarretou menos faltas às consultas agendadas. Segundo pesquisa interna, os moradores conseguem ir até o posto antes do expediente e escolhem o atendimento presencial em vez das orientações por telefone.",
+    "stem": "Assinale a alternativa que reescreve adequadamente os fatos do texto respeitando integralmente a regência dos verbos \"implicar\", \"chegar\" e \"preferir\".",
+    "options": [
+      "A ampliação do horário implicou em menos faltas, pois os moradores chegam ao posto cedo e preferem atendimento presencial a orientações telefônicas.",
+      "A ampliação do horário implicou menos faltas, pois os moradores chegam no posto cedo e preferem atendimento presencial a orientações telefônicas.",
+      "A ampliação do horário implicou menos faltas, pois os moradores chegam ao posto cedo e preferem mais atendimento presencial do que orientações telefônicas.",
+      "A ampliação do horário implicou em menos faltas, pois os moradores chegam ao posto cedo e preferem atendimento presencial do que orientações telefônicas.",
+      "A ampliação do horário implicou menos faltas, pois os moradores chegam ao posto cedo e preferem atendimento presencial a orientações telefônicas."
+    ],
+    "correct_index": 4,
+    "explanation": "\"Implicar\" no sentido de acarretar é VTD e dispensa preposição \"em\" (\"implicou menos faltas\"); \"chegar\" exige preposição \"a\" para destino (\"chegam ao posto\", e não \"no posto\"); \"preferir\" exige \"a\" (\"preferem X a Y\"), rejeitando \"do que\" e intensificadores como \"mais\". Apenas a alternativa E atende às três regências.",
+    "legal_ref": "Gramática normativa: regência verbal de implicar, chegar e preferir (Luft; Cunha & Cintra).",
+    "active": true
+  },
+  {
+    "id": "LP-318",
+    "discipline": "LP",
+    "topic_id": "LP-07",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Antes de abrir a sala de vacinação, o técnico seguiu rigorosamente o fluxograma de conservação dos imunobiológicos. Ele manteve na memória o horário exato de leitura do termômetro e não deixou de registrar a temperatura mínima e máxima no mapa diário.",
+    "stem": "Assinale a alternativa que expressa as ações do texto com regência verbal inteiramente correta quanto aos verbos \"obedecer\", \"esquecer\" e \"lembrar\".",
+    "options": [
+      "O técnico obedeceu o fluxograma, lembrou o horário da leitura e não se esqueceu do registro térmico.",
+      "O técnico obedeceu ao fluxograma, lembrou do horário da leitura e não esqueceu do registro térmico.",
+      "O técnico obedeceu ao fluxograma, lembrou o horário da leitura e não se esqueceu do registro térmico.",
+      "O técnico obedeceu ao fluxograma, lembrou-se o horário da leitura e não se esqueceu o registro térmico.",
+      "O técnico desobedeceu o protocolo, pois esqueceu-se o horário da leitura e não lembrou do mapa."
+    ],
+    "correct_index": 2,
+    "explanation": "\"Obedecer\" e \"desobedecer\" são VTI e exigem preposição \"a\" (\"obedeceu ao fluxograma\"). \"Esquecer\" e \"lembrar\" são VTD sem pronome (\"lembrou o horário\") ou VTI com preposição \"de\" quando pronominais (\"não se esqueceu do registro\"). Usar \"de\" sem pronome (B e E) ou pronome sem \"de\" (D e E) viola a norma-padrão.",
+    "legal_ref": "Gramática normativa: regência verbal de obedecer, esquecer e lembrar (Luft; Bechara).",
+    "active": true
+  },
+  {
+    "id": "LP-319",
+    "discipline": "LP",
+    "topic_id": "LP-07",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Em audiência pública realizada na Câmara Municipal, moradores que vivem no Jardim Esperança apoiaram a construção de uma nova unidade básica. O parecer técnico considerou a planta adequada às necessidades do bairro e aberta a toda a comunidade.",
+    "stem": "Assinale a alternativa que sintetiza o texto utilizando corretamente a regência nominal dos termos em destaque.",
+    "options": [
+      "Os moradores residentes no Jardim Esperança mostraram-se favoráveis à construção da unidade, por considerarem o projeto compatível com a demanda local e acessível a todos.",
+      "Os moradores residentes ao Jardim Esperança mostraram-se favoráveis à construção da unidade, por considerarem o projeto compatível à demanda local e acessível a todos.",
+      "Os moradores residentes no Jardim Esperança mostraram-se favoráveis com a construção da unidade, por considerarem o projeto compatível com a demanda local e acessível em todos.",
+      "Os moradores residentes do Jardim Esperança mostraram-se favoráveis pela construção da unidade, por considerarem o projeto apto com a demanda e acessível a todos.",
+      "Os moradores residentes no Jardim Esperança mostraram-se favoráveis na construção da unidade, por considerarem o projeto compatível sobre a demanda local e acessível de todos."
+    ],
+    "correct_index": 0,
+    "explanation": "Na norma-padrão, as regências nominais corretas são: \"residente em\" (no Jardim Esperança), \"favorável a\" (à construção), \"compatível com\" (com a demanda) e \"acessível a\" (a todos). As demais alternativas trocam uma ou mais preposições exigidas pelos nomes.",
+    "legal_ref": "Gramática normativa: regência nominal de residente, favorável, compatível e acessível (Luft; Rocha Lima).",
+    "active": true
+  },
+  {
+    "id": "LP-320",
+    "discipline": "LP",
+    "topic_id": "LP-07",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "A enfermeira consultou um protocolo sanitário rigoroso que toda a equipe deve cumprir. A diretriz harmoniza-se com o plano municipal e indica a unidade de referência para a qual os usuários sintomáticos devem dirigir-se.",
+    "stem": "Assinale a alternativa que reúne as ideias do texto empregando corretamente as preposições antes dos pronomes relativos.",
+    "options": [
+      "O protocolo que a equipe obedeceu e a diretriz com a qual o plano é compatível indicam a unidade aonde os usuários se dirigiram.",
+      "O protocolo a que a equipe obedeceu e a diretriz que o plano é compatível indicam a unidade aonde os usuários se dirigiram.",
+      "O protocolo a que a equipe obedeceu e a diretriz com a qual o plano é compatível indicam a unidade onde os usuários se dirigiram.",
+      "O protocolo a que a equipe obedeceu e a diretriz com a qual o plano é compatível indicam a unidade aonde os usuários se dirigiram.",
+      "O protocolo em que a equipe obedeceu e a diretriz na qual o plano é compatível indicam a unidade onde os usuários se dirigiram."
+    ],
+    "correct_index": 3,
+    "explanation": "Quando há pronome relativo, a preposição exigida pelo termo regente migra para antes dele: \"obedecer a\" exige \"a que\"; \"compatível com\" exige \"com a qual\"; e \"dirigir-se a\" (verbo de movimento/destino) exige \"aonde\" (ou \"à qual\"), e não \"onde\" (reservado a verbos estáticos). Apenas D cumpre as três exigências.",
+    "legal_ref": "Gramática normativa: regência verbal e nominal com pronomes relativos e distinção entre onde e aonde (Bechara; Cunha & Cintra).",
+    "active": true
+  },
+  {
+    "id": "LP-321",
+    "discipline": "LP",
+    "topic_id": "LP-09",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "Com o objetivo de reforçar os estoques do hemocentro regional, a prefeitura lançou uma ação itinerante de incentivo à doação voluntária de sangue. As equipes explicam cada etapa do procedimento de maneira simples, sem cobrar nada dos participantes.",
+    "stem": "Assinale a alternativa que reescreve informações do texto respeitando integralmente as regras de emprego do acento indicativo de crase.",
+    "options": [
+      "A campanha passou à orientar novos doadores passo a passo e ampliou o acesso à doação voluntária sem cobrar taxa a ninguém.",
+      "A campanha passou a orientar novos doadores passo à passo e ampliou o acesso à doação voluntária sem cobrar taxa a ninguém.",
+      "A campanha passou a orientar novos doadores passo a passo e ampliou o acesso à doações voluntárias sem cobrar taxa a ninguém.",
+      "A campanha passou a orientar novos doadores passo a passo e ampliou o acesso à doação voluntária sem cobrar taxa a ninguém.",
+      "A campanha passou a orientar novos doadores passo a passo e ampliou o acesso a doação voluntária sem cobrar taxa à ninguém."
+    ],
+    "correct_index": 3,
+    "explanation": "A crase é proibida antes de verbo (\"a orientar\", erro em A), entre palavras repetidas (\"passo a passo\", erro em B), em \"a\" singular antes de substantivo plural (\"a doações\" ou \"às doações\", erro em C) e antes de pronome indefinido (\"a ninguém\", erro em E). É obrigatória em \"acesso à doação\" (preposição \"a\" + artigo \"a\"; teste: \"acesso ao serviço\").",
+    "legal_ref": "Gramática normativa: casos obrigatórios e proibidos de crase (Bechara; Cunha & Cintra).",
+    "active": true
+  },
+  {
+    "id": "LP-322",
+    "discipline": "LP",
+    "topic_id": "LP-09",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Para atender trabalhadores que chegam tarde ao bairro, a Secretaria Municipal de Saúde estendeu o expediente da farmácia central. O novo aviso afixado na entrada informa os dias da semana, o horário de atendimento noturno e o momento de início da retirada de senhas.",
+    "stem": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas do aviso: \"A farmácia funciona ___ noite, de segunda ___ sexta-feira, das 18h ___ 21h, mas a retirada de senhas foi marcada para ___ 17h30.\"",
+    "options": [
+      "à – a – às – as",
+      "a – à – às – às",
+      "à – à – as – as",
+      "à – a – as – às",
+      "a – a – às – as"
+    ],
+    "correct_index": 0,
+    "explanation": "1) \"à noite\": locução adverbial feminina exige crase; 2) \"de segunda a sexta-feira\": sem artigo em \"de segunda\", mantém-se o paralelismo sem crase em \"a sexta-feira\"; 3) \"das 18h às 21h\": horas exatas com paralelismo \"das... às...\" exigem crase; 4) \"para as 17h30\": após a preposição \"para\", não ocorre crase (há apenas o artigo \"as\").",
+    "legal_ref": "Gramática normativa: crase em locuções femininas, paralelismo e indicação de horas (Rocha Lima; Bechara).",
+    "active": true
+  },
+  {
+    "id": "LP-323",
+    "discipline": "LP",
+    "topic_id": "LP-09",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Ao final do turno, a enfermeira redigiu um encaminhamento formal dirigido à diretoria do ambulatório de especialidades. O documento tratava de uma consulta anterior realizada na UBS e solicitava prioridade de acolhimento para uma senhora idosa atendida pela equipe.",
+    "stem": "Assinale a alternativa que reproduz um trecho do encaminhamento com o sinal indicativo de crase empregado corretamente em todas as ocorrências.",
+    "options": [
+      "Encaminho à Vossa Senhoria o relatório referente àquela consulta e peço atenção especial à senhora atendida no setor.",
+      "Encaminho a Vossa Senhoria o relatório referente aquela consulta e peço atenção especial à senhora atendida no setor.",
+      "Encaminho a Vossa Senhoria o relatório que descreve àquela consulta e peço atenção especial à senhora atendida no setor.",
+      "Encaminho a Vossa Senhoria o relatório referente àquela consulta e peço que dê atenção especial à ela no setor.",
+      "Encaminho a Vossa Senhoria o relatório referente àquela consulta e peço atenção especial à senhora atendida no setor."
+    ],
+    "correct_index": 4,
+    "explanation": "Não ocorre crase antes do pronome de tratamento \"Vossa Senhoria\" (erro em A) nem antes do pronome pessoal \"ela\" (erro em D). \"Referente\" exige preposição \"a\", fundindo-se com \"aquela\" em \"àquela\" (falta crase em B); já \"descrever\" é VTD e não rege \"a\", proibindo \"àquela\" em C. Antes de \"senhora\" (exceção entre pronomes de tratamento, por admitir artigo), ocorre crase obrigatória em \"atenção especial à senhora atendida\".",
+    "legal_ref": "Gramática normativa: crase com pronomes demonstrativos e pronomes de tratamento (Cunha & Cintra; Bechara).",
+    "active": true
+  },
+  {
+    "id": "LP-324",
+    "discipline": "LP",
+    "topic_id": "LP-09",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "Na manhã de segunda-feira, a equipe de enfermagem revisou os prontuários de gestantes de alto risco, atualizou o painel de indicadores da unidade e repassou o relatório consolidado para a supervisão imediata antes do início das consultas.",
+    "stem": "Assinale a alternativa, inspirada na rotina descrita no texto, em que o emprego do sinal indicativo de crase é facultativo segundo a norma-padrão.",
+    "options": [
+      "A equipe dedicou-se à revisão minuciosa dos prontuários antes do turno.",
+      "A enfermeira entregou o relatório consolidado à sua supervisora logo após a reunião.",
+      "As consultas de pré-natal na unidade começam às 8 horas em ponto.",
+      "A adesão das gestantes cresceu à medida que a equipe ampliou as visitas domiciliares.",
+      "O documento técnico faz referência àquela atualização do painel de indicadores."
+    ],
+    "correct_index": 1,
+    "explanation": "A crase é facultativa em três casos clássicos: antes de pronome possessivo feminino singular adjetivo (\"a sua supervisora\" / \"à sua supervisora\", alternativa B), antes de nome próprio feminino e após a preposição \"até\". Nos demais itens, a crase é obrigatória: preposição + artigo feminino (A), hora exata (C), locução conjuntiva feminina (D) e preposição \"a\" + demonstrativo \"aquela\" (E).",
+    "legal_ref": "Gramática normativa: casos facultativos de crase (Bechara; Rocha Lima).",
+    "active": true
+  },
+  {
+    "id": "LP-325",
+    "discipline": "LP",
+    "topic_id": "LP-09",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "Depois de finalizar uma pós-graduação remota em saúde coletiva, a enfermeira viajou para participar de um seminário na capital federal. Ao desembarcar de volta em São Paulo, seguiu direto para a residência dos pais, localizada muito perto da praça central.",
+    "stem": "Assinale a alternativa que reescreve os fatos do texto empregando corretamente a crase nos casos especiais envolvendo topônimos e as palavras \"casa\" e \"distância\".",
+    "options": [
+      "Após concluir o curso à distância e viajar à Brasília, a enfermeira voltou à casa dos pais, localizada à distância de poucos metros da praça.",
+      "Após concluir o curso a distância e viajar à Jandira, a enfermeira voltou à casa para descansar antes do plantão.",
+      "Após concluir o curso a distância e viajar a Brasília, a enfermeira voltou à casa dos pais, localizada à distância de poucos metros da praça.",
+      "Após concluir o curso a distância e viajar a Bahia, a enfermeira voltou a casa dos pais, localizada a distância de poucos metros da praça.",
+      "Após concluir o curso à distância e viajar a Brasília, a enfermeira voltou a casa dos pais, localizada a distância de poucos metros da praça."
+    ],
+    "correct_index": 2,
+    "explanation": "Em C todas as regras estão corretas: \"a distância\" sem especificador não leva crase, mas \"à distância de poucos metros\" (especificada) exige crase; \"Brasília\" (e \"Jandira\") não admite artigo (\"volto de Brasília\" -> \"viajar a Brasília\"), enquanto \"Bahia\" exige artigo (\"volto da Bahia\" -> \"viajar à Bahia\", erro em D); \"casa\" sem especificador no sentido de próprio lar não leva crase (erro em B), mas especificada (\"à casa dos pais\") exige crase (erros em D e E).",
+    "legal_ref": "Gramática normativa: crase com topônimos e com as palavras casa, terra e distância (Cunha & Cintra; Bechara).",
+    "active": true
+  }
+]
