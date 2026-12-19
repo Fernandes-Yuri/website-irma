@@ -254,6 +254,7 @@
     $('#topic-sheet').hidden = true;
     $('#account-sheet').hidden = true;
     $('#export-sheet').hidden = true;
+    $('#password-sheet').hidden = true;
     document.documentElement.classList.remove('has-session');
     $('#view-login').hidden = false;
     $('#view-app').hidden = true;
@@ -274,13 +275,84 @@
     showLogin('Sua sessão expirou. Entre novamente.');
   });
 
-  // Password visibility toggle (eye)
-  $('#btn-toggle-pass').addEventListener('click', () => {
-    const inp = $('#login-pass');
-    const isPass = inp.type === 'password';
-    inp.type = isPass ? 'text' : 'password';
-    const use = $('#btn-toggle-pass use');
-    if (use) use.setAttribute('href', isPass ? '#i-eye-off' : '#i-eye');
+  // Password visibility toggle helper
+  function bindPassToggle(btnSel, inputSel) {
+    const btn = $(btnSel);
+    const inp = $(inputSel);
+    if (!btn || !inp) return;
+    btn.addEventListener('click', () => {
+      const isPass = inp.type === 'password';
+      inp.type = isPass ? 'text' : 'password';
+      const use = btn.querySelector('use');
+      if (use) use.setAttribute('href', isPass ? '#i-eye-off' : '#i-eye');
+    });
+  }
+  bindPassToggle('#btn-toggle-pass', '#login-pass');
+  bindPassToggle('#btn-toggle-reg-pass', '#reg-pass');
+  bindPassToggle('#btn-toggle-pw-new', '#pw-new');
+
+  // Auth mode tabs (Entrar | Criar conta)
+  function setAuthMode(mode) {
+    const isReg = mode === 'register';
+    $$('#auth-mode-tabs button').forEach((b) => b.classList.toggle('is-active', b.dataset.authMode === mode));
+    $('#login-form').hidden = isReg;
+    $('#register-form').hidden = !isReg;
+    $('#login-error').hidden = true;
+    $('#reg-error').hidden = true;
+    $('#auth-heading').textContent = isReg ? 'Criar sua conta gratuita' : 'Sua memória de estudos';
+    $('#auth-subtitle').textContent = isReg
+      ? 'Apenas um nome ou apelido e uma senha — sem e-mail e sem dados pessoais. Seu progresso fica salvo na nuvem.'
+      : 'Sem e-mail e sem dados pessoais — apenas seu nome e sua senha para salvar progresso, anotações, simulados e flashcards entre celular e computador.';
+  }
+  $('#auth-mode-tabs').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-auth-mode]');
+    if (b) setAuthMode(b.dataset.authMode);
+  });
+
+  $('#register-form').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const name = $('#reg-name').value.trim();
+    const password = $('#reg-pass').value;
+    const pass2 = $('#reg-pass2').value;
+    const errEl = $('#reg-error');
+    const btn = $('#reg-submit');
+    errEl.hidden = true;
+
+    if (name.length < 2) {
+      errEl.textContent = 'Informe um nome ou apelido com pelo menos 2 caracteres.';
+      errEl.hidden = false;
+      return;
+    }
+    if (password.length < 6) {
+      errEl.textContent = 'A senha precisa ter pelo menos 6 caracteres.';
+      errEl.hidden = false;
+      return;
+    }
+    if (password !== pass2) {
+      errEl.textContent = 'As duas senhas não coincidem. Confira e tente novamente.';
+      errEl.hidden = false;
+      return;
+    }
+    btn.disabled = true;
+    btn.textContent = 'Criando conta…';
+    try {
+      const res = await API.request('POST', '/v1/auth/register', {
+        name,
+        password,
+        device_label: navigator.userAgent.slice(0, 60)
+      });
+      await Store.clearAll().catch(() => {});
+      API.setToken(res.token);
+      $('#reg-pass').value = '';
+      $('#reg-pass2').value = '';
+      await bootAuthenticated();
+    } catch (err) {
+      errEl.textContent = err.message || 'Não foi possível criar a conta.';
+      errEl.hidden = false;
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'Criar conta e entrar';
+    }
   });
 
   $('#login-form').addEventListener('submit', async (ev) => {
@@ -347,6 +419,68 @@
   }));
   $('#acc-close').addEventListener('click', () => { $('#account-sheet').hidden = true; });
   $('#account-sheet').addEventListener('click', (e) => { if (e.target.id === 'account-sheet') $('#account-sheet').hidden = true; });
+
+  // Change password sheet
+  function openPasswordSheet() {
+    $('#account-sheet').hidden = true;
+    $('#pw-current').value = '';
+    $('#pw-new').value = '';
+    $('#pw-confirm').value = '';
+    $('#pw-error').hidden = true;
+    $('#pw-ok').hidden = true;
+    $('#password-sheet').hidden = false;
+  }
+  $('#btn-open-password').addEventListener('click', openPasswordSheet);
+  $('#pw-close').addEventListener('click', () => { $('#password-sheet').hidden = true; });
+  $('#password-sheet').addEventListener('click', (e) => { if (e.target.id === 'password-sheet') $('#password-sheet').hidden = true; });
+
+  $('#password-form').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const cur = $('#pw-current').value;
+    const next = $('#pw-new').value;
+    const conf = $('#pw-confirm').value;
+    const errEl = $('#pw-error');
+    const okEl = $('#pw-ok');
+    const btn = $('#pw-submit');
+    errEl.hidden = true;
+    okEl.hidden = true;
+
+    if (!cur) {
+      errEl.textContent = 'Informe sua senha atual.';
+      errEl.hidden = false;
+      return;
+    }
+    if (next.length < 6) {
+      errEl.textContent = 'A nova senha precisa ter pelo menos 6 caracteres.';
+      errEl.hidden = false;
+      return;
+    }
+    if (next !== conf) {
+      errEl.textContent = 'A confirmação da nova senha não confere.';
+      errEl.hidden = false;
+      return;
+    }
+    btn.disabled = true;
+    btn.textContent = 'Salvando…';
+    try {
+      await API.request('PUT', '/v1/auth/password', {
+        current_password: cur,
+        new_password: next
+      });
+      $('#pw-current').value = '';
+      $('#pw-new').value = '';
+      $('#pw-confirm').value = '';
+      vibrate(12);
+      okEl.textContent = 'Senha alterada com sucesso! Já pode usar sua nova senha nos próximos acessos.';
+      okEl.hidden = false;
+    } catch (err) {
+      errEl.textContent = err.message || 'Não foi possível alterar a senha.';
+      errEl.hidden = false;
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'Salvar nova senha';
+    }
+  });
 
   // Export PDF for AI (Gemini / ChatGPT) sheet
   function openExportSheet() {
