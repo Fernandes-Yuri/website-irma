@@ -254,6 +254,7 @@
     $('#topic-sheet').hidden = true;
     $('#account-sheet').hidden = true;
     $('#export-sheet').hidden = true;
+    document.documentElement.classList.remove('has-session');
     $('#view-login').hidden = false;
     $('#view-app').hidden = true;
     const errEl = $('#login-error');
@@ -262,6 +263,7 @@
   }
 
   function showApp() {
+    document.documentElement.classList.add('has-session');
     $('#view-login').hidden = true;
     $('#view-app').hidden = false;
   }
