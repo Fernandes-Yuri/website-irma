@@ -128,6 +128,9 @@
         <span>Prova: <strong>21/02/2027</strong> · 46 vagas</span>
         <span>PWA Offline + HTTPS</span>
       </div>
+      <button type="button" class="btn btn--outline btn--sm btn--block" id="btn-install-login" style="margin-top:0.75rem;" hidden>
+        <svg class="icon"><use href="#i-download"/></svg> <span id="btn-install-login-lbl">Instalar aplicativo no celular</span>
+      </button>
     </div>
   </section>
 
@@ -183,11 +186,14 @@
       <!-- ABA 1: INÍCIO / PAINEL -->
       <section class="panel-view" id="tab-painel">
         <div class="install-card" id="install-card" hidden>
-          <div>
-            <strong style="display:block;font-size:0.92rem;">Instalar no celular</strong>
-            <small class="muted" id="install-card-desc">Abra com 1 toque na tela inicial e estude offline.</small>
+          <div class="install-card__main">
+            <img class="brand-mark brand-mark--sm" src="assets/icons/icon-192.png?v=2" alt="" width="36" height="36">
+            <div style="min-width:0;flex:1;">
+              <strong style="display:block;font-size:0.93rem;" id="install-card-title">Adicionar à tela inicial</strong>
+              <small class="muted" id="install-card-desc">Abra como aplicativo em 1 toque e estude até offline.</small>
+            </div>
           </div>
-          <div style="display:flex;gap:0.4rem;flex-shrink:0;">
+          <div class="install-card__actions">
             <button type="button" class="btn btn--primary btn--sm" id="btn-install-now">Instalar</button>
             <button type="button" class="icon-btn icon-btn--ghost" id="btn-install-dismiss" aria-label="Dispensar"><svg class="icon"><use href="#i-x"/></svg></button>
           </div>
@@ -827,19 +833,26 @@
     </div>
   </div>
 
-  <!-- BOTTOM SHEET: GUIA DE INSTALAÇÃO IOS SAFARI -->
+  <!-- BOTTOM SHEET: GUIA UNIVERSAL DE INSTALAÇÃO PWA (iOS / Android / WhatsApp / Firefox) -->
   <div class="sheet-backdrop" id="ios-sheet" hidden>
-    <div class="sheet" role="dialog" aria-modal="true" aria-label="Instalar no iPhone">
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="install-guide-title">
       <div class="sheet__head">
-        <strong>Instalar no iPhone / iPad</strong>
+        <div>
+          <strong id="install-guide-title">Adicionar à tela inicial</strong>
+          <div class="small muted" id="install-guide-sub">Abra como aplicativo e estude offline</div>
+        </div>
         <button type="button" class="icon-btn icon-btn--ghost" id="ios-close" aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
       </div>
-      <div class="sheet__body">
-        <ol style="margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:0.65rem;">
+      <div class="sheet__body form-stack">
+        <ol id="install-guide-steps" style="margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:0.65rem;">
           <li>Toque no botão <strong>Compartilhar</strong> (quadrado com seta para cima) na barra inferior do Safari.</li>
           <li>Role a lista e toque em <strong>“Adicionar à Tela de Início”</strong>.</li>
-          <li>Toque em <strong>Adicionar</strong> no canto superior direito. O ícone aparecerá igual a um aplicativo!</li>
+          <li>Toque em <strong>Adicionar</strong> no canto superior direito. O ícone da Lâmpada aparecerá igual a um aplicativo!</li>
         </ol>
+        <button type="button" class="btn btn--outline btn--block" id="btn-copy-app-url" hidden>
+          Copiar link do aplicativo (enfermeira.web.app)
+        </button>
+        <p class="alert alert--ok" id="install-copy-msg" role="status" hidden></p>
       </div>
     </div>
   </div>
