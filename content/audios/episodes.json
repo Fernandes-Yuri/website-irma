@@ -1,0 +1,173 @@
+[
+  {
+    "id": "ep-01-edital",
+    "topic_id": null,
+    "discipline": null,
+    "title": "Panorama do Concurso 03/2026 (Edital VUNESP)",
+    "description": "Visao geral do cargo de Enfermeira SMS Jandira/SP: 46 vagas, salario, estrutura da prova objetiva e historico 2023.",
+    "voice": "Francisca",
+    "source": "static",
+    "static_path": "assets/audio_francisca.mp3",
+    "file_name": "ep-01-edital.mp3",
+    "order_index": 1,
+    "active": true,
+    "review_status": "approved",
+    "reviewed_by": "repositorio-original",
+    "reviewed_at": "2026-11-07",
+    "approved_script_sha256": "static",
+    "references": [
+      {
+        "norma": "Edital de Concurso Publico 03/2026 (PJAN2603 - Quadro da Saude)",
+        "fonte_oficial": "Fundacao VUNESP / Prefeitura Municipal de Jandira (pdfs/Edital_03_2026_VUNESP.pdf)"
+      },
+      {
+        "norma": "Edital 001/2023 e Classificacao Final I (20/07/2023)",
+        "fonte_oficial": "INDEPAC / Prefeitura Municipal de Jandira (pdfs/Edital_001_2023.pdf)"
+      },
+      {
+        "norma": "Leis Municipais de Jandira 152/1968, 919/1993, 1.638/2007, 1.775/2009 e 2.225/2018",
+        "fonte_oficial": "Citadas no Edital 03/2026 (regime estatutario, insalubridade e beneficios)"
+      }
+    ]
+  },
+  {
+    "id": "ep-02-sae-cofen-736",
+    "topic_id": "CE-01",
+    "discipline": "CE",
+    "title": "SAE e o Novo Processo de Enfermagem (COFEN 736/2024)",
+    "description": "As 5 etapas da Resolucao COFEN 736/2024, o que mudou frente a revogada 358/2009 e competencias privativas.",
+    "voice": "Carolina",
+    "engine": "generative",
+    "region": "us-east-1",
+    "source": "polly",
+    "file_name": "ep-02-sae-cofen-736.mp3",
+    "order_index": 2,
+    "active": true,
+    "review_status": "pending_review",
+    "reviewed_by": "",
+    "reviewed_at": "",
+    "approved_script_sha256": "",
+    "references": [
+      {
+        "norma": "Resolucao COFEN n 736/2024 (revogou a Resolucao COFEN n 358/2009)",
+        "fonte_oficial": "Conselho Federal de Enfermagem (cofen.gov.br) - 5 etapas do Processo de Enfermagem"
+      },
+      {
+        "norma": "Lei Federal n 7.498/1986 (Art. 11, inciso I)",
+        "fonte_oficial": "Planalto (planalto.gov.br) - Exercicio da Enfermagem e atividades privativas do enfermeiro"
+      },
+      {
+        "norma": "Ficha de Estudo CE-01 do repositorio",
+        "fonte_oficial": "content/topics/topics.json (id: CE-01)"
+      }
+    ]
+  },
+  {
+    "id": "ep-03-imunizacao-sp",
+    "topic_id": "CE-13",
+    "discipline": "CE",
+    "title": "PNI, Calendario de Vacinacao SP e Resolucoes SS-SP",
+    "description": "BCG, Hepatite B, vias e locais de administracao, PEI/CVE-SP e atualizacoes das Resolucoes SS-SP 131/2025 e 105/2026.",
+    "voice": "Carolina",
+    "engine": "generative",
+    "region": "us-east-1",
+    "source": "polly",
+    "file_name": "ep-03-imunizacao-sp.mp3",
+    "order_index": 3,
+    "active": true,
+    "review_status": "pending_review",
+    "reviewed_by": "",
+    "reviewed_at": "",
+    "approved_script_sha256": "",
+    "references": [
+      {
+        "norma": "Lei Federal n 6.259/1975 e Decreto n 78.231/1976",
+        "fonte_oficial": "Planalto - Programa Nacional de Imunizacoes (PNI)"
+      },
+      {
+        "norma": "Resolucao SS-SP n 131, de 16/07/2025 e Resolucao SS-SP n 105, de 26/05/2026",
+        "fonte_oficial": "Diario Oficial do Estado de Sao Paulo (DOE-SP) / PEI-CVE-SP"
+      },
+      {
+        "norma": "Instrucao Normativa do Calendario Nacional de Vacinacao (PNI vigente)",
+        "fonte_oficial": "Ministerio da Saude (gov.br/saude)"
+      },
+      {
+        "norma": "Ficha de Estudo CE-13 do repositorio",
+        "fonte_oficial": "content/topics/topics.json (id: CE-13)"
+      }
+    ]
+  },
+  {
+    "id": "ep-04-rede-frio-esavi",
+    "topic_id": "CE-14",
+    "discipline": "CE",
+    "title": "Cadeia de Frio (+2 °C a +8 °C), ESAVI e SS-SP 199/2024",
+    "description": "Conservacao de imunobiologicos, conduta diante de excursao de temperatura, notificacao de ESAVI e plano de contingencia.",
+    "voice": "Carolina",
+    "engine": "generative",
+    "region": "us-east-1",
+    "source": "polly",
+    "file_name": "ep-04-rede-frio-esavi.mp3",
+    "order_index": 4,
+    "active": true,
+    "review_status": "pending_review",
+    "reviewed_by": "",
+    "reviewed_at": "",
+    "approved_script_sha256": "",
+    "references": [
+      {
+        "norma": "Manual de Rede de Frio do Programa Nacional de Imunizacoes (5a ed.)",
+        "fonte_oficial": "Ministerio da Saude / SVS"
+      },
+      {
+        "norma": "Resolucao SS-SP n 199, de 09/08/2024",
+        "fonte_oficial": "DOE-SP / SES-SP - Funcionamento de servicos de vacinacao humana e manejo/notificacao de ESAVI"
+      },
+      {
+        "norma": "Manual de Vigilancia Epidemiologica de ESAVI",
+        "fonte_oficial": "Ministerio da Saude / PNI"
+      },
+      {
+        "norma": "Ficha de Estudo CE-14 do repositorio",
+        "fonte_oficial": "content/topics/topics.json (id: CE-14)"
+      }
+    ]
+  },
+  {
+    "id": "ep-05-notificacao-sp",
+    "topic_id": "CE-16",
+    "discipline": "CE",
+    "title": "Notificacao Compulsoria, Exantematicas e SS-SP 119/2026",
+    "description": "Prazos de notificacao imediata (24h) vs. semanal, bloqueio vacinal em sarampo/rubeola, SS-SP 119/2026 e Codigo Sanitario SP.",
+    "voice": "Carolina",
+    "engine": "generative",
+    "region": "us-east-1",
+    "source": "polly",
+    "file_name": "ep-05-notificacao-sp.mp3",
+    "order_index": 5,
+    "active": true,
+    "review_status": "pending_review",
+    "reviewed_by": "",
+    "reviewed_at": "",
+    "approved_script_sha256": "",
+    "references": [
+      {
+        "norma": "Resolucao SS-SP n 119, de 17/06/2026 (revogou a Resolucao SS-SP n 88/2024)",
+        "fonte_oficial": "DOE-SP / SES-SP - Lista Estadual de Doencas e Agravos de Notificacao Compulsoria"
+      },
+      {
+        "norma": "Lei Estadual n 10.083/1998 (Codigo Sanitario do Estado de Sao Paulo)",
+        "fonte_oficial": "ALESP (al.sp.gov.br)"
+      },
+      {
+        "norma": "Lei Federal n 6.259/1975 e Normas Tecnicas PEI/CVE-SP de Bloqueio Vacinal",
+        "fonte_oficial": "Planalto / CVE-SP (saude.sp.gov.br)"
+      },
+      {
+        "norma": "Fichas de Estudo CE-16 e CE-17 do repositorio",
+        "fonte_oficial": "content/topics/topics.json (ids: CE-16, CE-17)"
+      }
+    ]
+  }
+]

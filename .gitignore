@@ -25,3 +25,12 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+# Backend Go, Firebase cache, audios gerados e segredos locais
+.env
+*.env
+.firebase/
+backend/estudos-api*
+content/audios/out/
+__pycache__/
+*.pyc

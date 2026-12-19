@@ -1,0 +1,1239 @@
+[
+  {
+    "id": "CE-06",
+    "discipline": "CE",
+    "order_index": 6,
+    "title": "Urgências ginecológicas, obstétricas e psiquiátricas",
+    "priority": 2,
+    "summary_md": "### Reconheça a urgência antes de fechar o diagnóstico\nGestante com atraso menstrual, dor pélvica unilateral, sangramento e síncope exige avaliação imediata por possível **gravidez ectópica rota**. Pouco sangue visível não exclui hemorragia interna. Acione a equipe, avalie vias aéreas, respiração e circulação, monitore e prepare suporte conforme protocolo. Não aguarde o ultrassom para reconhecer instabilidade.\n### Na sala de parto\nSangramento crescente com útero amolecido sugere atonia. Quantifique perdas e acione o protocolo de hemorragia pós-parto. As medidas iniciais incluem massagem uterina na atonia, uterotônico, ácido tranexâmico e fluidos conforme protocolo, exame do trato genital e escalonamento. Investigue em paralelo os quatro T: tônus, trauma, tecido retido e trombina. Útero contraído com perda persistente pede busca de outras causas.\n### Pressão alta e convulsão\nApós 20 semanas, hipertensão com proteinúria ou disfunção de órgão-alvo sugere pré-eclâmpsia. Cefaleia persistente, escotomas e dor epigástrica são alertas. Convulsão nesse contexto pode indicar eclâmpsia, inclusive no puerpério. Proteja contra trauma, lateralize quando possível e garanta suporte respiratório. Sulfato de magnésio previne ou trata convulsões conforme indicação. Monitore respiração, diurese e reflexos. Na suspeita de toxicidade, interrompa a infusão, chame ajuda, apoie a ventilação e prepare gluconato de cálcio conforme protocolo.\n### Violência e crise psíquica\nOfereça privacidade e escuta sem julgamento. Não condicione assistência a boletim de ocorrência. Avalie lesões, profilaxias de IST, hepatite B e HIV, contracepção de emergência e notificações cabíveis. Inicie a PEP para HIV o quanto antes quando indicada.\nNa agitação, reduza estímulos, mantenha saída segura e use interlocutor único. Investigue hipóxia, hipoglicemia e intoxicação antes de atribuir o quadro a surto psicótico. Pergunte diretamente sobre ideação, plano e acesso a meios. Em risco iminente, mantenha acompanhamento contínuo, reduza o acesso a meios e acione a urgência.",
+    "key_points": [
+      "Útero flácido sugere atonia.",
+      "Gluconato de cálcio é o antídoto.",
+      "O limite para iniciar PEP é 72 horas.",
+      "Manter acompanhamento contínuo até assistência segura.",
+      "Útero flácido → Atonia"
+    ],
+    "legal_refs": [
+      "MS, Manual de Gestação de Alto Risco (2022), síndromes hipertensivas e hemorrágicas.",
+      "OMS, diretrizes consolidadas de hemorragia pós-parto (2025), pacote de primeira resposta.",
+      "Lei 12.845/2013, art. 3º, e MS, PCDT de PEP, início até 72 h.",
+      "MS, Guia de Acolhimento à Crise em Saúde Mental, desescalonamento verbal."
+    ],
+    "vunesp_traps": [
+      "Esperar exame na instabilidade.",
+      "Usar magnésio como único anti-hipertensivo.",
+      "Exigir boletim de ocorrência.",
+      "Deixar pessoa em risco iminente aguardar sozinha."
+    ],
+    "quick_tables": [
+      {
+        "title": "Prioridades",
+        "headers": [
+          "Achado",
+          "Hipótese",
+          "Resposta"
+        ],
+        "rows": [
+          [
+            "Útero flácido",
+            "Atonia",
+            "Protocolo de HPP"
+          ],
+          [
+            "Arreflexia sob magnésio",
+            "Toxicidade",
+            "Interromper e avaliar ventilação"
+          ],
+          [
+            "Síncope e atraso menstrual",
+            "Ectópica rota",
+            "Avaliação emergencial"
+          ],
+          [
+            "Agitação",
+            "Causa clínica ou psíquica",
+            "Segurança e avaliação"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-02",
+    "discipline": "CE",
+    "order_index": 2,
+    "title": "Fundamentos de enfermagem, administração e supervisão",
+    "priority": 2,
+    "summary_md": "### Do dado à decisão de supervisão\nAntes de interpretar sinais vitais, valide a medida. Confira repouso, posição, manguito compatível e braço apoiado na altura do coração para pressão arterial. Avalie frequência, ritmo e amplitude do pulso. Observe o padrão respiratório sem induzir mudança voluntária. Registre local de aferição da temperatura, suporte de oxigênio, perfusão e qualidade do sinal do oxímetro. Uma tendência de deterioração exige reavaliação clínica mesmo com uma leitura isolada aparentemente normal.\n### Calcule com unidades\nSe 250 mg estão em 5 mL, há 50 mg em cada mL. Uma prescrição de 150 mg corresponde a 3 mL. Converta gramas para miligramas antes de dividir e use o volume final informado após reconstituição. Confirme prescrição, identificação e limites de segurança antes de administrar.\nNo gotejamento, leia o fator do equipo. Para 600 mL em 5 horas, a bomba marca 120 mL/h. Em equipo de 20 gotas/mL, multiplique 600 por 20 e divida por 300 minutos. Obtenha 40 gotas/min. Com 60 microgotas/mL, o valor numérico por minuto coincide com o de mL/h.\n### Planeje a força de trabalho\nA Resolução COFEN 743/2024 revogou a 543/2017. Use o Parecer Normativo 1/2024 para o planejamento. Em internação, classifique pacientes, multiplique a média de cada categoria pelas horas correspondentes e some. Dez pacientes de cuidado mínimo e três intensivos demandam 94 horas em 24 horas. Esse total ainda não informa quantas pessoas contratar. Considere jornada, dias de funcionamento, composição profissional e índice de segurança técnica.\nNa supervisão educativa, observe o processo, discuta o desvio em ambiente reservado, demonstre a técnica e combine nova observação. Delegar exige avaliar competência e acompanhar a execução.",
+    "key_points": [
+      "O microgotas fornece 60 microgotas/mL.",
+      "Divida mg prescritos pela concentração em mg/mL.",
+      "O cuidado intensivo corresponde a 18 h por paciente/dia.",
+      "O índice de segurança técnica mínimo é 15%.",
+      "Volume → Dose pedida ÷ concentração"
+    ],
+    "legal_refs": [
+      "Parecer Normativo COFEN 1/2024, unidades de internação, horas por categoria e IST. Resolução 743/2024, art. 1º.",
+      "MS e Anvisa, Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos, dose e velocidade.",
+      "Lei 7.498/1986, arts. 11 e 15, organização e supervisão."
+    ],
+    "vunesp_traps": [
+      "Tratar horas totais como número de profissionais.",
+      "Usar horas no denominador de gotas por minuto.",
+      "Supor que todo equipo libera 20 gotas/mL."
+    ],
+    "quick_tables": [
+      {
+        "title": "Cálculos",
+        "headers": [
+          "Grandeza",
+          "Operação"
+        ],
+        "rows": [
+          [
+            "Volume",
+            "Dose pedida ÷ concentração"
+          ],
+          [
+            "Bomba em mL/h",
+            "Volume ÷ horas"
+          ],
+          [
+            "Gotas/min",
+            "mL × fator ÷ minutos"
+          ]
+        ]
+      },
+      {
+        "title": "Internação em 24 horas",
+        "headers": [
+          "Categoria",
+          "Horas por paciente"
+        ],
+        "rows": [
+          [
+            "Mínimo",
+            "4"
+          ],
+          [
+            "Intermediário",
+            "6"
+          ],
+          [
+            "Alta dependência",
+            "10"
+          ],
+          [
+            "Semi-intensivo",
+            "10"
+          ],
+          [
+            "Intensivo",
+            "18"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-12",
+    "discipline": "CE",
+    "order_index": 12,
+    "title": "Posicionamento e mobilização de pacientes",
+    "priority": 3,
+    "summary_md": "### Descreva o corpo antes de nomear a posição\nNa mobilização, identifique o objetivo, confira restrições clínicas e avalie consciência, força, dor, tolerância postural e dispositivos. Explique o movimento e combine como o paciente pode participar. Trave rodas e ajuste a altura do leito. Use recursos de transferência e ajuda compatíveis com a dependência. Evite arrastar a pele ou tracionar braços, cateteres e drenos.\nEm decúbito dorsal o dorso fica apoiado. No lateral, proteja trocânteres e maléolos. Em prona, o abdome fica voltado para o leito e é preciso proteger olhos, face, via aérea e conexões. Prona terapêutica em pessoa ventilada exige equipe treinada e protocolo.\n### Pressão e cisalhamento\nQuando o tronco desliza em leito elevado, planos profundos podem se deslocar em relação à pele. Aumentar a inclinação por rotina pode agravar cisalhamento. Ajuste a cabeceira à indicação clínica e reposicione com auxílio adequado. Alivie calcâneos, controle umidade e inspecione também pele sob dispositivos.\nA escala de Braden considera percepção sensorial, umidade, atividade, mobilidade, nutrição e fricção/cisalhamento. Menor escore exige maior atenção. O plano de mudança de posição depende do risco, superfície de apoio, tolerância e resposta da pele. Reavalie após mudança do estado clínico. Vermelhidão persistente sobre proeminência pede alívio de pressão e avaliação, sem massagem vigorosa.",
+    "key_points": [
+      "Menor pontuação indica maior risco.",
+      "Na prona o abdome fica voltado ao leito.",
+      "No Trendelenburg a cabeça fica abaixo dos pés.",
+      "Semi-Fowler → Tronco elevado cerca de 30 a 45°",
+      "Fowler → Elevação usual de 45 a 60°"
+    ],
+    "legal_refs": [
+      "Anvisa, Nota Técnica GVIMS/GGTES 05/2023, prevenção de lesão por pressão. Fundamentos de Enfermagem, posicionamento e mobilidade."
+    ],
+    "vunesp_traps": [
+      "Confundir prona com dorsal.",
+      "Definir frequência universal de mudança.",
+      "Inverter a escala de Braden."
+    ],
+    "quick_tables": [
+      {
+        "title": "Posições",
+        "headers": [
+          "Nome",
+          "Descrição"
+        ],
+        "rows": [
+          [
+            "Semi-Fowler",
+            "Tronco elevado cerca de 30 a 45°"
+          ],
+          [
+            "Fowler",
+            "Elevação usual de 45 a 60°"
+          ],
+          [
+            "Trendelenburg",
+            "Plano inclinado com cabeça abaixo dos pés"
+          ],
+          [
+            "Sims",
+            "Semiprona lateral com perna superior flexionada"
+          ],
+          [
+            "Litotomia",
+            "Dorsal com quadris fletidos e afastados, pernas apoiadas"
+          ],
+          [
+            "Genupeitoral",
+            "Apoio em joelhos e tórax"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-20",
+    "discipline": "CE",
+    "order_index": 20,
+    "title": "Cuidados paliativos na atenção primária",
+    "priority": 2,
+    "summary_md": "### Cuidar desde a identificação do sofrimento\nUma pessoa com câncer em tratamento deseja continuar trabalhando e dormir sem dor. A equipe de saúde da família pode iniciar cuidados paliativos enquanto mantém articulação com a oncologia. A Política Nacional de Cuidados Paliativos prevê início precoce, cuidado interdisciplinar e integração na rede. Inclua sofrimento físico, emocional, social e espiritual. Pergunte o que a pessoa considera uma melhora possível.\n### Plano de sintomas\nAvalie intensidade, localização, tipo de dor, impacto no sono e resposta às medidas anteriores. A escada analgésica clássica da OMS organiza não opioides, opioides fracos e opioides fortes, com adjuvantes quando cabíveis. A intensidade e a situação clínica orientam a escolha pela equipe. Não imponha passagem demorada por cada degrau diante de dor intensa.\nCom opioides, acompanhe sedação, respiração e funcionamento intestinal. Antecipe prevenção da constipação conforme prescrição. Dor abdominal com vômitos e distensão exige avaliação antes de tratar como constipação simples. Na dispneia, procure causas reversíveis, posicione para conforto e reduza ansiedade. A necessidade de oxigênio depende da avaliação e dos objetivos.\n### Conversa difícil\nNo SPIKES, prepare privacidade, explore a compreensão atual, peça permissão para informar, explique em pequenas partes, acolha a emoção e combine próximos passos. Uma pausa após a notícia pode ajudar mais que nova explicação. Confirme como incluir familiares, organize suporte ao cuidador e acompanhe o luto. Registre preferências para que plantões diferentes mantenham o plano acordado.",
+    "key_points": [
+      "A integração pode começar precocemente.",
+      "O convite identifica a preferência por informação.",
+      "Opioides podem provocar constipação.",
+      "S • ambiente → Preparar privacidade",
+      "P • percepção → O que já compreendeu?"
+    ],
+    "legal_refs": [
+      "Portaria GM/MS 3.681/2024, PNCP, princípios e atuação em rede.",
+      "MS, Manual de Cuidados Paliativos, 2ª ed., controle de sintomas e comunicação."
+    ],
+    "vunesp_traps": [
+      "Restringir paliativos às últimas horas.",
+      "Equiparar alívio do sofrimento a abandono.",
+      "Transmitir informação contra a vontade do paciente."
+    ],
+    "quick_tables": [
+      {
+        "title": "SPIKES",
+        "headers": [
+          "Passo",
+          "Pergunta ou ação"
+        ],
+        "rows": [
+          [
+            "S • ambiente",
+            "Preparar privacidade"
+          ],
+          [
+            "P • percepção",
+            "O que já compreendeu?"
+          ],
+          [
+            "I • convite",
+            "Quanto deseja saber?"
+          ],
+          [
+            "K • informação",
+            "Explicar aos poucos"
+          ],
+          [
+            "E • emoções",
+            "Reconhecer sentimentos"
+          ],
+          [
+            "S • estratégia",
+            "Combinar plano e resumo"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-21",
+    "discipline": "CE",
+    "order_index": 21,
+    "title": "Doenças crônicas não transmissíveis: prevenção e tratamento",
+    "priority": 2,
+    "summary_md": "### Risco compartilhado, acompanhamento individual\nO Plano de Dant 2021–2030 articula vigilância, promoção da saúde e atenção integral. Tabagismo, consumo nocivo de álcool, alimentação inadequada e inatividade física atravessam diferentes doenças. Uma ação coletiva pode melhorar acesso a alimentos saudáveis e espaços seguros, enquanto a consulta define metas alcançáveis com a pessoa. Compare resultados por território para detectar desigualdades.\n### Um retorno com falta de ar\nDiferencie limitação habitual de piora aguda. Dispneia importante em repouso, confusão ou dificuldade para falar exigem avaliação urgente. No acompanhamento estável, peça demonstração do inalador, confira disponibilidade e investigue sintomas noturnos, limitação funcional e exacerbações. Na asma, a variabilidade dos sintomas é importante. Na DPOC, pergunte por tabaco e exposição a fumaça de biomassa e articule confirmação por espirometria. Planeje cessação do tabagismo sem julgamento.\n### Metabolismo e rim\nNa obesidade, peça permissão para conversar sobre peso. Combine alimentação, atividade adequada, sono e metas funcionais. IMC é instrumento de classificação, insuficiente para expressar sozinho todo o risco individual.\nEm diabetes ou hipertensão, acompanhe função renal e albuminúria conforme protocolo. Uma filtração alterada em doença aguda pode refletir lesão recente. Para doença renal crônica, a anormalidade de estrutura ou função com repercussão na saúde precisa persistir por pelo menos três meses. Procure exames anteriores e estratifique risco, sem aguardar meses diante de deterioração rápida.",
+    "key_points": [
+      "A cronicidade renal requer pelo menos três meses.",
+      "A espirometria pós-broncodilatador avalia a obstrução persistente.",
+      "Peça demonstração do uso pelo paciente.",
+      "Asma → Sintomas noturnos e controle",
+      "DPOC → Exacerbações e exposições"
+    ],
+    "legal_refs": [
+      "MS, Plano de Ações Estratégicas para o Enfrentamento das Dant 2021–2030, fatores de risco.",
+      "MS, PCDT de Asma e de DPOC, controle e seguimento.",
+      "KDIGO 2024, definição e classificação da doença renal crônica."
+    ],
+    "vunesp_traps": [
+      "Confundir idade com fator modificável.",
+      "Concluir DRC por exame isolado.",
+      "Escalonar tratamento sem conferir técnica."
+    ],
+    "quick_tables": [
+      {
+        "title": "Seguimento",
+        "headers": [
+          "Condição",
+          "O que conferir"
+        ],
+        "rows": [
+          [
+            "Asma",
+            "Sintomas noturnos e controle"
+          ],
+          [
+            "DPOC",
+            "Exacerbações e exposições"
+          ],
+          [
+            "Obesidade",
+            "Risco cardiometabólico e funcionalidade"
+          ],
+          [
+            "DRC",
+            "Filtração e albuminúria"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-22",
+    "discipline": "CE",
+    "order_index": 22,
+    "title": "Atenção domiciliar e Saúde da Família",
+    "priority": 2,
+    "summary_md": "### Escolha a modalidade pelo cuidado necessário\nAtenção domiciliar depende de indicação clínica e de condições para cuidado seguro. Na alta, investigue mobilidade, acesso ao serviço, estabilidade, frequência de intervenções e necessidade de tecnologia. Ouça usuário e cuidador. Identifique barreiras de acesso, água, energia, espaço, armazenamento e possibilidade de apoio. Dificuldade de transporte, isoladamente, não determina a modalidade.\n### Três cenários\nUma pessoa restrita ao lar com condição crônica estável e acompanhamento espaçado pode ficar em AD1 pela atenção primária. Se a alta exige cuidados multiprofissionais transitórios e intensificados, pelo menos semanais, avalie AD2. Se há necessidade adicional de equipamentos ou procedimentos de maior complexidade, avalie AD3. As modalidades AD2 e AD3 mobilizam o Serviço de Atenção Domiciliar do Melhor em Casa, com articulação da rede. A equipe de referência territorial mantém vínculo.\n### Visita que produz um plano\nAntes da visita, a enfermeira revisa prontuário e combina objetivos com a equipe. No domicílio, pede autorização, observa execução de cuidados e avalia feridas, medicamentos, alimentação, risco de quedas e sobrecarga. Uma orientação bem compreendida pode ser demonstrada novamente pelo cuidador. Combine sinais de alerta, destino em urgência e data de retorno.\nO agente comunitário de saúde contribui com vínculo, acompanhamento territorial e comunicação de mudanças. A tradição do PACS ajuda a compreender esse papel. Avaliação de enfermagem, decisões clínicas e supervisão permanecem com os profissionais habilitados. Registre responsabilidades de cada ponto da rede e reavalie a modalidade se a demanda mudar.",
+    "key_points": [
+      "A APS responde pela AD1.",
+      "Os cuidados da AD2 são no mínimo semanais.",
+      "O SAD atua em AD2 e AD3.",
+      "AD1 → Estabilidade e menor intensidade",
+      "AD2 → Intensificação transitória"
+    ],
+    "legal_refs": [
+      "Portaria GM/MS 3.005/2024, redação dos arts. 538 a 540 da Portaria de Consolidação 5/2017.",
+      "PNAB, Portaria 2.436/2017, atribuições de enfermeiro e ACS."
+    ],
+    "vunesp_traps": [
+      "Classificar pelo diagnóstico isolado.",
+      "Desvincular da APS quem entra no SAD.",
+      "Delegar a prescrição de enfermagem ao ACS."
+    ],
+    "quick_tables": [
+      {
+        "title": "Modalidades",
+        "headers": [
+          "Nível",
+          "Pista",
+          "Referência"
+        ],
+        "rows": [
+          [
+            "AD1",
+            "Estabilidade e menor intensidade",
+            "APS"
+          ],
+          [
+            "AD2",
+            "Intensificação transitória",
+            "SAD"
+          ],
+          [
+            "AD3",
+            "Maior complexidade tecnológica ou procedimental",
+            "SAD"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-23",
+    "discipline": "CE",
+    "order_index": 23,
+    "title": "Política Nacional de Humanização (PNH)",
+    "priority": 2,
+    "summary_md": "### Acolhimento atravessa o atendimento inteiro\nNa recepção de uma UBS, uma usuária pede renovação de receita e relata falta de ar. Acolher inclui ouvir a demanda explícita, reconhecer risco e oferecer resposta responsável. A classificação de risco organiza prioridades conforme gravidade e vulnerabilidade, com reavaliação se o quadro mudar. Não se encerra o acolhimento ao entregar uma senha.\n### Princípios da PNH\nTransversalidade amplia comunicação entre grupos e saberes. Indissociabilidade entre atenção e gestão significa que escala, fluxo e condições de trabalho afetam diretamente o cuidado. Protagonismo, corresponsabilidade e autonomia incluem usuários, gestores e trabalhadores na produção das decisões.\n### Da diretriz ao dispositivo\nClínica ampliada considera história, vínculos e projeto de vida junto ao diagnóstico. Um Projeto Terapêutico Singular pode reunir análise compartilhada, definição negociada de metas, distribuição de responsabilidades e reavaliação. O usuário participa da construção. A cogestão pode tomar forma em colegiado que decide sobre o processo de trabalho.\nAmbiência inclui privacidade, acessibilidade, relações e organização do espaço. Trocar a pintura sem garantir conversa confidencial é insuficiente. A visita aberta favorece vínculos com a rede afetiva, respeitando escolha, segurança e privacidade. Valorizar o trabalhador envolve criar condições de participação real e análise das dificuldades do serviço.",
+    "key_points": [
+      "Transversalidade amplia a comunicação.",
+      "O PTS organiza o cuidado singular.",
+      "Acolhimento é responsabilidade compartilhada pela equipe.",
+      "Atenção e gestão são indissociáveis.",
+      "Transversalidade → Diálogo entre áreas"
+    ],
+    "legal_refs": [
+      "MS, HumanizaSUS, Documento Base para Gestores e Trabalhadores, princípios, diretrizes e dispositivos."
+    ],
+    "vunesp_traps": [
+      "Tratar acolhimento como balcão.",
+      "Reduzir ambiência à decoração.",
+      "Confundir PTS com prescrição uniprofissional."
+    ],
+    "quick_tables": [
+      {
+        "title": "Da ideia à ação",
+        "headers": [
+          "Conceito",
+          "Exemplo"
+        ],
+        "rows": [
+          [
+            "Transversalidade",
+            "Diálogo entre áreas"
+          ],
+          [
+            "Cogestão",
+            "Colegiado gestor"
+          ],
+          [
+            "Clínica ampliada",
+            "Projeto Terapêutico Singular"
+          ],
+          [
+            "Ambiência",
+            "Privacidade e circulação"
+          ],
+          [
+            "Vínculo",
+            "Visita aberta"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-24",
+    "discipline": "CE",
+    "order_index": 24,
+    "title": "Vigilância em saúde, indicadores e diagnóstico comunitário",
+    "priority": 3,
+    "summary_md": "### Do mapa do território à ação local\nTerritorializar exige conhecer população, circulação, redes de apoio, riscos e barreiras. Adscrição vincula pessoas e famílias a uma equipe de referência, com responsabilidade sanitária ao longo do tempo. Um mapa inteligente reúne microáreas, equipamentos sociais, recursos comunitários, pontos de risco e informações atualizadas. Proteja identidades ao compartilhar dados em reuniões abertas.\n### Construa o diagnóstico\nNa estimativa rápida, combine registros disponíveis, observação direta do território e entrevistas com informantes-chave. Se o cadastro mostra baixa frequência de doença respiratória perto de uma área industrial, verifique acesso à unidade e possível sub-registro antes de concluir que o risco é baixo. A percepção comunitária ajuda a interpretar os indicadores.\n### Compare com denominadores\nVinte casos em 200 moradores representam 10%. Trinta em 600 representam 5%. O segundo território demanda mais atendimentos em número absoluto e o primeiro tem maior proporção. Use período e definição de caso equivalentes. Cruze essas informações com a capacidade da equipe e com vulnerabilidades.\nPriorize por magnitude, gravidade, possibilidade de intervenção e relevância para os moradores. Transforme a prioridade em meta mensurável com prazo, responsável e fonte de dados. Reavalie junto à comunidade e atualize o mapa após mudanças no território.",
+    "key_points": [
+      "Adscrição estabelece vínculo territorial com equipe de referência.",
+      "A estimativa rápida combina três fontes.",
+      "Relacione os casos à população correspondente.",
+      "Territorializar → Mapa atualizado",
+      "Ouvir e observar → Hipóteses locais"
+    ],
+    "legal_refs": [
+      "PNAB, Portaria 2.436/2017, territorialização e população adscrita. MS, planejamento local em saúde e estimativa rápida."
+    ],
+    "vunesp_traps": [
+      "Usar apenas o mapa geográfico.",
+      "Comparar riscos por contagem absoluta.",
+      "Divulgar identificação de famílias vulneráveis."
+    ],
+    "quick_tables": [
+      {
+        "title": "Diagnóstico local",
+        "headers": [
+          "Etapa",
+          "Produto"
+        ],
+        "rows": [
+          [
+            "Territorializar",
+            "Mapa atualizado"
+          ],
+          [
+            "Ouvir e observar",
+            "Hipóteses locais"
+          ],
+          [
+            "Comparar",
+            "Indicador com denominador"
+          ],
+          [
+            "Planejar",
+            "Meta, responsável e prazo"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-25",
+    "discipline": "CE",
+    "order_index": 25,
+    "title": "Educação em saúde, trabalho com grupos e equipe multiprofissional",
+    "priority": 2,
+    "summary_md": "### Comece pelo problema vivido\nNa educação popular, a equipe parte dos saberes e condições concretas das pessoas. Num grupo sobre alimentação, pergunte o que se compra no bairro, quais preparações são possíveis e como os custos afetam escolhas. Construam alternativas e combinem uma experiência para o próximo encontro. O modelo tradicional privilegia transmissão vertical e pode deixar de identificar obstáculos.\n### Grupo operativo\nPara Pichon-Rivière, a tarefa orienta a atividade. A tarefa explícita pode ser elaborar um plano de autocuidado. A dimensão implícita envolve elaborar ansiedades e obstáculos que dificultam aprender e cooperar. O coordenador favorece reflexão e circulação da palavra. Silêncio e conflitos podem ser analisados com o grupo em vez de rotular participantes.\n### Aprender no trabalho\nEducação continuada inclui atualização por cursos e treinamentos. Educação permanente em saúde toma problemas do próprio trabalho como ponto de partida para transformar práticas. A diferença está na lógica pedagógica. Um encontro semanal expositivo pode continuar sendo apenas atualização.\nNo apoio matricial, especialistas compartilham discussão de casos, consultas e construção de planos com a equipe de referência. As eMulti ampliam o cuidado na APS com ações assistenciais e técnico-pedagógicas. Pactue responsabilidades e retorno. Um encaminhamento sem diálogo interrompe a oportunidade de aprendizagem compartilhada.",
+    "key_points": [
+      "A tarefa organiza o grupo operativo.",
+      "Problemas do trabalho orientam a aprendizagem.",
+      "Apoio matricial compartilha o cuidado.",
+      "Popular → Diálogo com saberes locais",
+      "Continuada → Atualização de conhecimentos"
+    ],
+    "legal_refs": [
+      "Portaria GM/MS 2.761/2013, educação popular e diálogo.",
+      "Pichon-Rivière, O processo grupal, grupo operativo e tarefa.",
+      "Portaria 1.996/2007, educação permanente. Portaria GM/MS 635/2023, eMulti e apoio matricial."
+    ],
+    "vunesp_traps": [
+      "Classificar todo curso periódico como educação permanente.",
+      "Transferir todo o caso à eMulti.",
+      "Confundir coordenação com monopolizar a fala."
+    ],
+    "quick_tables": [
+      {
+        "title": "Estratégias",
+        "headers": [
+          "Estratégia",
+          "Pista"
+        ],
+        "rows": [
+          [
+            "Popular",
+            "Diálogo com saberes locais"
+          ],
+          [
+            "Continuada",
+            "Atualização de conhecimentos"
+          ],
+          [
+            "Permanente",
+            "Mudança a partir do trabalho"
+          ],
+          [
+            "Matriciamento",
+            "Responsabilidade compartilhada"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-26",
+    "discipline": "CE",
+    "order_index": 26,
+    "title": "Organização e gestão dos serviços de saúde",
+    "priority": 2,
+    "summary_md": "### Escolha o indicador que responde à pergunta\nPlanejar define objetivos. Organizar distribui pessoas, insumos e responsabilidades. Dirigir envolve comunicação, orientação e liderança. Controlar compara desempenho com o padrão e alimenta nova decisão.\n### PDCA na prática\nDiante de faltas recorrentes de material, investigue consumo, prazo de reposição e perdas. Em Plan, estabeleça meta e método. Em Do, teste novo fluxo em uma unidade. Em Check, compare resultados com a meta. Em Act, padronize a mudança efetiva ou corrija o problema e reinicie o ciclo. Verificar a diferença e agir sobre ela são momentos distintos.\n### Unidade e período\nPara taxa de ocupação, some pacientes-dia e divida por leitos-dia operacionais do mesmo período. Multiplique por 100. A média de permanência usa saídas como denominador. No absenteísmo por horas, explicite horas de ausência e horas previstas para o mesmo grupo. Dados de períodos diferentes distorcem conclusões.\n### Auditoria e estoque\nA auditoria de enfermagem verifica conformidade e qualidade com critérios documentados, identifica riscos e orienta melhorias. A análise concorrente ocorre durante a assistência e permite correção oportuna. A retrospectiva revisa registros após o cuidado. Preserve confidencialidade e documente evidências.\nEm estoque, estime consumo durante o prazo de entrega e acrescente reserva de segurança. Se o consumo diário é de oito unidades e a entrega leva cinco dias, 40 unidades cobrem a espera. Com reserva de dez, o ponto de pedido é 50. Priorize a saída dos materiais com validade mais próxima.",
+    "key_points": [
+      "Check compara resultado e meta.",
+      "O denominador é o número de saídas.",
+      "A auditoria concorrente ocorre durante a assistência.",
+      "Ocupação (%) → 100 × pacientes-dia ÷ leitos-dia operacionais",
+      "Permanência média → Pacientes-dia ÷ saídas"
+    ],
+    "legal_refs": [
+      "MS, Padronização da Nomenclatura do Censo Hospitalar, ocupação e permanência.",
+      "Resolução COFEN 720/2023, alterada pela 733/2023, auditoria de enfermagem.",
+      "Administração em enfermagem, ciclo PDCA, ponto de pedido e absenteísmo."
+    ],
+    "vunesp_traps": [
+      "Usar admissões como denominador de ocupação.",
+      "Confundir Check com Act.",
+      "Esperar estoque zero para comprar."
+    ],
+    "quick_tables": [
+      {
+        "title": "Gestão",
+        "headers": [
+          "Indicador",
+          "Fórmula"
+        ],
+        "rows": [
+          [
+            "Ocupação (%)",
+            "100 × pacientes-dia ÷ leitos-dia operacionais"
+          ],
+          [
+            "Permanência média",
+            "Pacientes-dia ÷ saídas"
+          ],
+          [
+            "Absenteísmo por horas (%)",
+            "100 × horas ausentes ÷ previstas"
+          ],
+          [
+            "Ponto de pedido",
+            "Consumo no prazo de entrega + segurança"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-01",
+    "discipline": "PS",
+    "order_index": 1,
+    "title": "Fundamentos do direito à saúde e Reforma Sanitária Brasileira",
+    "priority": 2,
+    "summary_md": "### Como uma reivindicação social virou direito\nNos anos 1970 e 1980, o movimento sanitário reuniu profissionais, pesquisadores e movimentos sociais na crítica à fragmentação do atendimento. A assistência previdenciária privilegiava trabalhadores vinculados ao sistema. A proposta da Reforma Sanitária conectava democratização, participação popular e acesso para todos.\n### Leia a linha do tempo\nEm 1986, a 8ª Conferência Nacional de Saúde discutiu saúde como direito, reformulação do sistema e financiamento. O conceito ampliado relaciona condições de vida, renda, moradia, alimentação, educação e trabalho ao processo saúde-doença. As propostas influenciaram a Constituinte. A Constituição de 1988 deu fundamento jurídico ao SUS, regulamentado pelas leis orgânicas em 1990.\n### Aplique os artigos\nSe um município exige carteira assinada como condição para atender, confronte a medida com a universalidade do art. 196. Se a questão descreve fiscalização de prestador privado, o art. 197 reconhece relevância pública das ações e serviços e atribui regulação ao poder público. O art. 198 organiza a rede. O 199 cuida da participação privada.\nO art. 200 reúne atribuições como executar vigilâncias, ordenar a formação de recursos humanos em saúde e colaborar na proteção ambiental, inclusive do trabalho. Ordenar formação não significa que o SUS ministre sozinho todos os cursos.",
+    "key_points": [
+      "A 8ª CNS ocorreu em 1986.",
+      "O art. 196 estabelece o direito universal.",
+      "O art. 200 lista atribuições do SUS.",
+      "1986 → 8ª CNS",
+      "1988 → Constituição"
+    ],
+    "legal_refs": [
+      "CF/1988, arts. 196 a 200, direito, organização e competências.",
+      "CNS, Relatório Final da 8ª Conferência Nacional de Saúde, 1986."
+    ],
+    "vunesp_traps": [
+      "Atribuir força de lei ao relatório.",
+      "Condicionar acesso à contribuição.",
+      "Excluir fiscalização sobre o privado."
+    ],
+    "quick_tables": [
+      {
+        "title": "Marcos",
+        "headers": [
+          "Ano",
+          "Evento"
+        ],
+        "rows": [
+          [
+            "1986",
+            "8ª CNS"
+          ],
+          [
+            "1988",
+            "Constituição"
+          ],
+          [
+            "1990",
+            "Leis 8.080 e 8.142"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-02",
+    "discipline": "PS",
+    "order_index": 2,
+    "title": "Criação, princípios e diretrizes do SUS",
+    "priority": 1,
+    "summary_md": "### Princípio doutrinário ou diretriz constitucional\nA classificação didática separa valores que orientam o acesso das formas de organizar a rede. Universalidade responde a quem tem direito. Integralidade orienta a articulação de promoção, prevenção, tratamento e reabilitação. Equidade pede reconhecer necessidades diferentes, criando condições para reduzir desigualdades injustas.\n### Situações de prova\nGarantir consulta independentemente da renda exemplifica universalidade. Reservar transporte para quem enfrenta barreiras geográficas promove equidade. Coordenar vacinação, tratamento e reabilitação segundo as necessidades da pessoa expressa integralidade.\nDescentralização distribui responsabilidades entre as esferas, com direção única em cada uma. A União dirige por meio do Ministério da Saúde. Estados, Distrito Federal e municípios têm suas secretarias ou órgãos equivalentes. Regionalização articula serviços em determinado território. Hierarquização considera níveis de complexidade. Participação comunitária inclui atuação em conselhos e conferências.\n### Cuidado com a literalidade\nQuando o comando diz “segundo o art. 198”, retorne ao texto constitucional. As diretrizes são descentralização com direção única, atendimento integral com prioridade preventiva sem prejuízo da assistência e participação da comunidade. A rede regionalizada e hierarquizada aparece no caput. A integralidade pode aparecer como princípio na classificação doutrinária e como diretriz de atendimento na Constituição.",
+    "key_points": [
+      "Universalidade garante acesso a todos.",
+      "Equidade considera desigualdades de necessidade.",
+      "O Ministério da Saúde exerce a direção federal.",
+      "A direção é única em cada esfera.",
+      "Acesso para todos → Universalidade"
+    ],
+    "legal_refs": [
+      "CF/1988, art. 198, caput e incisos I a III. Lei 8.080/1990, arts. 7º e 9º."
+    ],
+    "vunesp_traps": [
+      "Confundir equidade com oferta idêntica.",
+      "Tratar descentralização como ausência de coordenação.",
+      "Substituir a lista constitucional pela classificação didática."
+    ],
+    "quick_tables": [
+      {
+        "title": "Como identificar",
+        "headers": [
+          "Pista",
+          "Conceito"
+        ],
+        "rows": [
+          [
+            "Acesso para todos",
+            "Universalidade"
+          ],
+          [
+            "Remover barreiras desiguais",
+            "Equidade"
+          ],
+          [
+            "Articular cuidados",
+            "Integralidade"
+          ],
+          [
+            "Direção em cada esfera",
+            "Descentralização"
+          ],
+          [
+            "Fluxos territoriais",
+            "Regionalização"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-07",
+    "discipline": "PS",
+    "order_index": 7,
+    "title": "Vigilância em saúde e emergências sanitárias",
+    "priority": 1,
+    "summary_md": "### Reconheça o objeto de cada vigilância\nA Política Nacional de Vigilância em Saúde orienta ações contínuas no território. Coletar dados é apenas parte do trabalho. Análise, interpretação e comunicação devem orientar intervenções sobre riscos, doenças e condições de vida.\n### Um surto, vários olhares\nApós uma enchente, famílias adoecem e trabalhadores da limpeza relatam exposição à água contaminada. A vigilância epidemiológica descreve casos por tempo, lugar e pessoa. A ambiental avalia qualidade da água e outros fatores ambientais. A sanitária pode inspecionar estabelecimentos que produzem alimentos. A saúde do trabalhador investiga o processo de trabalho e as condições de proteção. Um mesmo evento mobiliza diferentes áreas.\n### Emergência e competência\nAlerta local, declaração nacional e reconhecimento internacional têm autoridades e critérios distintos. A ESPIN brasileira pode decorrer de situação epidemiológica, desastre ou desassistência que exija resposta urgente. O ato é do Ministro da Saúde nos termos do Decreto 7.616/2011.\nNo Regulamento Sanitário Internacional, a ESPII envolve evento extraordinário com risco de propagação internacional e possível necessidade de resposta coordenada. A decisão é do Diretor-Geral da OMS, considerado o assessoramento do Comitê de Emergência. Não espere declaração formal para notificar, investigar e proteger a população conforme o fluxo aplicável.",
+    "key_points": [
+      "A Resolução CNS 588/2018 instituiu a PNVS.",
+      "A declaração de ESPIN cabe ao Ministro da Saúde.",
+      "O Diretor-Geral da OMS determina a ESPII.",
+      "A saúde do trabalhador investiga riscos do trabalho.",
+      "Epidemiológica → Distribuição de agravos"
+    ],
+    "legal_refs": [
+      "Resolução CNS 588/2018, PNVS, arts. 2º a 4º.",
+      "Decreto 7.616/2011, arts. 2º a 4º, ESPIN.",
+      "Regulamento Sanitário Internacional, arts. 1º e 12, ESPII."
+    ],
+    "vunesp_traps": [
+      "Reduzir PNVS à epidemiologia.",
+      "Atribuir ESPII ao ministro nacional.",
+      "Esperar declaração para agir."
+    ],
+    "quick_tables": [
+      {
+        "title": "Quatro vigilâncias",
+        "headers": [
+          "Área",
+          "Objeto"
+        ],
+        "rows": [
+          [
+            "Epidemiológica",
+            "Distribuição de agravos"
+          ],
+          [
+            "Sanitária",
+            "Riscos de produtos e serviços"
+          ],
+          [
+            "Ambiental",
+            "Fatores ambientais"
+          ],
+          [
+            "Trabalhador",
+            "Processos de trabalho"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-09",
+    "discipline": "PS",
+    "order_index": 9,
+    "title": "Promoção da saúde, equidade e políticas intersetoriais",
+    "priority": 2,
+    "summary_md": "### Quem encontra barreiras para cuidar da saúde\nPromoção da saúde amplia condições para viver bem e participar de decisões. Prevenção dirige esforços a riscos ou doenças específicas. As duas podem coexistir. Uma campanha de vacinação previne doenças. Moradores, transporte e urbanismo que negociam rotas seguras para caminhada realizam ação intersetorial de promoção.\n### Camadas de determinantes\nNo modelo de Dahlgren e Whitehead, características individuais ficam no centro, seguidas por estilos de vida, redes sociais e comunitárias, condições de vida e trabalho e contexto socioeconômico, cultural e ambiental geral. A escolha de alimentos depende também de renda, preço e oferta local. Culpabilizar a pessoa apaga essas condições.\n### Na unidade\nPara enfrentar o racismo institucional, qualifique o registro autodeclarado de raça/cor e compare acesso e desfechos. Respeite nome social, privacidade e necessidades específicas da população LGBTQIAPN+. Para pessoas em situação de rua, articule Consultório na Rua, UBS e assistência social sem fazer do endereço uma barreira. Para populações do campo, da floresta e das águas, considere trajetos, sazonalidade e exposições ocupacionais.\nAcompanhe cobertura e qualidade por grupo. Uma média municipal melhor pode esconder piora em uma comunidade. Planeje com os moradores e acompanhe a distribuição dos benefícios.",
+    "key_points": [
+      "Intersetorialidade articula políticas de setores diferentes.",
+      "Apoio de vizinhos integra redes comunitárias.",
+      "Equidade orienta redução de desigualdades injustas.",
+      "Estilo de vida → Prática de atividade física",
+      "Rede social → Apoio de vizinhos"
+    ],
+    "legal_refs": [
+      "Portaria de Consolidação GM/MS 2/2017, Anexo I, PNPS, equidade e intersetorialidade.",
+      "Dahlgren e Whitehead, modelo de determinantes sociais em camadas."
+    ],
+    "vunesp_traps": [
+      "Equiparar promoção a palestra.",
+      "Tratar território como escolha individual.",
+      "Usar média global como prova de equidade."
+    ],
+    "quick_tables": [
+      {
+        "title": "DSS",
+        "headers": [
+          "Camada",
+          "Exemplo"
+        ],
+        "rows": [
+          [
+            "Estilo de vida",
+            "Prática de atividade física"
+          ],
+          [
+            "Rede social",
+            "Apoio de vizinhos"
+          ],
+          [
+            "Vida e trabalho",
+            "Moradia e emprego"
+          ],
+          [
+            "Contexto geral",
+            "Política econômica"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-10",
+    "discipline": "PS",
+    "order_index": 10,
+    "title": "Saúde digital, telessaúde e inovação no SUS",
+    "priority": 3,
+    "summary_md": "### O que muda quando o atendimento é remoto\nA telessaúde inclui prestação de serviços de saúde a distância com tecnologias de informação e comunicação. A Lei 14.510/2022 inseriu regras gerais na Lei 8.080. O profissional avalia se a modalidade é adequada ao caso e pode indicar atendimento presencial. A pessoa pode recusar o formato remoto e solicitar atendimento presencial.\n### Antes da consulta\nConfirme identidade e condições de privacidade, explique limites, obtenha consentimento livre e esclarecido e registre a interação. Se o exame físico necessário não puder ser realizado ou surgirem sinais de urgência, organize acesso presencial adequado. A autorização legal nacional não amplia competências profissionais. A dispensa de inscrição secundária refere-se à atuação em outra jurisdição exclusivamente por telessaúde.\n### Diferencie os sistemas\nA estratégia e-SUS APS apoia a produção de informações na atenção primária, incluindo o Prontuário Eletrônico do Cidadão. A Rede Nacional de Dados em Saúde permite intercâmbio padronizado de informações entre sistemas. Meu SUS Digital oferece ao cidadão acesso a informações e serviços disponíveis. Um aplicativo de consulta não substitui o registro clínico.\nDados de saúde são sensíveis na LGPD. Use canais autorizados, limite o acesso à finalidade e registre o necessário. Consentir em uma consulta não autoriza divulgação em grupos ou uso publicitário. O tratamento de dados em saúde também pode ter outras bases legais específicas.",
+    "key_points": [
+      "A recusa do atendimento remoto é direito do paciente.",
+      "A RNDS viabiliza interoperabilidade.",
+      "Dados de saúde identificáveis são sensíveis.",
+      "e-SUS APS → Registro e informação na APS",
+      "RNDS → Interoperabilidade"
+    ],
+    "legal_refs": [
+      "Lei 14.510/2022, Lei 8.080/1990, arts. 26-A a 26-H, telessaúde.",
+      "LGPD, arts. 5º, II, 6º e 11, dados sensíveis.",
+      "MS, Estratégia e-SUS APS, RNDS e Meu SUS Digital."
+    ],
+    "vunesp_traps": [
+      "Confundir consentimento para cuidado e divulgação.",
+      "Impor atendimento remoto.",
+      "Confundir RNDS com aplicativo."
+    ],
+    "quick_tables": [
+      {
+        "title": "Ferramentas",
+        "headers": [
+          "Nome",
+          "Finalidade"
+        ],
+        "rows": [
+          [
+            "e-SUS APS",
+            "Registro e informação na APS"
+          ],
+          [
+            "RNDS",
+            "Interoperabilidade"
+          ],
+          [
+            "Meu SUS Digital",
+            "Acesso do cidadão"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-11",
+    "discipline": "PS",
+    "order_index": 11,
+    "title": "Assistência farmacêutica, incorporação tecnológica e judicialização",
+    "priority": 2,
+    "summary_md": "### Da seleção do medicamento ao acesso\nA Política Nacional de Medicamentos orienta qualidade, segurança, eficácia, acesso e uso racional. A Política Nacional de Assistência Farmacêutica inclui seleção, programação, aquisição, armazenamento, distribuição, dispensação e acompanhamento do uso. Entregar uma caixa sem verificar compreensão e continuidade é insuficiente.\n### Qual instrumento consultar\nA RENAME relaciona medicamentos essenciais. Os componentes Básico, Estratégico e Especializado distinguem formas de organização e financiamento. No Especializado, verifique o protocolo clínico, critérios e grupo de financiamento. Preço alto sozinho não classifica o medicamento.\nO registro sanitário pela Anvisa permite a comercialização nas condições autorizadas. Na incorporação ao SUS, o Ministério da Saúde é assessorado pela Conitec, que considera evidências clínicas e avaliação econômica comparativa. Registro não produz inclusão automática.\n### Judicialização\nNo Tema 6 do STF, fornecer judicialmente medicamento registrado e não incorporado é excepcional. Cabe ao autor demonstrar cumulativamente negativa administrativa, ilegalidade da não incorporação ou ausência de pedido de incorporação ou mora, impossibilidade de substituição no SUS, evidência científica de alto nível, imprescindibilidade clínica em laudo fundamentado com histórico de tratamento e incapacidade financeira.\nO laudo individual não substitui ensaios clínicos randomizados, revisão sistemática ou meta-análise exigidos pela tese. O Tema 1.234 trata também de competência, custeio e fluxos administrativos. Leia se a questão pergunta pelos requisitos materiais ou pelo processamento da demanda.",
+    "key_points": [
+      "A Conitec assessora o Ministério da Saúde.",
+      "A RENAME reúne medicamentos essenciais.",
+      "A Anvisa concede registro sanitário.",
+      "Os requisitos de concessão excepcional são cumulativos.",
+      "Básico → Necessidades da atenção primária"
+    ],
+    "legal_refs": [
+      "Lei 8.080/1990, arts. 19-Q e 19-R, incluídos pela Lei 12.401/2011, incorporação.",
+      "MS, RENAME, componentes da assistência farmacêutica. Resolução CNS 338/2004, PNAF. Portaria 3.916/1998, PNM.",
+      "STF, RE 566.471, Tema 6, e RE 1.366.243, Tema 1.234."
+    ],
+    "vunesp_traps": [
+      "Equiparar registro a incorporação.",
+      "Reduzir o Especializado ao preço.",
+      "Considerar suficiente uma receita isolada."
+    ],
+    "quick_tables": [
+      {
+        "title": "Componentes",
+        "headers": [
+          "Componente",
+          "Pista"
+        ],
+        "rows": [
+          [
+            "Básico",
+            "Necessidades da atenção primária"
+          ],
+          [
+            "Estratégico",
+            "Programas para agravos de relevância coletiva"
+          ],
+          [
+            "Especializado",
+            "Linhas de cuidado definidas em PCDT"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-12",
+    "discipline": "PS",
+    "order_index": 12,
+    "title": "Qualidade, segurança do paciente e humanização",
+    "priority": 2,
+    "summary_md": "### Diferencie risco, incidente e dano\nO Programa Nacional de Segurança do Paciente promove cuidado seguro, participação de pacientes e familiares, produção de conhecimento e gestão de riscos. Nos serviços abrangidos pela RDC 36, a direção constitui o Núcleo de Segurança do Paciente e fornece condições de funcionamento. O núcleo articula o Plano de Segurança do Paciente, acompanha indicadores e propõe barreiras.\n### Reconstrua a sequência\nUma embalagem semelhante a outra representa risco. Se uma dose incorreta é preparada e interceptada antes de chegar ao paciente, ocorreu quase erro. Se chega ao paciente sem produzir dano identificável, é incidente sem dano. Quando há dano decorrente do incidente, classifica-se como evento adverso.\nA assistência imediata e o registro fiel vêm antes da análise detalhada das causas. Mapeie fatores como interrupções, comunicação, apresentação de produtos e condições de trabalho. Cultura justa valoriza relato e aprendizagem, distingue falhas humanas de condutas deliberadas e evita punição automática.\n### Comunicação\nSegundo a RDC 36, o NSP notifica os eventos adversos no sistema eletrônico da Anvisa, pelo fluxo de assistência à saúde do Notivisa. A regra mensal usa o 15º dia útil do mês seguinte ao de vigilância. Evento adverso que evolui para óbito tem prazo específico de até 72 horas a partir do ocorrido. O registro interno não elimina a obrigação externa aplicável.",
+    "key_points": [
+      "O limite é 72 horas a partir do ocorrido.",
+      "Até o 15º dia útil do mês seguinte.",
+      "Evento adverso é incidente com dano.",
+      "Interceptado antes do paciente → Quase erro",
+      "Atingiu sem dano → Incidente sem dano"
+    ],
+    "legal_refs": [
+      "RDC Anvisa 36/2013, arts. 3º, 4º e 7º a 10, gestão de riscos e notificação.",
+      "Portaria GM/MS 529/2013, arts. 2º a 5º, PNSP e cultura de segurança."
+    ],
+    "vunesp_traps": [
+      "Confundir quase erro com incidente sem dano.",
+      "Usar dias corridos no prazo mensal.",
+      "Esperar fechamento mensal diante de óbito."
+    ],
+    "quick_tables": [
+      {
+        "title": "Incidentes",
+        "headers": [
+          "Situação",
+          "Classificação"
+        ],
+        "rows": [
+          [
+            "Interceptado antes do paciente",
+            "Quase erro"
+          ],
+          [
+            "Atingiu sem dano",
+            "Incidente sem dano"
+          ],
+          [
+            "Atingiu e causou dano",
+            "Evento adverso"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-13",
+    "discipline": "PS",
+    "order_index": 13,
+    "title": "Relação público-privada no SUS",
+    "priority": 3,
+    "summary_md": "### Quando o SUS recorre à rede privada\nA assistência à saúde é livre à iniciativa privada. Uma clínica pode prestar atendimento particular sem integrar o SUS. Continua sujeita à regulação e à fiscalização. Saúde suplementar, ligada aos planos privados, é diferente da participação complementar contratada para atender usuários do SUS.\n### Decisão do gestor\nSe a disponibilidade do SUS for insuficiente para garantir cobertura em uma área, pode-se recorrer a serviços privados. Documente a necessidade, delimite o serviço, os parâmetros de qualidade e a forma de controle. A participação segue as diretrizes do SUS mediante contrato de direito público ou convênio, conforme o caso.\nEntidades filantrópicas e sem fins lucrativos têm preferência. Preferência não é exclusividade. A natureza da entidade não elimina a necessidade de formalização. Enquanto prestam atendimento pactuado, os serviços observam as normas técnicas e administrativas do sistema.\n### Leia o tipo de transferência\nO art. 199, § 2º, veda destinar recursos públicos para auxílios ou subvenções a instituições privadas com finalidade lucrativa. Não confunda essa vedação com pagamento por serviço efetivamente contratado. Se a alternativa disser que nenhuma instituição lucrativa pode receber pagamento por atendimento contratado, ela ampliou a proibição constitucional.\nOs critérios e valores de remuneração dos serviços são estabelecidos pela direção nacional do SUS e aprovados no Conselho Nacional de Saúde, nos termos do art. 26.",
+    "key_points": [
+      "A insuficiência da oferta pública pode justificar complementação.",
+      "Filantrópicas e entidades sem fins lucrativos têm preferência.",
+      "É vedado conceder auxílio ou subvenção pública.",
+      "Oferta pública insuficiente → Complementação possível",
+      "Filantrópica ou sem fins lucrativos → Preferência"
+    ],
+    "legal_refs": [
+      "CF/1988, art. 199, caput e §§ 1º e 2º. Lei 8.080/1990, arts. 20 a 26."
+    ],
+    "vunesp_traps": [
+      "Transformar preferência em exclusividade.",
+      "Confundir convênio com ajuste verbal.",
+      "Equiparar remuneração e subvenção."
+    ],
+    "quick_tables": [
+      {
+        "title": "Participação privada",
+        "headers": [
+          "Situação",
+          "Regra"
+        ],
+        "rows": [
+          [
+            "Oferta pública insuficiente",
+            "Complementação possível"
+          ],
+          [
+            "Filantrópica ou sem fins lucrativos",
+            "Preferência"
+          ],
+          [
+            "Ajuste com o SUS",
+            "Contrato ou convênio"
+          ],
+          [
+            "Auxílio a entidade lucrativa",
+            "Vedado"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-14",
+    "discipline": "PS",
+    "order_index": 14,
+    "title": "Ética, bioética e justiça distributiva em saúde pública",
+    "priority": 3,
+    "summary_md": "### Identifique o conflito antes de escolher o princípio\nAutonomia diz respeito à decisão livre e informada. Beneficência orienta a promoção de um benefício. Não maleficência exige reduzir danos evitáveis. Justiça examina como distribuir benefícios e encargos. Em um caso real, mais de um princípio pode estar envolvido. Procure o aspecto destacado no comando.\n### Consentimento é processo\nExplique objetivo, alternativas, riscos, benefícios e consequências da recusa em linguagem acessível. Verifique compreensão e liberdade de escolha. Quando aplicável, o Termo de Consentimento Livre e Esclarecido documenta essa conversa. A assinatura isolada não demonstra compreensão. Uma recusa informada de adulto capaz, fora de situações excepcionais, deve ser respeitada e registrada, com oferta de alternativas.\n### Sigilo e dever legal\nCompartilhe informações necessárias ao cuidado com profissionais legitimados. A notificação compulsória segue o canal sanitário previsto e não autoriza divulgar o caso a vizinhos. Em ensino, evite dados ou combinações que permitam reconhecer a pessoa.\n### Alocação de recursos\nUma fila única por ordem de chegada pode tratar como iguais necessidades clínicas muito diferentes. Use critérios transparentes, pertinentes e aplicáveis a casos semelhantes. Considere urgência, benefício esperado e vulnerabilidades conforme o protocolo. Registre fundamentos e reavalie diante de mudanças. Capacidade de pagar, influência e prestígio social não são critérios clínicos justos.",
+    "key_points": [
+      "A autonomia protege a escolha informada.",
+      "Não maleficência orienta evitar dano.",
+      "Justiça distributiva orienta a alocação.",
+      "Autonomia → A escolha foi livre?",
+      "Beneficência → Qual benefício promover?"
+    ],
+    "legal_refs": [
+      "Beauchamp e Childress, princípios de ética biomédica. Código de Ética de Enfermagem, Resolução COFEN 564/2017, arts. 42 e 52."
+    ],
+    "vunesp_traps": [
+      "Tratar assinatura como consentimento completo.",
+      "Entender sigilo como impedimento a dever legal.",
+      "Confundir justiça com preferência social."
+    ],
+    "quick_tables": [
+      {
+        "title": "Quatro princípios",
+        "headers": [
+          "Princípio",
+          "Pergunta"
+        ],
+        "rows": [
+          [
+            "Autonomia",
+            "A escolha foi livre?"
+          ],
+          [
+            "Beneficência",
+            "Qual benefício promover?"
+          ],
+          [
+            "Não maleficência",
+            "Que dano evitar?"
+          ],
+          [
+            "Justiça",
+            "Como distribuir de modo justificável?"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-02",
+    "discipline": "LP",
+    "order_index": 2,
+    "title": "Sinônimos e antônimos",
+    "priority": 3,
+    "summary_md": "### Troque a palavra e releia a frase inteira\nSinônimos se aproximam em determinado uso. Uma decisão firme pode ser resoluta. Um piso firme é estável. Substituir piso firme por piso resoluto produz uma combinação inadequada, embora o par firme e resoluto funcione no primeiro exemplo. A possibilidade de uma palavra assumir sentidos diferentes é a polissemia.\n### Três testes\n- Identifique a palavra que recebe a característica ou completa o verbo. Uma nota grave e uma doença grave não pedem o mesmo antônimo.\n- Preserve a intensidade. Reduzir a espera não significa eliminar a espera. Possível é mais fraco que certo.\n- Confira a construção. Uma substituição pode preservar a ideia e exigir ajuste de preposição ou concordância.\n### Antônimos no contexto\nEm uma sala clara, o oposto provável é escura. Em uma orientação clara, procure confusa ou obscura. Em texto irônico, identifique se o comando pede o significado literal ou a intenção do narrador.\nAo resolver, cubra as opções e proponha uma paráfrase simples. Reponha cada alternativa no trecho original e releia também o período seguinte. Uma consequência incompatível costuma revelar a troca inadequada.",
+    "key_points": [
+      "Polissemia é a multiplicidade de sentidos relacionados.",
+      "Em altura sonora, grave se opõe a agudo.",
+      "Atenuar é reduzir a intensidade.",
+      "Prazo curto → Breve",
+      "Relato preciso → Exato"
+    ],
+    "legal_refs": [
+      "Semântica lexical, sinonímia, antonímia e polissemia no texto-base autoral."
+    ],
+    "vunesp_traps": [
+      "Assumir sinônimos universais.",
+      "Trocar diminuição por eliminação.",
+      "Ignorar a intensidade."
+    ],
+    "quick_tables": [
+      {
+        "title": "Palavra em contexto",
+        "headers": [
+          "Trecho",
+          "Equivalente"
+        ],
+        "rows": [
+          [
+            "Prazo curto",
+            "Breve"
+          ],
+          [
+            "Relato preciso",
+            "Exato"
+          ],
+          [
+            "Ação oportuna",
+            "Conveniente naquele momento"
+          ],
+          [
+            "Atitude reservada",
+            "Discreta"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-03",
+    "discipline": "LP",
+    "order_index": 3,
+    "title": "Sentido próprio e figurado das palavras",
+    "priority": 3,
+    "summary_md": "### Procure a relação que produz a imagem\nEm “o rio atravessa a cidade”, o verbo indica percurso físico. Em “a pergunta atravessou a reunião”, pode sugerir que a dúvida esteve presente do início ao fim. Denotação e conotação dependem do uso, e uma expressão figurada pode aparecer também em artigo informativo.\n### Duas relações frequentes\nNa metáfora, aproxima-se uma realidade de outra por semelhança percebida. Dizer que a memória é um arquivo aproxima modos de guardar informações. Na metonímia, uma expressão substitui outra por associação, como autor por obra em “li Machado de Assis”. Uma comparação explícita costuma apresentar elo como “tal qual”.\n### Descubra a intenção\nA ironia exige contraste entre a avaliação expressa e os fatos. Uma personagem diante de um elevador quebrado pela quarta vez diz “Que eficiência!”. O elogio aparente critica a situação. A hipérbole intensifica por exagero, como em “esperei um século”. O eufemismo suaviza um conteúdo difícil.\nEm tirinhas, compare o primeiro quadro com a informação visual do último. O gesto, o letreiro e o cenário podem inverter a leitura literal da fala. Na reescrita, preserve o efeito solicitado pelo comando.",
+    "key_points": [
+      "Metáfora aproxima por semelhança.",
+      "Metonímia usa associação.",
+      "Eufemismo atenua a expressão.",
+      "O tempo é um ladrão → Metáfora",
+      "Ler Clarice → Metonímia"
+    ],
+    "legal_refs": [
+      "Estilística e semântica, figuras de linguagem e efeito de sentido no texto-base."
+    ],
+    "vunesp_traps": [
+      "Confundir associação com semelhança.",
+      "Interpretar ironia como elogio literal.",
+      "Ver hipérbole em qualquer número."
+    ],
+    "quick_tables": [
+      {
+        "title": "Figuras",
+        "headers": [
+          "Exemplo",
+          "Leitura"
+        ],
+        "rows": [
+          [
+            "O tempo é um ladrão",
+            "Metáfora"
+          ],
+          [
+            "Ler Clarice",
+            "Metonímia"
+          ],
+          [
+            "Um milhão de pedidos em minutos",
+            "Hipérbole"
+          ],
+          [
+            "Ele nos deixou, por faleceu",
+            "Eufemismo"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-05",
+    "discipline": "LP",
+    "order_index": 5,
+    "title": "Classes de palavras: emprego e sentido nas relações que estabelecem",
+    "priority": 2,
+    "summary_md": "### Reconstrua a relação entre duas orações\nSublinhe os verbos e identifique o conteúdo de cada oração. Se uma traz obstáculo insuficiente para impedir o fato principal, procure concessão. Se a segunda contrasta com a primeira em coordenação, procure adversidade. “Choveu, mas saímos” e “Embora chovesse, saímos” conservam o contraste, mas mudam a estrutura e o modo verbal.\n### Causa ou conclusão\nEm “Ficamos porque choveu”, a chuva é apresentada como causa. Em “Choveu, portanto ficamos”, ficar é a conclusão. Observe o sentido de leitura e a ordem das ideias. Logo também pode marcar tempo, como em “voltou logo”.\n### Retome o antecedente\nO relativo cujo liga possuidor e elemento possuído e concorda com o segundo. Em “a autora cujos textos lemos”, o plural masculino vem de textos. A construção dispensa artigo após cujo. Se o termo subordinado exige preposição, mantenha-a: “a autora de cujos textos gosto”. Onde retoma lugar e equivale a em que nesse uso.\n### Tempo e alcance\nO pretérito imperfeito costuma descrever hábito ou circunstância passada. O perfeito pode delimitar fato concluído. Advérbios como apenas mudam o foco conforme a posição. “Apenas Lia leu o relatório” restringe o sujeito. “Lia leu apenas o relatório” restringe o objeto.",
+    "key_points": [
+      "Embora introduz concessão com subjuntivo.",
+      "Cujo concorda com o elemento possuído.",
+      "Portanto indica conclusão.",
+      "Onde retoma lugar.",
+      "O pretérito imperfeito pode indicar hábito passado."
+    ],
+    "legal_refs": [
+      "Gramática normativa, relações de sentido, pronomes relativos, advérbios e flexão verbal."
+    ],
+    "vunesp_traps": [
+      "Trocar mas por embora sem adaptar o verbo.",
+      "Adicionar artigo após cujo.",
+      "Ler todo logo como conclusão.",
+      "Ignorar o foco de apenas."
+    ],
+    "quick_tables": [
+      {
+        "title": "Conectivos",
+        "headers": [
+          "Valor",
+          "Exemplos"
+        ],
+        "rows": [
+          [
+            "Adversidade",
+            "Mas, porém, contudo"
+          ],
+          [
+            "Concessão",
+            "Embora, conquanto, ainda que"
+          ],
+          [
+            "Conclusão",
+            "Portanto, logo"
+          ],
+          [
+            "Causa",
+            "Já que, visto que"
+          ]
+        ]
+      },
+      {
+        "title": "Relativos",
+        "headers": [
+          "Forma",
+          "Emprego"
+        ],
+        "rows": [
+          [
+            "Cuja",
+            "Concorda com o nome possuído"
+          ],
+          [
+            "Onde",
+            "Lugar em que"
+          ],
+          [
+            "Que",
+            "Retoma antecedente"
+          ],
+          [
+            "De que",
+            "Com regência de"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-08",
+    "discipline": "LP",
+    "order_index": 8,
+    "title": "Colocação pronominal",
+    "priority": 2,
+    "summary_md": "### Procure primeiro o fator de atração\nLocalize o pronome átono e o verbo a que se liga. Na norma-padrão tradicional de prova, palavras negativas, relativos, subordinativas, vários indefinidos e advérbios sem pausa favorecem ou exigem a colocação anterior. Leia “não me avisou”, “a carta que me enviaram”, “quando se reuniram”, “ninguém lhe respondeu” e “aqui se trabalha”.\n### Posição e pausa\nEm início absoluto de oração com verbo simples no presente ou passado, prefira ênclise na escrita formal: “Entregaram-me o aviso”. A vírgula depois de um advérbio pode desfazer a atração. Em “Ontem, entregaram-me o aviso”, há pausa. A vírgula por si só não exige ênclise. Em “Ontem, não me avisaram”, a negativa continua atraindo.\n### Futuro\nNo futuro do presente ou do pretérito simples, sem atrator e em início de oração, a norma tradicional admite mesóclise: “Enviar-lhe-ei” e “Enviar-lhe-ia”. Com negativa, escolha “Não lhe enviarei”. Evite a ênclise diretamente no futuro simples.\nEm questões de reescrita, preserve também a função sintática. Em “entreguei a ficha à diretora”, a destinatária pode ser retomada por lhe e a ficha por a. Uma posição correta não compensa uma troca indevida de complemento.",
+    "key_points": [
+      "A negativa exige próclise nessa estrutura.",
+      "Ênclise coloca o pronome depois do verbo.",
+      "Futuro do presente e futuro do pretérito admitem mesóclise.",
+      "O relativo que atrai o pronome.",
+      "Negação → Não me disseram"
+    ],
+    "legal_refs": [
+      "Gramática normativa, colocação dos pronomes átonos e funções dos complementos."
+    ],
+    "vunesp_traps": [
+      "Tratar vírgula como atrator automático.",
+      "Usar mesóclise com negativa.",
+      "Começar oração formal com pronome átono."
+    ],
+    "quick_tables": [
+      {
+        "title": "Colocação",
+        "headers": [
+          "Contexto",
+          "Exemplo"
+        ],
+        "rows": [
+          [
+            "Negação",
+            "Não me disseram"
+          ],
+          [
+            "Relativo",
+            "O livro que me deu"
+          ],
+          [
+            "Início formal",
+            "Disseram-me"
+          ],
+          [
+            "Futuro sem atrator",
+            "Dir-lhe-ei"
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1722 @@
+[
+  {
+    "id": "CE-201",
+    "discipline": "CE",
+    "topic_id": "CE-06",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Após parto vaginal há sangramento volumoso e fundo uterino amolecido. Qual causa investigar prioritariamente?",
+    "options": [
+      "Atonia uterina",
+      "Ruptura de ectópica",
+      "Coagulopatia isolada",
+      "Laceração isolada",
+      "Inversão já corrigida"
+    ],
+    "correct_index": 0,
+    "explanation": "A perda com baixo tônus sugere atonia. Laceração isolada explica melhor perda com útero firme.",
+    "legal_ref": "OMS, diretrizes consolidadas de hemorragia pós-parto (2025), pacote de primeira resposta.",
+    "active": true
+  },
+  {
+    "id": "CE-202",
+    "discipline": "CE",
+    "topic_id": "CE-06",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Gestante em infusão de magnésio apresenta arreflexia, oligúria e respiração lenta. Cabe à equipe",
+    "options": [
+      "aumentar a infusão e medir a pressão após uma hora.",
+      "manter a infusão e observar apenas a diurese.",
+      "suspender a infusão e acionar suporte ventilatório.",
+      "repetir a dose de ataque e verificar a temperatura.",
+      "reduzir estímulos e aguardar o retorno dos reflexos."
+    ],
+    "correct_index": 2,
+    "explanation": "A associação sugere intoxicação, favorecida pela menor excreção renal. Manter magnésio pode agravar a depressão respiratória.",
+    "legal_ref": "MS, Manual de Gestação de Alto Risco (2022), síndromes hipertensivas e hemorrágicas.",
+    "active": true
+  },
+  {
+    "id": "CE-203",
+    "discipline": "CE",
+    "topic_id": "CE-06",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Após violência sexual há 48 horas, uma adulta sem boletim procura a UBS. Quanto à profilaxia do HIV, cabe",
+    "options": [
+      "aguardar registro policial para definir a elegibilidade.",
+      "solicitar sorologia do agressor antes de oferecer cuidado.",
+      "avaliar a exposição e iniciar prontamente se indicada.",
+      "adiar até completar a janela de 72 horas.",
+      "recusar por terem passado mais de 24 horas."
+    ],
+    "correct_index": 2,
+    "explanation": "O prazo máximo de 72 horas ainda não venceu. Não se deve esperar seu fim nem condicionar assistência a documento policial.",
+    "legal_ref": "Lei 12.845/2013, art. 3º, e MS, PCDT de PEP, início até 72 h.",
+    "active": true
+  },
+  {
+    "id": "CE-204",
+    "discipline": "CE",
+    "topic_id": "CE-06",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Durante acolhimento, um usuário relata intenção de se matar hoje e acesso ao meio planejado. A prioridade é",
+    "options": [
+      "pedir compromisso verbal e liberar para retorno amanhã.",
+      "deixá-lo em sala reservada enquanto busca familiares.",
+      "encaminhá-lo sozinho para aguardar consulta eletiva.",
+      "manter companhia segura e mobilizar atendimento urgente.",
+      "evitar perguntas diretas e agendar visita na semana."
+    ],
+    "correct_index": 3,
+    "explanation": "Intenção próxima e acesso ao meio indicam risco agudo. Privacidade sem supervisão deixa a pessoa desprotegida.",
+    "legal_ref": "MS, Guia de Acolhimento à Crise em Saúde Mental, desescalonamento verbal.",
+    "active": true
+  },
+  {
+    "id": "CE-205",
+    "discipline": "CE",
+    "topic_id": "CE-02",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Há 400 mg em 8 mL de solução pronta. Que volume contém 150 mg?",
+    "options": [
+      "1,5 mL",
+      "3 mL",
+      "2 mL",
+      "4 mL",
+      "6 mL"
+    ],
+    "correct_index": 1,
+    "explanation": "Cada mL contém 50 mg. Dividir 150 por 50 dá 3 mL. Quatro mL conteriam 200 mg.",
+    "legal_ref": "MS e Anvisa, Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos, dose e velocidade.",
+    "active": true
+  },
+  {
+    "id": "CE-206",
+    "discipline": "CE",
+    "topic_id": "CE-02",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Com equipo de 20 gotas/mL, 720 mL em seis horas exigem quantas gotas por minuto?",
+    "options": [
+      "20",
+      "40",
+      "60",
+      "120",
+      "240"
+    ],
+    "correct_index": 1,
+    "explanation": "São 14.400 gotas em 360 minutos. O valor 120 corresponde a mL/h, não a gotas/min.",
+    "legal_ref": "MS e Anvisa, Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos, dose e velocidade.",
+    "active": true
+  },
+  {
+    "id": "CE-207",
+    "discipline": "CE",
+    "topic_id": "CE-02",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em internação há em média 8 pacientes intermediários, 3 de alta dependência e 2 intensivos. Qual a carga diária antes do ajuste de pessoal?",
+    "options": [
+      "114 horas",
+      "98 horas",
+      "106 horas",
+      "120 horas",
+      "132 horas"
+    ],
+    "correct_index": 0,
+    "explanation": "Somam-se 8×6, 3×10 e 2×18. Usar 10 em vez de 18 para intensivos levaria a 98.",
+    "legal_ref": "Parecer Normativo COFEN 1/2024, unidades de internação, horas por categoria e IST. Resolução 743/2024, art. 1º.",
+    "active": true
+  },
+  {
+    "id": "CE-208",
+    "discipline": "CE",
+    "topic_id": "CE-02",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao observar falha recorrente na aferição de pressão, qual ação caracteriza supervisão educativa?",
+    "options": [
+      "Afixar os nomes dos responsáveis no posto da unidade.",
+      "Demonstrar a técnica e reavaliar a execução individual.",
+      "Entregar uma circular e encerrar o acompanhamento.",
+      "Transferir a supervisão integral ao funcionário mais antigo.",
+      "Trocar o aparelho antes de observar a técnica usada."
+    ],
+    "correct_index": 1,
+    "explanation": "A demonstração acompanhada de reavaliação verifica aprendizagem. A circular sozinha não demonstra correção do procedimento.",
+    "legal_ref": "Lei 7.498/1986, arts. 11 e 15, organização e supervisão.",
+    "active": true
+  },
+  {
+    "id": "CE-209",
+    "discipline": "CE",
+    "topic_id": "CE-12",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Para exame ginecológico, a paciente fica em dorsal com quadris fletidos e afastados e pernas apoiadas. A posição é",
+    "options": [
+      "Sims.",
+      "litotomia.",
+      "genupeitoral.",
+      "prona.",
+      "Trendelenburg."
+    ],
+    "correct_index": 1,
+    "explanation": "Litotomia combina dorsal e apoio das pernas afastadas. Sims é lateral semiprona.",
+    "legal_ref": "Anvisa, Nota Técnica GVIMS/GGTES 05/2023, prevenção de lesão por pressão. Fundamentos de Enfermagem, posicionamento e mobilidade.",
+    "active": true
+  },
+  {
+    "id": "CE-210",
+    "discipline": "CE",
+    "topic_id": "CE-12",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "O escore de Braden caiu de 18 para 12. A equipe deve interpretar o resultado como",
+    "options": [
+      "redução do risco e possibilidade de espaçar inspeções.",
+      "diagnóstico de lesão por pressão em estágio dois.",
+      "medida direta da extensão de uma ferida existente.",
+      "evidência de melhora da mobilidade independente.",
+      "elevação do risco e necessidade de rever a prevenção."
+    ],
+    "correct_index": 4,
+    "explanation": "A queda sinaliza risco maior. A escala identifica vulnerabilidade, sem atribuir estágio a uma lesão.",
+    "legal_ref": "Anvisa, Nota Técnica GVIMS/GGTES 05/2023, prevenção de lesão por pressão. Fundamentos de Enfermagem, posicionamento e mobilidade.",
+    "active": true
+  },
+  {
+    "id": "CE-211",
+    "discipline": "CE",
+    "topic_id": "CE-12",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Paciente desliza repetidamente na cama elevada. Qual conduta reduz cisalhamento na transferência para cima?",
+    "options": [
+      "Puxar pelos antebraços mantendo a cabeceira elevada.",
+      "Arrastar pelo lençol inferior em passos curtos.",
+      "Massagear o sacro antes de deslizar o tronco.",
+      "Usar a inclinação máxima em todas as transferências.",
+      "Elevar com dispositivo de auxílio e equipe suficiente."
+    ],
+    "correct_index": 4,
+    "explanation": "Elevar reduz deslocamento entre planos. Arrastar, mesmo em etapas, mantém o mecanismo de lesão.",
+    "legal_ref": "Anvisa, Nota Técnica GVIMS/GGTES 05/2023, prevenção de lesão por pressão. Fundamentos de Enfermagem, posicionamento e mobilidade.",
+    "active": true
+  },
+  {
+    "id": "CE-212",
+    "discipline": "CE",
+    "topic_id": "CE-20",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Paciente em quimioterapia tem sofrimento persistente. Na PNCP, o início do cuidado paliativo pode ocorrer",
+    "options": [
+      "junto ao tratamento da doença.",
+      "após a última quimioterapia.",
+      "somente após alta da oncologia.",
+      "exclusivamente na internação.",
+      "após perda da capacidade decisória."
+    ],
+    "correct_index": 0,
+    "explanation": "A integração precoce permite tratar o sofrimento durante a quimioterapia. Suspender o tratamento não é requisito.",
+    "legal_ref": "Portaria GM/MS 3.681/2024, PNCP, princípios e atuação em rede.",
+    "active": true
+  },
+  {
+    "id": "CE-213",
+    "discipline": "CE",
+    "topic_id": "CE-20",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao perguntar “Quanto a senhora deseja que eu explique agora?”, a profissional realiza qual etapa do SPIKES?",
+    "options": [
+      "Percepção",
+      "Estratégia",
+      "Convite",
+      "Ambiente",
+      "Informação"
+    ],
+    "correct_index": 2,
+    "explanation": "O convite explora o desejo de receber detalhes. Percepção pesquisa o que já foi compreendido.",
+    "legal_ref": "MS, Manual de Cuidados Paliativos, 2ª ed., controle de sintomas e comunicação.",
+    "active": true
+  },
+  {
+    "id": "CE-214",
+    "discipline": "CE",
+    "topic_id": "CE-20",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um paciente inicia opioide regularmente e ainda evacua bem. Que ação é pertinente ao plano antecipatório?",
+    "options": [
+      "Suspender a avaliação intestinal até surgir dor intensa.",
+      "Acompanhar o hábito intestinal e discutir prevenção.",
+      "Substituir a analgesia prescrita por hidratação isolada.",
+      "Restringir líquidos por rotina para evitar náuseas.",
+      "Aguardar fecaloma antes de discutir medidas clínicas."
+    ],
+    "correct_index": 1,
+    "explanation": "A constipação é previsível e merece prevenção individualizada. Esperar fecaloma retarda a intervenção.",
+    "legal_ref": "MS, Manual de Cuidados Paliativos, 2ª ed., controle de sintomas e comunicação.",
+    "active": true
+  },
+  {
+    "id": "CE-215",
+    "discipline": "CE",
+    "topic_id": "CE-20",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em visita, o cuidador relata exaustão e medo de perder o companheiro. Que medida concretiza cuidado integral?",
+    "options": [
+      "Limitar a visita à administração de analgésicos.",
+      "Encerrar o apoio familiar com a morte do usuário.",
+      "Avaliar sobrecarga e pactuar apoio inclusive no luto.",
+      "Transferir ao cuidador todas as decisões da pessoa lúcida.",
+      "Evitar conversar sobre perdas até haver internação."
+    ],
+    "correct_index": 2,
+    "explanation": "A PNCP integra família e luto. Apoiar o cuidador não retira a autonomia do paciente.",
+    "legal_ref": "Portaria GM/MS 3.681/2024, PNCP, princípios e atuação em rede.",
+    "active": true
+  },
+  {
+    "id": "CE-216",
+    "discipline": "CE",
+    "topic_id": "CE-21",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Entre dados de uma família, qual representa risco modificável comum a várias DCNT?",
+    "options": [
+      "Idade avançada",
+      "História familiar",
+      "Exposição ao tabaco",
+      "Predisposição genética",
+      "Ano de nascimento"
+    ],
+    "correct_index": 2,
+    "explanation": "A exposição ao tabaco pode ser reduzida. História familiar orienta o risco, mas não é modificável.",
+    "legal_ref": "MS, Plano de Ações Estratégicas para o Enfrentamento das Dant 2021–2030, fatores de risco.",
+    "active": true
+  },
+  {
+    "id": "CE-217",
+    "discipline": "CE",
+    "topic_id": "CE-21",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma usuária com asma relata pouco benefício do inalador, embora retire o produto mensalmente. Qual avaliação esclarece falha de uso?",
+    "options": [
+      "Pedir que demonstre a técnica de inalação.",
+      "Conferir apenas o número de retiradas.",
+      "Registrar falência da classe farmacológica.",
+      "Usar o peso como medida exclusiva de controle.",
+      "Tomar a ausência de internação como controle total."
+    ],
+    "correct_index": 0,
+    "explanation": "A demonstração revela erros de execução. Retirada documentada não garante deposição adequada do medicamento.",
+    "legal_ref": "MS, PCDT de Asma e de DPOC, controle e seguimento.",
+    "active": true
+  },
+  {
+    "id": "CE-218",
+    "discipline": "CE",
+    "topic_id": "CE-21",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na primeira consulta após quadro agudo, há redução isolada da filtração renal. Qual interpretação é adequada?",
+    "options": [
+      "Classificar DRC definitiva com base nesse resultado.",
+      "Excluir comprometimento renal se não houver edema.",
+      "Adiar toda avaliação por três meses obrigatórios.",
+      "Dispensar exames prévios se houver hipertensão.",
+      "Investigar causa aguda e buscar evidência de cronicidade."
+    ],
+    "correct_index": 4,
+    "explanation": "A definição de DRC exige persistência ou evidência de cronicidade. Isso não autoriza adiar investigação de possível lesão aguda.",
+    "legal_ref": "KDIGO 2024, definição e classificação da doença renal crônica.",
+    "active": true
+  },
+  {
+    "id": "CE-219",
+    "discipline": "CE",
+    "topic_id": "CE-22",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Idosa restrita ao lar, clinicamente estável, requer visitas espaçadas da unidade de referência. Qual modalidade é compatível?",
+    "options": [
+      "AD2",
+      "AD3",
+      "Internação intensiva",
+      "Hospital-dia",
+      "AD1"
+    ],
+    "correct_index": 4,
+    "explanation": "Estabilidade e menor intensidade apontam para AD1. AD2 exige intensificação do cuidado.",
+    "legal_ref": "Portaria GM/MS 3.005/2024, redação dos arts. 538 a 540 da Portaria de Consolidação 5/2017.",
+    "active": true
+  },
+  {
+    "id": "CE-220",
+    "discipline": "CE",
+    "topic_id": "CE-22",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Após alta, usuário precisa de intervenções multiprofissionais transitórias várias vezes por semana, sem recursos de maior complexidade. Avalia-se inicialmente",
+    "options": [
+      "AD1 por ser transitório.",
+      "AD3 pela alta recente.",
+      "AD1 por morar com familiar.",
+      "AD3 por receber visitas semanais.",
+      "AD2 pelo SAD."
+    ],
+    "correct_index": 4,
+    "explanation": "A intensidade transitória é típica de AD2. Frequência semanal sozinha não define AD3.",
+    "legal_ref": "Portaria GM/MS 3.005/2024, redação dos arts. 538 a 540 da Portaria de Consolidação 5/2017.",
+    "active": true
+  },
+  {
+    "id": "CE-221",
+    "discipline": "CE",
+    "topic_id": "CE-22",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Pessoa em AD2 passa a precisar de procedimento domiciliar de maior complexidade. A equipe deve",
+    "options": [
+      "migrar para AD1 ao instalar equipamento no domicílio.",
+      "manter AD2 independentemente do plano terapêutico.",
+      "romper o vínculo territorial para acessar tecnologia.",
+      "reavaliar elegibilidade para AD3 junto ao SAD.",
+      "atribuir a classificação exclusivamente ao cuidador."
+    ],
+    "correct_index": 3,
+    "explanation": "A mudança de complexidade motiva reavaliação de AD3. Instalar tecnologia não reduz a intensidade por definição.",
+    "legal_ref": "Portaria GM/MS 3.005/2024, redação dos arts. 538 a 540 da Portaria de Consolidação 5/2017.",
+    "active": true
+  },
+  {
+    "id": "CE-222",
+    "discipline": "CE",
+    "topic_id": "CE-22",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao articular uma visita com o ACS, cabe à enfermeira",
+    "options": [
+      "delegar ao ACS a prescrição dos cuidados de enfermagem.",
+      "integrar informações territoriais à avaliação clínica.",
+      "limitar a visita a conferir endereço e cadastro.",
+      "excluir a família de toda orientação sobre alertas.",
+      "atribuir ao ACS a definição autônoma do diagnóstico."
+    ],
+    "correct_index": 1,
+    "explanation": "O ACS conhece o contexto territorial. Sua participação não transfere competências privativas da enfermeira.",
+    "legal_ref": "PNAB, Portaria 2.436/2017, atribuições de enfermeiro e ACS.",
+    "active": true
+  },
+  {
+    "id": "CE-223",
+    "discipline": "CE",
+    "topic_id": "CE-23",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma unidade passa a reunir equipes antes isoladas para troca de saberes. Qual princípio da PNH se evidencia?",
+    "options": [
+      "Hierarquização",
+      "Transversalidade",
+      "Centralização normativa",
+      "Adscrição territorial",
+      "Programação financeira"
+    ],
+    "correct_index": 1,
+    "explanation": "A transversalidade amplia canais entre coletivos. Hierarquizar a rede organiza níveis assistenciais.",
+    "legal_ref": "MS, HumanizaSUS, Documento Base para Gestores e Trabalhadores, princípios, diretrizes e dispositivos.",
+    "active": true
+  },
+  {
+    "id": "CE-224",
+    "discipline": "CE",
+    "topic_id": "CE-23",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na fila, uma usuária inicialmente estável passa a apresentar dispneia intensa. Acolhimento com classificação de risco implica",
+    "options": [
+      "reavaliar e ajustar a prioridade imediatamente.",
+      "respeitar a ordem da senha até terminar a fila.",
+      "preservar a cor inicial até o fim do turno.",
+      "solicitar retorno em horário reservado à demanda aguda.",
+      "condicionar nova escuta à abertura de outro cadastro."
+    ],
+    "correct_index": 0,
+    "explanation": "O risco é dinâmico. Manter a prioridade anterior ignora a deterioração.",
+    "legal_ref": "MS, HumanizaSUS, Documento Base para Gestores e Trabalhadores, princípios, diretrizes e dispositivos.",
+    "active": true
+  },
+  {
+    "id": "CE-225",
+    "discipline": "CE",
+    "topic_id": "CE-23",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um projeto terapêutico tem diagnóstico e metas, mas ninguém sabe quem fará as intervenções. Qual etapa do PTS precisa ser explicitada?",
+    "options": [
+      "Classificação inicial de risco",
+      "Definição da área adscrita",
+      "Descrição da ambiência",
+      "Seleção de prestador externo",
+      "Divisão de responsabilidades"
+    ],
+    "correct_index": 4,
+    "explanation": "O PTS deve indicar quem fará cada ação. Classificar risco pode orientar urgência, mas não distribui tarefas.",
+    "legal_ref": "MS, HumanizaSUS, Documento Base para Gestores e Trabalhadores, princípios, diretrizes e dispositivos.",
+    "active": true
+  },
+  {
+    "id": "CE-226",
+    "discipline": "CE",
+    "topic_id": "CE-23",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A equipe identifica que o desenho dos guichês expõe relatos íntimos. Reorganizar espaço e fluxo para garantir privacidade exemplifica",
+    "options": [
+      "judicialização.",
+      "ambiência.",
+      "contrarreferência.",
+      "vigilância sentinela.",
+      "financiamento regional."
+    ],
+    "correct_index": 1,
+    "explanation": "Ambiência abrange relações e privacidade no espaço. Contrarreferência trata da comunicação entre serviços.",
+    "legal_ref": "MS, HumanizaSUS, Documento Base para Gestores e Trabalhadores, princípios, diretrizes e dispositivos.",
+    "active": true
+  },
+  {
+    "id": "CE-227",
+    "discipline": "CE",
+    "topic_id": "CE-24",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Vincular famílias de uma microárea a uma equipe responsável pelo seguimento caracteriza",
+    "options": [
+      "internação.",
+      "adscrição.",
+      "regulação hospitalar.",
+      "auditoria contábil.",
+      "vigilância laboratorial."
+    ],
+    "correct_index": 1,
+    "explanation": "A adscrição define responsabilidade sanitária. Regulação hospitalar organiza acesso a outro ponto de atenção.",
+    "legal_ref": "PNAB, Portaria 2.436/2017, territorialização e população adscrita. MS, planejamento local em saúde e estimativa rápida.",
+    "active": true
+  },
+  {
+    "id": "CE-228",
+    "discipline": "CE",
+    "topic_id": "CE-24",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na estimativa rápida, que combinação permite confrontar fontes de natureza diferente?",
+    "options": [
+      "Prontuários, fichas e relatórios administrativos",
+      "Entrevistas apenas com gestores da secretaria",
+      "Registros, observação e entrevistas locais",
+      "Planilhas de produção de três meses seguidos",
+      "Consultas a três versões do mesmo cadastro"
+    ],
+    "correct_index": 2,
+    "explanation": "A primeira opção reúne fontes documentais, observação e escuta. Três documentos não substituem essa triangulação.",
+    "legal_ref": "PNAB, Portaria 2.436/2017, territorialização e população adscrita. MS, planejamento local em saúde e estimativa rápida.",
+    "active": true
+  },
+  {
+    "id": "CE-229",
+    "discipline": "CE",
+    "topic_id": "CE-24",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na mesma semana, A teve 18 casos entre 300 expostos e B teve 24 entre 600. Qual comparação é correta?",
+    "options": [
+      "B teve proporção 1,5 vez a de A.",
+      "A teve proporção 1,5 vez a de B.",
+      "A teve metade da proporção de B.",
+      "Ambas apresentaram proporção de 6%.",
+      "B teve o dobro da proporção de A."
+    ],
+    "correct_index": 1,
+    "explanation": "A teve 6% e B, 4%. O maior número absoluto de B não indica maior proporção.",
+    "legal_ref": "PNAB, Portaria 2.436/2017, territorialização e população adscrita. MS, planejamento local em saúde e estimativa rápida.",
+    "active": true
+  },
+  {
+    "id": "CE-230",
+    "discipline": "CE",
+    "topic_id": "CE-25",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um grupo constrói cardápios a partir dos saberes culinários dos moradores. Predomina",
+    "options": [
+      "ensino vertical prescritivo.",
+      "educação popular dialógica.",
+      "auditoria retrospectiva.",
+      "regulação de demanda.",
+      "triagem individual."
+    ],
+    "correct_index": 1,
+    "explanation": "A construção com saberes locais evidencia diálogo. O modelo vertical reserva a definição ao expositor.",
+    "legal_ref": "Portaria GM/MS 2.761/2013, educação popular e diálogo.",
+    "active": true
+  },
+  {
+    "id": "CE-231",
+    "discipline": "CE",
+    "topic_id": "CE-25",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A unidade analisa falhas de comunicação do plantão, testa soluções e avalia a mudança no cotidiano. Trata-se de",
+    "options": [
+      "educação permanente em saúde.",
+      "capacitação exclusivamente expositiva.",
+      "treinamento desvinculado do serviço.",
+      "ensino por repetição de normas.",
+      "certificação apenas por frequência."
+    ],
+    "correct_index": 0,
+    "explanation": "A reflexão transforma o trabalho real. A frequência de encontros, sozinha, não caracteriza educação permanente.",
+    "legal_ref": "Portaria 1.996/2007, educação permanente. Portaria GM/MS 635/2023, eMulti e apoio matricial.",
+    "active": true
+  },
+  {
+    "id": "CE-232",
+    "discipline": "CE",
+    "topic_id": "CE-25",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A equipe de referência solicita ajuda da eMulti. Qual acordo caracteriza apoio matricial?",
+    "options": [
+      "Transferir definitivamente o vínculo à equipe de apoio.",
+      "Encaminhar a ficha sem combinar devolutiva clínica.",
+      "Suspender ações da UBS até alta do especialista.",
+      "Condicionar reuniões a casos já encerrados.",
+      "Discutir o caso e pactuar acompanhamento compartilhado."
+    ],
+    "correct_index": 4,
+    "explanation": "Matriciamento combina suporte técnico e corresponsabilidade. Transferência integral desfaz essa parceria.",
+    "legal_ref": "Portaria 1.996/2007, educação permanente. Portaria GM/MS 635/2023, eMulti e apoio matricial.",
+    "active": true
+  },
+  {
+    "id": "CE-233",
+    "discipline": "CE",
+    "topic_id": "CE-26",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "No PDCA, após testar a rotina, a enfermeira compara os indicadores com a meta. Qual etapa realiza?",
+    "options": [
+      "Check",
+      "Plan",
+      "Do",
+      "Act",
+      "Organização"
+    ],
+    "correct_index": 0,
+    "explanation": "Check verifica o resultado. Act aplica a decisão de corrigir ou padronizar.",
+    "legal_ref": "Administração em enfermagem, ciclo PDCA, ponto de pedido e absenteísmo.",
+    "active": true
+  },
+  {
+    "id": "CE-234",
+    "discipline": "CE",
+    "topic_id": "CE-26",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um setor registrou 480 pacientes-dia, 600 leitos-dia operacionais e 80 saídas no mês. Qual a ocupação e a permanência média?",
+    "options": [
+      "80% e 6 dias",
+      "80% e 7,5 dias",
+      "60% e 6 dias",
+      "75% e 8 dias",
+      "125% e 6 dias"
+    ],
+    "correct_index": 0,
+    "explanation": "480/600 dá 80% e 480/80 dá seis dias. Usar leitos-dia no numerador da permanência produz 7,5 incorretamente.",
+    "legal_ref": "MS, Padronização da Nomenclatura do Censo Hospitalar, ocupação e permanência.",
+    "active": true
+  },
+  {
+    "id": "CE-235",
+    "discipline": "CE",
+    "topic_id": "CE-26",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "O consumo é de 12 kits por dia, a reposição leva sete dias e a reserva é de 18 kits. Qual o ponto de pedido?",
+    "options": [
+      "84 kits",
+      "66 kits",
+      "126 kits",
+      "144 kits",
+      "102 kits"
+    ],
+    "correct_index": 4,
+    "explanation": "O consumo na espera é 84. Somar a reserva resulta em 102. Pedir aos 84 ignora a proteção contra variação.",
+    "legal_ref": "Administração em enfermagem, ciclo PDCA, ponto de pedido e absenteísmo.",
+    "active": true
+  },
+  {
+    "id": "PS-201",
+    "discipline": "PS",
+    "topic_id": "PS-01",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A conferência que marcou o debate da Reforma Sanitária antes da Constituinte ocorreu em",
+    "options": [
+      "1976.",
+      "1986.",
+      "1988.",
+      "1990.",
+      "1993."
+    ],
+    "correct_index": 1,
+    "explanation": "A 8ª CNS ocorreu em 1986. Em 1988 foi promulgada a Constituição.",
+    "legal_ref": "CNS, Relatório Final da 8ª Conferência Nacional de Saúde, 1986.",
+    "active": true
+  },
+  {
+    "id": "PS-202",
+    "discipline": "PS",
+    "topic_id": "PS-01",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao relacionar adoecimento à insegurança alimentar e ao transporte, a equipe aplica",
+    "options": [
+      "a causalidade exclusivamente genética.",
+      "o conceito ampliado de saúde.",
+      "a seleção previdenciária dos usuários.",
+      "a definição restrita à ausência de sintomas.",
+      "a organização por vínculo de emprego."
+    ],
+    "correct_index": 1,
+    "explanation": "O conceito ampliado incorpora condições de vida. Um critério previdenciário trata de vínculo, não dos determinantes da saúde.",
+    "legal_ref": "CNS, Relatório Final da 8ª Conferência Nacional de Saúde, 1986.",
+    "active": true
+  },
+  {
+    "id": "PS-203",
+    "discipline": "PS",
+    "topic_id": "PS-01",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma clínica particular alega que suas ações assistenciais não podem sofrer fiscalização sanitária pública. Segundo o art. 197, essa tese é",
+    "options": [
+      "correta quando não há contrato com o SUS.",
+      "correta se a clínica tiver finalidade lucrativa.",
+      "incorreta apenas para hospitais universitários.",
+      "incorreta pela relevância pública das ações de saúde.",
+      "correta quando a cobrança é direta ao paciente."
+    ],
+    "correct_index": 3,
+    "explanation": "A relevância pública impõe competência reguladora ao poder público. A ausência de contrato não afasta a fiscalização.",
+    "legal_ref": "CF/1988, arts. 196 a 200, direito, organização e competências.",
+    "active": true
+  },
+  {
+    "id": "PS-204",
+    "discipline": "PS",
+    "topic_id": "PS-01",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Qual atribuição consta expressamente no art. 200 da Constituição?",
+    "options": [
+      "Ordenar a formação de recursos humanos na saúde.",
+      "Emitir diplomas de todas as escolas superiores.",
+      "Fixar o currículo de toda a educação básica.",
+      "Administrar os benefícios da previdência privada.",
+      "Executar exclusivamente o saneamento nacional."
+    ],
+    "correct_index": 0,
+    "explanation": "O inciso III trata da ordenação da formação. Em saneamento a Constituição prevê participação, não exclusividade.",
+    "legal_ref": "CF/1988, arts. 196 a 200, direito, organização e competências.",
+    "active": true
+  },
+  {
+    "id": "PS-205",
+    "discipline": "PS",
+    "topic_id": "PS-02",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma UBS atende sem exigir contribuição previdenciária. Qual princípio fica mais evidente?",
+    "options": [
+      "Universalidade",
+      "Regionalização",
+      "Descentralização",
+      "Hierarquização",
+      "Resolutividade"
+    ],
+    "correct_index": 0,
+    "explanation": "O critério é acesso para todos. Regionalização trata da organização territorial.",
+    "legal_ref": "CF/1988, art. 198, caput e incisos I a III. Lei 8.080/1990, arts. 7º e 9º.",
+    "active": true
+  },
+  {
+    "id": "PS-206",
+    "discipline": "PS",
+    "topic_id": "PS-02",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A gestão financia transporte adicional para moradores de áreas rurais isoladas. Pela classificação doutrinária, a ação expressa",
+    "options": [
+      "centralização.",
+      "hierarquização.",
+      "equidade.",
+      "uniformização.",
+      "municipalização."
+    ],
+    "correct_index": 2,
+    "explanation": "A ação compensa barreiras específicas. Uniformizar o transporte manteria desigualdade de acesso.",
+    "legal_ref": "CF/1988, art. 198, caput e incisos I a III. Lei 8.080/1990, arts. 7º e 9º.",
+    "active": true
+  },
+  {
+    "id": "PS-207",
+    "discipline": "PS",
+    "topic_id": "PS-02",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Segundo o art. 198, a prioridade conferida às atividades preventivas deve ocorrer",
+    "options": [
+      "em substituição às ações de reabilitação.",
+      "apenas após esgotar o atendimento curativo.",
+      "com exclusão do cuidado hospitalar eletivo.",
+      "sem prejuízo dos serviços assistenciais.",
+      "sob direção exclusiva da União."
+    ],
+    "correct_index": 3,
+    "explanation": "O inciso II preserva a assistência. Priorizar prevenção não autoriza suprimir reabilitação.",
+    "legal_ref": "CF/1988, art. 198, caput e incisos I a III. Lei 8.080/1990, arts. 7º e 9º.",
+    "active": true
+  },
+  {
+    "id": "PS-208",
+    "discipline": "PS",
+    "topic_id": "PS-02",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Dois municípios pactuam referências para compartilhar serviços especializados da região. O aspecto territorial ilustra",
+    "options": [
+      "privatização.",
+      "centralização nacional.",
+      "regionalização.",
+      "livre concorrência.",
+      "segmentação previdenciária."
+    ],
+    "correct_index": 2,
+    "explanation": "A rede regional articula municípios. Compartilhar serviços não transfere toda a direção à União.",
+    "legal_ref": "CF/1988, art. 198, caput e incisos I a III. Lei 8.080/1990, arts. 7º e 9º.",
+    "active": true
+  },
+  {
+    "id": "PS-209",
+    "discipline": "PS",
+    "topic_id": "PS-07",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na PNVS, avaliar contaminantes na água de consumo do território remete principalmente à vigilância",
+    "options": [
+      "hospitalar.",
+      "contábil.",
+      "patrimonial.",
+      "ambiental.",
+      "previdenciária."
+    ],
+    "correct_index": 3,
+    "explanation": "O foco é o fator ambiental. A vigilância hospitalar tem como espaço os serviços hospitalares.",
+    "legal_ref": "Resolução CNS 588/2018, PNVS, arts. 2º a 4º.",
+    "active": true
+  },
+  {
+    "id": "PS-210",
+    "discipline": "PS",
+    "topic_id": "PS-07",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Durante surto alimentar, a inspeção das condições de fabricação do produto corresponde mais diretamente à vigilância",
+    "options": [
+      "epidemiológica descritiva.",
+      "demográfica.",
+      "sanitária.",
+      "de mortalidade infantil.",
+      "de ausências laborais."
+    ],
+    "correct_index": 2,
+    "explanation": "A sanitária controla riscos na produção. Descrever a curva de casos seria tarefa epidemiológica.",
+    "legal_ref": "Resolução CNS 588/2018, PNVS, arts. 2º a 4º.",
+    "active": true
+  },
+  {
+    "id": "PS-211",
+    "discipline": "PS",
+    "topic_id": "PS-07",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma crise de desassistência exige resposta urgente de saúde pública. O Decreto 7.616/2011 permite considerá-la para",
+    "options": [
+      "declaração de ESPII pelo prefeito municipal.",
+      "reconhecimento automático de pandemia.",
+      "declaração de ESPIN pelo Ministro da Saúde.",
+      "declaração nacional exclusiva pela OMS.",
+      "abertura de ESPIN apenas se houver epidemia."
+    ],
+    "correct_index": 2,
+    "explanation": "Desassistência pode fundamentar ESPIN. A hipótese não se restringe a epidemia.",
+    "legal_ref": "Decreto 7.616/2011, arts. 2º a 4º, ESPIN.",
+    "active": true
+  },
+  {
+    "id": "PS-212",
+    "discipline": "PS",
+    "topic_id": "PS-07",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "No RSI, o Comitê de Emergência apresenta sua avaliação sobre evento extraordinário. A decisão sobre ESPII cabe",
+    "options": [
+      "ao ministro do primeiro país afetado.",
+      "à comissão intergestores tripartite.",
+      "ao próprio comitê em votação vinculante.",
+      "ao Conselho Nacional de Saúde.",
+      "ao Diretor-Geral da OMS."
+    ],
+    "correct_index": 4,
+    "explanation": "O comitê assessora. A determinação internacional cabe ao Diretor-Geral da OMS.",
+    "legal_ref": "Regulamento Sanitário Internacional, arts. 1º e 12, ESPII.",
+    "active": true
+  },
+  {
+    "id": "PS-213",
+    "discipline": "PS",
+    "topic_id": "PS-09",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Saúde e urbanismo pactuam calçadas acessíveis com moradores. A estratégia caracteriza",
+    "options": [
+      "integração apenas intrassetorial.",
+      "regulação clínica.",
+      "auditoria assistencial.",
+      "vigilância sentinela.",
+      "intersetorialidade."
+    ],
+    "correct_index": 4,
+    "explanation": "Urbanismo e saúde são setores diferentes. Integração intrassetorial ficaria dentro de um setor.",
+    "legal_ref": "Portaria de Consolidação GM/MS 2/2017, Anexo I, PNPS, equidade e intersetorialidade.",
+    "active": true
+  },
+  {
+    "id": "PS-214",
+    "discipline": "PS",
+    "topic_id": "PS-09",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Apoio mútuo de vizinhos para acompanhar idosos a consultas pertence a qual camada de Dahlgren e Whitehead?",
+    "options": [
+      "Características hereditárias",
+      "Ambiente macroeconômico",
+      "Redes sociais e comunitárias",
+      "Condições industriais de produção",
+      "Estrutura etária individual"
+    ],
+    "correct_index": 2,
+    "explanation": "Apoio mútuo caracteriza rede social. Não equivale ao contexto macroeconômico.",
+    "legal_ref": "Dahlgren e Whitehead, modelo de determinantes sociais em camadas.",
+    "active": true
+  },
+  {
+    "id": "PS-215",
+    "discipline": "PS",
+    "topic_id": "PS-09",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A cobertura municipal sobe, mas cai entre moradores de comunidades ribeirinhas. Qual resposta melhor aplica a equidade?",
+    "options": [
+      "Encerrar a avaliação porque a média municipal aumentou.",
+      "Repetir horários urbanos em todas as comunidades isoladas.",
+      "Excluir áreas sazonais da próxima análise de cobertura.",
+      "Analisar barreiras de trajeto e ajustar o acesso com a comunidade.",
+      "Substituir a estratificação por uma média de cinco anos."
+    ],
+    "correct_index": 3,
+    "explanation": "A estratificação revela a barreira específica. A melhora da média não demonstra benefício em todos os grupos.",
+    "legal_ref": "Portaria de Consolidação GM/MS 2/2017, Anexo I, PNPS, equidade e intersetorialidade.",
+    "active": true
+  },
+  {
+    "id": "PS-216",
+    "discipline": "PS",
+    "topic_id": "PS-10",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Qual estrutura foi concebida para interoperabilidade nacional de dados em saúde?",
+    "options": [
+      "RNDS",
+      "Meu SUS Digital",
+      "Conselho Local",
+      "RENAME",
+      "RENASES"
+    ],
+    "correct_index": 0,
+    "explanation": "A RNDS conecta sistemas. Meu SUS Digital é uma interface de acesso pelo cidadão.",
+    "legal_ref": "MS, Estratégia e-SUS APS, RNDS e Meu SUS Digital.",
+    "active": true
+  },
+  {
+    "id": "PS-217",
+    "discipline": "PS",
+    "topic_id": "PS-10",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma usuária recusa teleconsulta e solicita atendimento presencial. Pela lei, a equipe deve",
+    "options": [
+      "exigir justificativa judicial para alterar a modalidade.",
+      "respeitar a recusa e garantir a modalidade presencial solicitada.",
+      "considerar a recusa como renúncia definitiva ao cuidado.",
+      "condicionar a consulta presencial a falha da conexão.",
+      "exigir que a primeira consulta seja remota por regra geral."
+    ],
+    "correct_index": 1,
+    "explanation": "A lei assegura recusa e atendimento presencial solicitado. Não exige falha técnica.",
+    "legal_ref": "Lei 14.510/2022, Lei 8.080/1990, arts. 26-A a 26-H, telessaúde.",
+    "active": true
+  },
+  {
+    "id": "PS-218",
+    "discipline": "PS",
+    "topic_id": "PS-10",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Profissional habilitado atua em outra jurisdição exclusivamente por telessaúde. A lei geral prevê",
+    "options": [
+      "dispensa da habilitação no conselho de origem.",
+      "obrigação de nova inscrição para cada município.",
+      "extensão da dispensa a toda atuação presencial.",
+      "liberação para executar atos de outra profissão.",
+      "dispensa de inscrição secundária nessa situação."
+    ],
+    "correct_index": 4,
+    "explanation": "A dispensa é específica para atuação remota na outra jurisdição. Não elimina a habilitação profissional.",
+    "legal_ref": "Lei 14.510/2022, Lei 8.080/1990, arts. 26-A a 26-H, telessaúde.",
+    "active": true
+  },
+  {
+    "id": "PS-219",
+    "discipline": "PS",
+    "topic_id": "PS-10",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Após consentimento para teleconsulta, solicita-se usar imagens identificáveis na publicidade da clínica. O consentimento inicial",
+    "options": [
+      "autoriza toda publicação pela equipe assistencial.",
+      "transforma os dados em informações públicas.",
+      "não autoriza por si só a nova finalidade.",
+      "dispensa a observância das regras profissionais.",
+      "permite repasse a anunciantes sem análise adicional."
+    ],
+    "correct_index": 2,
+    "explanation": "Finalidade e proteção de dados sensíveis continuam aplicáveis. Autorizar cuidado não equivale a autorizar propaganda.",
+    "legal_ref": "LGPD, arts. 5º, II, 6º e 11, dados sensíveis.",
+    "active": true
+  },
+  {
+    "id": "PS-220",
+    "discipline": "PS",
+    "topic_id": "PS-11",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A lista nacional de medicamentos essenciais é designada por",
+    "options": [
+      "RENASES.",
+      "RNDS.",
+      "CONASS.",
+      "PCDT.",
+      "RENAME."
+    ],
+    "correct_index": 4,
+    "explanation": "RENAME reúne medicamentos. A RENASES relaciona ações e serviços de saúde.",
+    "legal_ref": "MS, RENAME, componentes da assistência farmacêutica. Resolução CNS 338/2004, PNAF. Portaria 3.916/1998, PNM.",
+    "active": true
+  },
+  {
+    "id": "PS-221",
+    "discipline": "PS",
+    "topic_id": "PS-11",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "No processo de incorporação de tecnologia ao SUS, qual é o papel da Conitec?",
+    "options": [
+      "Emitir registro sanitário para comercialização do fármaco.",
+      "Substituir o Ministério na decisão legal de incorporação.",
+      "Fixar sentença judicial de fornecimento individual.",
+      "Assessorar o Ministério com avaliação técnica e econômica.",
+      "Dispensar diretamente o produto ao paciente da APS."
+    ],
+    "correct_index": 3,
+    "explanation": "A Conitec assessora o Ministério. Registro sanitário é atribuição da Anvisa.",
+    "legal_ref": "Lei 8.080/1990, arts. 19-Q e 19-R, incluídos pela Lei 12.401/2011, incorporação.",
+    "active": true
+  },
+  {
+    "id": "PS-222",
+    "discipline": "PS",
+    "topic_id": "PS-11",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Para medicamento registrado, mas não incorporado, o autor apresenta apenas receita e prova de baixa renda. Segundo o Tema 6, esses elementos",
+    "options": [
+      "bastam sempre que houver registro vigente na Anvisa.",
+      "dispensam a avaliação das alternativas disponíveis no SUS.",
+      "suprem automaticamente a falta de evidência científica.",
+      "afastam a necessidade de demonstrar a negativa administrativa.",
+      "são insuficientes diante dos requisitos cumulativos."
+    ],
+    "correct_index": 4,
+    "explanation": "A excepcionalidade exige conjunto probatório cumulativo. Receita não substitui evidência qualificada nem a demonstração de ausência de substituto.",
+    "legal_ref": "STF, RE 566.471, Tema 6, e RE 1.366.243, Tema 1.234.",
+    "active": true
+  },
+  {
+    "id": "PS-223",
+    "discipline": "PS",
+    "topic_id": "PS-11",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Ao orientar acesso pelo componente Especializado, a equipe deve conferir prioritariamente",
+    "options": [
+      "preço unitário como único critério de seleção.",
+      "preferência comercial do prescritor particular.",
+      "exclusivamente a disponibilidade na farmácia básica.",
+      "critérios do protocolo clínico aplicável à condição.",
+      "existência de ação judicial para cada dispensação."
+    ],
+    "correct_index": 3,
+    "explanation": "O Especializado organiza linhas de cuidado segundo protocolos. Preço isolado não define elegibilidade.",
+    "legal_ref": "MS, RENAME, componentes da assistência farmacêutica. Resolução CNS 338/2004, PNAF. Portaria 3.916/1998, PNM.",
+    "active": true
+  },
+  {
+    "id": "PS-224",
+    "discipline": "PS",
+    "topic_id": "PS-12",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "A técnica intercepta uma seringa incorreta antes da administração. O incidente não atinge a pessoa. Como classificá-lo?",
+    "options": [
+      "Evento adverso leve",
+      "Incidente sem dano que atingiu o usuário",
+      "Reação adversa medicamentosa",
+      "Quase erro",
+      "Evento adverso grave"
+    ],
+    "correct_index": 3,
+    "explanation": "A interceptação antes do paciente define quase erro. Incidente sem dano pressupõe que o paciente foi atingido.",
+    "legal_ref": "RDC Anvisa 36/2013, arts. 3º, 4º e 7º a 10, gestão de riscos e notificação.",
+    "active": true
+  },
+  {
+    "id": "PS-225",
+    "discipline": "PS",
+    "topic_id": "PS-12",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Evento adverso hospitalar evoluiu para óbito. Qual prazo de notificação se aplica pela RDC 36?",
+    "options": [
+      "Até o 15º dia útil seguinte ao óbito",
+      "Até 30 dias da investigação",
+      "Até 72 horas do ocorrido",
+      "Até 72 horas do laudo final",
+      "Até o último dia do mês seguinte"
+    ],
+    "correct_index": 2,
+    "explanation": "A regra específica é de 72 horas do ocorrido. O calendário mensal não se aplica ao óbito.",
+    "legal_ref": "RDC Anvisa 36/2013, arts. 3º, 4º e 7º a 10, gestão de riscos e notificação.",
+    "active": true
+  },
+  {
+    "id": "PS-226",
+    "discipline": "PS",
+    "topic_id": "PS-12",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Após erros repetidos em trocas de turno, qual medida expressa cultura justa?",
+    "options": [
+      "Analisar fatores contribuintes e testar barreiras com a equipe.",
+      "Punir automaticamente o último profissional envolvido.",
+      "Suprimir relatos sem dano para melhorar indicadores.",
+      "Ocultar fatores organizacionais da investigação local.",
+      "Dispensar qualquer análise de responsabilidade individual."
+    ],
+    "correct_index": 0,
+    "explanation": "A cultura justa aprende com falhas e considera o contexto. Não pressupõe punição automática nem imunidade irrestrita.",
+    "legal_ref": "Portaria GM/MS 529/2013, arts. 2º a 5º, PNSP e cultura de segurança.",
+    "active": true
+  },
+  {
+    "id": "PS-227",
+    "discipline": "PS",
+    "topic_id": "PS-13",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Para suprir oferta pública insuficiente, a participação privada no SUS tem caráter",
+    "options": [
+      "previdenciário.",
+      "substitutivo obrigatório.",
+      "exclusivamente securitário.",
+      "informal.",
+      "complementar."
+    ],
+    "correct_index": 4,
+    "explanation": "A participação é complementar. A assistência por planos privados caracteriza outro arranjo, a saúde suplementar.",
+    "legal_ref": "CF/1988, art. 199, caput e §§ 1º e 2º. Lei 8.080/1990, arts. 20 a 26.",
+    "active": true
+  },
+  {
+    "id": "PS-228",
+    "discipline": "PS",
+    "topic_id": "PS-13",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Segundo a Constituição, têm preferência na participação complementar",
+    "options": [
+      "sociedades empresárias com maior capital.",
+      "entidades filantrópicas e sem fins lucrativos.",
+      "empresas que operam planos de saúde.",
+      "prestadores com finalidade exclusivamente lucrativa.",
+      "clínicas que dispensam instrumentos formais."
+    ],
+    "correct_index": 1,
+    "explanation": "O art. 199 privilegia filantrópicas e entidades sem fins lucrativos. A preferência não dispensa contrato ou convênio.",
+    "legal_ref": "CF/1988, art. 199, caput e §§ 1º e 2º. Lei 8.080/1990, arts. 20 a 26.",
+    "active": true
+  },
+  {
+    "id": "PS-229",
+    "discipline": "PS",
+    "topic_id": "PS-13",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um gestor confunde subvenção com remuneração por exames contratados. A vedação do art. 199, § 2º, alcança especificamente",
+    "options": [
+      "qualquer pagamento por exames complementares contratados.",
+      "auxílios ou subvenções a instituições privadas lucrativas.",
+      "o custeio de todo atendimento prestado por filantrópicas.",
+      "a contratação formal para complementar a rede pública.",
+      "a celebração de convênio com instituição sem fins lucrativos."
+    ],
+    "correct_index": 1,
+    "explanation": "O dispositivo discrimina tipo de repasse e finalidade lucrativa. Pagamento por serviço contratado não é automaticamente subvenção.",
+    "legal_ref": "CF/1988, art. 199, caput e §§ 1º e 2º. Lei 8.080/1990, arts. 20 a 26.",
+    "active": true
+  },
+  {
+    "id": "PS-230",
+    "discipline": "PS",
+    "topic_id": "PS-13",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Pelo art. 26 da Lei 8.080, critérios e valores de remuneração são estabelecidos pela direção nacional e aprovados pelo",
+    "options": [
+      "Conselho Federal de Medicina.",
+      "Congresso Nacional.",
+      "Conselho Nacional de Saúde.",
+      "Conselho Municipal de Saúde.",
+      "Tribunal de Contas da União."
+    ],
+    "correct_index": 2,
+    "explanation": "A aprovação é do CNS. A esfera municipal não substitui o colegiado nacional nessa competência.",
+    "legal_ref": "CF/1988, art. 199, caput e §§ 1º e 2º. Lei 8.080/1990, arts. 20 a 26.",
+    "active": true
+  },
+  {
+    "id": "PS-231",
+    "discipline": "PS",
+    "topic_id": "PS-14",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Adulto capaz recusa procedimento eletivo após esclarecimento adequado. Qual princípio sustenta o respeito à escolha?",
+    "options": [
+      "Beneficência isolada",
+      "Eficiência contábil",
+      "Hierarquia funcional",
+      "Produtividade",
+      "Autonomia"
+    ],
+    "correct_index": 4,
+    "explanation": "A autonomia protege a decisão informada. O benefício pretendido não anula a recusa válida.",
+    "legal_ref": "Beauchamp e Childress, princípios de ética biomédica. Código de Ética de Enfermagem, Resolução COFEN 564/2017, arts. 42 e 52.",
+    "active": true
+  },
+  {
+    "id": "PS-232",
+    "discipline": "PS",
+    "topic_id": "PS-14",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "O paciente assina o termo e diz não compreender os riscos. Antes do procedimento eletivo, cabe",
+    "options": [
+      "arquivar o termo e dispensar nova conversa.",
+      "solicitar assinatura de vizinho em substituição.",
+      "considerar a dúvida uma renúncia à informação.",
+      "retomar a explicação e verificar compreensão.",
+      "transferir a decisão à equipe sem nova escuta."
+    ],
+    "correct_index": 3,
+    "explanation": "O consentimento depende de compreensão e voluntariedade. A assinatura isolada não resolve a dúvida.",
+    "legal_ref": "Beauchamp e Childress, princípios de ética biomédica. Código de Ética de Enfermagem, Resolução COFEN 564/2017, arts. 42 e 52.",
+    "active": true
+  },
+  {
+    "id": "PS-233",
+    "discipline": "PS",
+    "topic_id": "PS-14",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na disputa por uma vaga, qual procedimento é compatível com justiça distributiva?",
+    "options": [
+      "Aplicar critérios clínicos transparentes e reavaliáveis.",
+      "Priorizar influência política do solicitante.",
+      "Atender conforme a renda declarada da família.",
+      "Privilegiar relações pessoais com a equipe.",
+      "Manter ordem de chegada apesar de agravamento grave."
+    ],
+    "correct_index": 0,
+    "explanation": "Critérios pertinentes devem tratar situações semelhantes de forma coerente. A fila rígida ignora mudanças de urgência.",
+    "legal_ref": "Beauchamp e Childress, princípios de ética biomédica. Código de Ética de Enfermagem, Resolução COFEN 564/2017, arts. 42 e 52.",
+    "active": true
+  },
+  {
+    "id": "LP-201",
+    "discipline": "LP",
+    "topic_id": "LP-02",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "A direção tomou uma medida modesta. Mudou a posição de duas mesas e encurtou a espera em cinco minutos. A conta era precisa, conferida pelo relógio de cada atendente.\n\nO novo arranjo ficaria, por ora, no corredor sul. Antes de estendê-lo ao restante do prédio, a equipe queria testá-lo em uma segunda-feira de chuva.",
+    "stem": "Em “medida modesta”, o adjetivo equivale a",
+    "options": [
+      "arrogante.",
+      "simples.",
+      "duvidosa.",
+      "dispendiosa.",
+      "ineficaz."
+    ],
+    "correct_index": 1,
+    "explanation": "A intervenção exigiu poucos recursos. Ineficaz contrariaria o resultado observado.",
+    "legal_ref": "Semântica lexical, sinonímia, antonímia e polissemia no texto-base autoral.",
+    "active": true
+  },
+  {
+    "id": "LP-202",
+    "discipline": "LP",
+    "topic_id": "LP-02",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "A direção tomou uma medida modesta. Mudou a posição de duas mesas e encurtou a espera em cinco minutos. A conta era precisa, conferida pelo relógio de cada atendente.\n\nO novo arranjo ficaria, por ora, no corredor sul. Antes de estendê-lo ao restante do prédio, a equipe queria testá-lo em uma segunda-feira de chuva.",
+    "stem": "No trecho, “encurtou” tem como antônimo contextual",
+    "options": [
+      "limitou.",
+      "abreviou.",
+      "prolongou.",
+      "mediu.",
+      "disfarçou."
+    ],
+    "correct_index": 2,
+    "explanation": "A espera diminuiu. Prolongar aumenta a duração, enquanto abreviar mantém o sentido.",
+    "legal_ref": "Semântica lexical, sinonímia, antonímia e polissemia no texto-base autoral.",
+    "active": true
+  },
+  {
+    "id": "LP-203",
+    "discipline": "LP",
+    "topic_id": "LP-02",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "A direção tomou uma medida modesta. Mudou a posição de duas mesas e encurtou a espera em cinco minutos. A conta era precisa, conferida pelo relógio de cada atendente.\n\nO novo arranjo ficaria, por ora, no corredor sul. Antes de estendê-lo ao restante do prédio, a equipe queria testá-lo em uma segunda-feira de chuva.",
+    "stem": "Em “a conta era precisa”, a última palavra pode ser substituída, sem mudança de sentido, por",
+    "options": [
+      "necessária.",
+      "urgente.",
+      "obrigatória.",
+      "exata.",
+      "aproximada."
+    ],
+    "correct_index": 3,
+    "explanation": "Os números conferidos indicam exatidão. Necessária é outra acepção possível de precisa, inadequada aqui.",
+    "legal_ref": "Semântica lexical, sinonímia, antonímia e polissemia no texto-base autoral.",
+    "active": true
+  },
+  {
+    "id": "LP-204",
+    "discipline": "LP",
+    "topic_id": "LP-02",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "A direção tomou uma medida modesta. Mudou a posição de duas mesas e encurtou a espera em cinco minutos. A conta era precisa, conferida pelo relógio de cada atendente.\n\nO novo arranjo ficaria, por ora, no corredor sul. Antes de estendê-lo ao restante do prédio, a equipe queria testá-lo em uma segunda-feira de chuva.",
+    "stem": "A locução “por ora” equivale no texto a",
+    "options": [
+      "em definitivo.",
+      "por enquanto.",
+      "a todo instante.",
+      "raras vezes.",
+      "a qualquer custo."
+    ],
+    "correct_index": 1,
+    "explanation": "O teste ainda ocorrerá. A decisão é provisória, incompatível com permanência definitiva.",
+    "legal_ref": "Semântica lexical, sinonímia, antonímia e polissemia no texto-base autoral.",
+    "active": true
+  },
+  {
+    "id": "LP-205",
+    "discipline": "LP",
+    "topic_id": "LP-03",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "O relógio marcava nove horas. Na estação, a fila era uma serpente que contornava os bancos. Ali, o tempo adormecera.\n\nQuando me chamaram, pensei que esperei um século. Apontei para a placa “Atendimento expresso” e disse ao rapaz ao lado: “Que rapidez exemplar!”",
+    "stem": "A expressão “um século” produz efeito de",
+    "options": [
+      "hipérbole.",
+      "eufemismo.",
+      "metonímia.",
+      "enumeração.",
+      "gradação descendente."
+    ],
+    "correct_index": 0,
+    "explanation": "Exagera a espera. Não suaviza a experiência como faria um eufemismo.",
+    "legal_ref": "Estilística e semântica, figuras de linguagem e efeito de sentido no texto-base.",
+    "active": true
+  },
+  {
+    "id": "LP-206",
+    "discipline": "LP",
+    "topic_id": "LP-03",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "O relógio marcava nove horas. Na estação, a fila era uma serpente que contornava os bancos. Ali, o tempo adormecera.\n\nQuando me chamaram, pensei que esperei um século. Apontei para a placa “Atendimento expresso” e disse ao rapaz ao lado: “Que rapidez exemplar!”",
+    "stem": "Em “a fila era uma serpente”, o recurso expressivo se apoia em",
+    "options": [
+      "substituição da obra pelo autor.",
+      "semelhança de forma e movimento.",
+      "descrição zoológica denotativa.",
+      "redução intencional da demora.",
+      "oposição entre dois antônimos."
+    ],
+    "correct_index": 1,
+    "explanation": "A curva da fila lembra uma serpente. Não há relação de autoria própria de certa metonímia.",
+    "legal_ref": "Estilística e semântica, figuras de linguagem e efeito de sentido no texto-base.",
+    "active": true
+  },
+  {
+    "id": "LP-207",
+    "discipline": "LP",
+    "topic_id": "LP-03",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "O relógio marcava nove horas. Na estação, a fila era uma serpente que contornava os bancos. Ali, o tempo adormecera.\n\nQuando me chamaram, pensei que esperei um século. Apontei para a placa “Atendimento expresso” e disse ao rapaz ao lado: “Que rapidez exemplar!”",
+    "stem": "A fala final de quem esperou deve ser interpretada como",
+    "options": [
+      "crítica irônica ao anúncio de rapidez.",
+      "confirmação literal da eficiência.",
+      "pedido de informação sobre horários.",
+      "elogio à arquitetura da estação.",
+      "expressão de dúvida sobre o destino."
+    ],
+    "correct_index": 0,
+    "explanation": "A longa espera desmente o elogio. Lê-lo literalmente elimina o contraste com a placa.",
+    "legal_ref": "Estilística e semântica, figuras de linguagem e efeito de sentido no texto-base.",
+    "active": true
+  },
+  {
+    "id": "LP-208",
+    "discipline": "LP",
+    "topic_id": "LP-03",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "O relógio marcava nove horas. Na estação, a fila era uma serpente que contornava os bancos. Ali, o tempo adormecera.\n\nQuando me chamaram, pensei que esperei um século. Apontei para a placa “Atendimento expresso” e disse ao rapaz ao lado: “Que rapidez exemplar!”",
+    "stem": "Qual trecho emprega linguagem predominantemente denotativa?",
+    "options": [
+      "“a fila era uma serpente”",
+      "“esperei um século”",
+      "“Que rapidez exemplar!”",
+      "“O relógio marcava nove horas.”",
+      "“o tempo adormecera”"
+    ],
+    "correct_index": 3,
+    "explanation": "O relógio indica uma hora objetiva. O sono do tempo atribui ação de ser animado a uma abstração.",
+    "legal_ref": "Estilística e semântica, figuras de linguagem e efeito de sentido no texto-base.",
+    "active": true
+  },
+  {
+    "id": "LP-209",
+    "discipline": "LP",
+    "topic_id": "LP-05",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "O ônibus costumava atrasar. Embora chovesse, partiu na hora marcada. O motorista previa trânsito intenso. A estrada, contudo, estava livre.\n\nNo pátio onde os alunos esperavam, avistava-se a escola cujos mapas seriam usados no passeio. Apenas o guia consultou os mapas. Os alunos, portanto, ainda desconheciam o percurso.",
+    "stem": "“Embora” introduz ideia de",
+    "options": [
+      "finalidade.",
+      "concessão.",
+      "causa.",
+      "condição.",
+      "conclusão."
+    ],
+    "correct_index": 1,
+    "explanation": "A chuva é um obstáculo que não impediu a partida. Não é a causa da decisão de sair.",
+    "legal_ref": "Gramática normativa, relações de sentido, pronomes relativos, advérbios e flexão verbal.",
+    "active": true
+  },
+  {
+    "id": "LP-210",
+    "discipline": "LP",
+    "topic_id": "LP-05",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "O ônibus costumava atrasar. Embora chovesse, partiu na hora marcada. O motorista previa trânsito intenso. A estrada, contudo, estava livre.\n\nNo pátio onde os alunos esperavam, avistava-se a escola cujos mapas seriam usados no passeio. Apenas o guia consultou os mapas. Os alunos, portanto, ainda desconheciam o percurso.",
+    "stem": "Qual substituição de “contudo” preserva o sentido?",
+    "options": [
+      "portanto",
+      "porque",
+      "conforme",
+      "porém",
+      "assim que"
+    ],
+    "correct_index": 3,
+    "explanation": "A adversativa contrasta a expectativa com o ocorrido. Portanto faria da segunda afirmação uma conclusão.",
+    "legal_ref": "Gramática normativa, relações de sentido, pronomes relativos, advérbios e flexão verbal.",
+    "active": true
+  },
+  {
+    "id": "LP-211",
+    "discipline": "LP",
+    "topic_id": "LP-05",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "O ônibus costumava atrasar. Embora chovesse, partiu na hora marcada. O motorista previa trânsito intenso. A estrada, contudo, estava livre.\n\nNo pátio onde os alunos esperavam, avistava-se a escola cujos mapas seriam usados no passeio. Apenas o guia consultou os mapas. Os alunos, portanto, ainda desconheciam o percurso.",
+    "stem": "A expressão “cujos mapas” indica que os mapas",
+    "options": [
+      "pertencem à chuva.",
+      "substituem a palavra guia.",
+      "indicam a duração da viagem.",
+      "pertencem à escola.",
+      "retomam a chegada dos estudantes."
+    ],
+    "correct_index": 3,
+    "explanation": "A escola é o antecedente possuidor. O guia é quem consultou os mapas.",
+    "legal_ref": "Gramática normativa, relações de sentido, pronomes relativos, advérbios e flexão verbal.",
+    "active": true
+  },
+  {
+    "id": "LP-212",
+    "discipline": "LP",
+    "topic_id": "LP-05",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "O ônibus costumava atrasar. Embora chovesse, partiu na hora marcada. O motorista previa trânsito intenso. A estrada, contudo, estava livre.\n\nNo pátio onde os alunos esperavam, avistava-se a escola cujos mapas seriam usados no passeio. Apenas o guia consultou os mapas. Os alunos, portanto, ainda desconheciam o percurso.",
+    "stem": "A construção “onde os alunos esperavam” pode ser reescrita como",
+    "options": [
+      "aonde os alunos esperavam.",
+      "de cuja os alunos esperavam.",
+      "da qual os alunos esperavam.",
+      "em que os alunos esperavam.",
+      "a que os alunos esperavam."
+    ],
+    "correct_index": 3,
+    "explanation": "A espera ocorre em um lugar. Aonde pressupõe direção exigida pela regência.",
+    "legal_ref": "Gramática normativa, relações de sentido, pronomes relativos, advérbios e flexão verbal.",
+    "active": true
+  },
+  {
+    "id": "LP-213",
+    "discipline": "LP",
+    "topic_id": "LP-05",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "O ônibus costumava atrasar. Embora chovesse, partiu na hora marcada. O motorista previa trânsito intenso. A estrada, contudo, estava livre.\n\nNo pátio onde os alunos esperavam, avistava-se a escola cujos mapas seriam usados no passeio. Apenas o guia consultou os mapas. Os alunos, portanto, ainda desconheciam o percurso.",
+    "stem": "No primeiro parágrafo, “costumava” e “partiu” exprimem respectivamente",
+    "options": [
+      "hábito passado e fato concluído.",
+      "fato pontual e hábito passado.",
+      "ordem e hipótese futura.",
+      "desejo presente e ordem.",
+      "hipótese e ação futura."
+    ],
+    "correct_index": 0,
+    "explanation": "O imperfeito descreve costume. O perfeito marca a partida daquele dia, sem inverter os valores.",
+    "legal_ref": "Gramática normativa, relações de sentido, pronomes relativos, advérbios e flexão verbal.",
+    "active": true
+  },
+  {
+    "id": "LP-214",
+    "discipline": "LP",
+    "topic_id": "LP-05",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "O ônibus costumava atrasar. Embora chovesse, partiu na hora marcada. O motorista previa trânsito intenso. A estrada, contudo, estava livre.\n\nNo pátio onde os alunos esperavam, avistava-se a escola cujos mapas seriam usados no passeio. Apenas o guia consultou os mapas. Os alunos, portanto, ainda desconheciam o percurso.",
+    "stem": "Ao trocar “Apenas o guia consultou os mapas” por “O guia consultou apenas os mapas”, o foco da restrição passa",
+    "options": [
+      "do horário para o lugar consultado.",
+      "da quantidade de mapas para o agente.",
+      "da causa para a duração da consulta.",
+      "do objeto consultado para o lugar.",
+      "do agente para o objeto consultado."
+    ],
+    "correct_index": 4,
+    "explanation": "Na primeira versão só o guia consulta. Na segunda, ele consulta só mapas, sem excluir outros leitores.",
+    "legal_ref": "Gramática normativa, relações de sentido, pronomes relativos, advérbios e flexão verbal.",
+    "active": true
+  },
+  {
+    "id": "LP-215",
+    "discipline": "LP",
+    "topic_id": "LP-08",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "Ninguém me contou a novidade. Descobri a mudança pelo bilhete que me entregaram no portão da escola.\n\nNo verso, a secretária escrevera um aviso ao diretor: “Enviar-lhe-ei a resposta amanhã”. O envelope, porém, só chegou na semana seguinte.",
+    "stem": "Na frase “Ninguém me contou”, a próclise ocorre pela presença de",
+    "options": [
+      "artigo indefinido anteposto.",
+      "conjunção coordenativa conclusiva.",
+      "pronome indefinido de sentido negativo.",
+      "verbo no futuro do pretérito.",
+      "preposição com sentido de origem."
+    ],
+    "correct_index": 2,
+    "explanation": "Ninguém é indefinido negativo. Não há artigo antes do verbo.",
+    "legal_ref": "Gramática normativa, colocação dos pronomes átonos e funções dos complementos.",
+    "active": true
+  },
+  {
+    "id": "LP-216",
+    "discipline": "LP",
+    "topic_id": "LP-08",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Ninguém me contou a novidade. Descobri a mudança pelo bilhete que me entregaram no portão da escola.\n\nNo verso, a secretária escrevera um aviso ao diretor: “Enviar-lhe-ei a resposta amanhã”. O envelope, porém, só chegou na semana seguinte.",
+    "stem": "Mantendo a norma formal, qual reescrita do aviso com negação é adequada?",
+    "options": [
+      "Não enviarei-lhe a resposta.",
+      "Não lhe enviarei a resposta.",
+      "Não enviar-lhe-ei a resposta.",
+      "Não lhe enviarei à resposta.",
+      "Não enviarei-lhe resposta alguma."
+    ],
+    "correct_index": 1,
+    "explanation": "Não atrai lhe. A mesóclise enviar-lhe-ei perde lugar diante da negativa.",
+    "legal_ref": "Gramática normativa, colocação dos pronomes átonos e funções dos complementos.",
+    "active": true
+  },
+  {
+    "id": "LP-217",
+    "discipline": "LP",
+    "topic_id": "LP-08",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "Ninguém me contou a novidade. Descobri a mudança pelo bilhete que me entregaram no portão da escola.\n\nNo verso, a secretária escrevera um aviso ao diretor: “Enviar-lhe-ei a resposta amanhã”. O envelope, porém, só chegou na semana seguinte.",
+    "stem": "Qual redação inicia o período formal com futuro do pretérito e colocação correta?",
+    "options": [
+      "Enviaria-lhe a resposta hoje.",
+      "Lhe enviaria a resposta hoje.",
+      "Enviar-lhe-ia a resposta hoje.",
+      "Enviar-lhe-ei a resposta hoje.",
+      "Enviar-lhe-ão a resposta hoje."
+    ],
+    "correct_index": 2,
+    "explanation": "A mesóclise separa enviar e ia. A ênclise ao futuro simples é rejeitada pela tradição gramatical.",
+    "legal_ref": "Gramática normativa, colocação dos pronomes átonos e funções dos complementos.",
+    "active": true
+  },
+  {
+    "id": "LP-218",
+    "discipline": "LP",
+    "topic_id": "LP-08",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "Ninguém me contou a novidade. Descobri a mudança pelo bilhete que me entregaram no portão da escola.\n\nNo verso, a secretária escrevera um aviso ao diretor: “Enviar-lhe-ei a resposta amanhã”. O envelope, porém, só chegou na semana seguinte.",
+    "stem": "Em “o bilhete que me entregaram”, o pronome está antes do verbo porque",
+    "options": [
+      "o relativo que atua como atrator.",
+      "o substantivo bilhete é masculino.",
+      "o verbo ocorre no futuro simples.",
+      "o objeto é necessariamente reflexivo.",
+      "todo verbo no plural exige próclise."
+    ],
+    "correct_index": 0,
+    "explanation": "Que retoma bilhete e atrai me. O plural do verbo não determina a colocação.",
+    "legal_ref": "Gramática normativa, colocação dos pronomes átonos e funções dos complementos.",
+    "active": true
+  }
+]

@@ -1,0 +1,837 @@
+[
+  {
+    "id": "LP-01",
+    "discipline": "LP",
+    "order_index": 1,
+    "title": "Leitura e interpretação de textos literários e não literários",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "LP-02",
+    "discipline": "LP",
+    "order_index": 2,
+    "title": "Sinônimos e antônimos",
+    "priority": 3,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "LP-03",
+    "discipline": "LP",
+    "order_index": 3,
+    "title": "Sentido próprio e figurado das palavras",
+    "priority": 3,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "LP-04",
+    "discipline": "LP",
+    "order_index": 4,
+    "title": "Pontuação",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "LP-05",
+    "discipline": "LP",
+    "order_index": 5,
+    "title": "Classes de palavras: emprego e sentido nas relações que estabelecem",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "LP-06",
+    "discipline": "LP",
+    "order_index": 6,
+    "title": "Concordância verbal e nominal",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "LP-07",
+    "discipline": "LP",
+    "order_index": 7,
+    "title": "Regência verbal e nominal",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "LP-08",
+    "discipline": "LP",
+    "order_index": 8,
+    "title": "Colocação pronominal",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "LP-09",
+    "discipline": "LP",
+    "order_index": 9,
+    "title": "Crase",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-01",
+    "discipline": "PS",
+    "order_index": 1,
+    "title": "Fundamentos do direito à saúde e Reforma Sanitária Brasileira",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-02",
+    "discipline": "PS",
+    "order_index": 2,
+    "title": "Criação, princípios e diretrizes do SUS",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-03",
+    "discipline": "PS",
+    "order_index": 3,
+    "title": "Lei 8.080/1990 e Lei 8.142/1990",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-04",
+    "discipline": "PS",
+    "order_index": 4,
+    "title": "Decreto 7.508/2011 e regulação assistencial",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-05",
+    "discipline": "PS",
+    "order_index": 5,
+    "title": "Atenção Primária à Saúde, PNAB e Estratégia Saúde da Família",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-06",
+    "discipline": "PS",
+    "order_index": 6,
+    "title": "Redes de Atenção à Saúde (Portaria GM/MS 3/2017)",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-07",
+    "discipline": "PS",
+    "order_index": 7,
+    "title": "Vigilância em saúde e emergências sanitárias",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-08",
+    "discipline": "PS",
+    "order_index": 8,
+    "title": "Epidemiologia e indicadores em saúde",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-09",
+    "discipline": "PS",
+    "order_index": 9,
+    "title": "Promoção da saúde, equidade e políticas intersetoriais",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-10",
+    "discipline": "PS",
+    "order_index": 10,
+    "title": "Saúde digital, telessaúde e inovação no SUS",
+    "priority": 3,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-11",
+    "discipline": "PS",
+    "order_index": 11,
+    "title": "Assistência farmacêutica, incorporação tecnológica e judicialização",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-12",
+    "discipline": "PS",
+    "order_index": 12,
+    "title": "Qualidade, segurança do paciente e humanização",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-13",
+    "discipline": "PS",
+    "order_index": 13,
+    "title": "Relação público-privada no SUS",
+    "priority": 3,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "PS-14",
+    "discipline": "PS",
+    "order_index": 14,
+    "title": "Ética, bioética e justiça distributiva em saúde pública",
+    "priority": 3,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-01",
+    "discipline": "CE",
+    "order_index": 1,
+    "title": "Sistematização da Assistência de Enfermagem (SAE) e processo de enfermagem",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-02",
+    "discipline": "CE",
+    "order_index": 2,
+    "title": "Fundamentos de enfermagem, administração e supervisão",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-03",
+    "discipline": "CE",
+    "order_index": 3,
+    "title": "Urgência e emergência: conceitos e prioridades de atendimento",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-04",
+    "discipline": "CE",
+    "order_index": 4,
+    "title": "Urgências respiratórias, digestivas, urinárias e cardiovasculares",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-05",
+    "discipline": "CE",
+    "order_index": 5,
+    "title": "Urgências neurológicas, locomotoras e hidroeletrolíticas",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-06",
+    "discipline": "CE",
+    "order_index": 6,
+    "title": "Urgências ginecológicas, obstétricas e psiquiátricas",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-07",
+    "discipline": "CE",
+    "order_index": 7,
+    "title": "Atenção à criança: crescimento, aleitamento materno e doenças comuns",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-08",
+    "discipline": "CE",
+    "order_index": 8,
+    "title": "Saúde da mulher: pré-natal, parto, puerpério e prevenção do câncer",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-09",
+    "discipline": "CE",
+    "order_index": 9,
+    "title": "Hipertensão arterial e diabetes mellitus na atenção básica",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-10",
+    "discipline": "CE",
+    "order_index": 10,
+    "title": "Queimaduras e intoxicações exógenas",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-11",
+    "discipline": "CE",
+    "order_index": 11,
+    "title": "Picadas de animais peçonhentos e mordeduras: soros e vacinas",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-12",
+    "discipline": "CE",
+    "order_index": 12,
+    "title": "Posicionamento e mobilização de pacientes",
+    "priority": 3,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-13",
+    "discipline": "CE",
+    "order_index": 13,
+    "title": "Programa Nacional de Imunização: calendário e vacinas",
+    "priority": 1,
+    "summary_md": "Como ler a caderneta\n\nComece pela data de nascimento e pela data da consulta. Depois, marque as doses documentadas, o produto utilizado e os intervalos. Uma coluna vazia no cartão pode representar uma dose ainda não indicada para aquela idade. Antes de concluir que existe atraso, identifique o grupo do enunciado e confira a norma aplicável.\n\nImagine um adolescente de 12 anos com duas doses válidas de hepatite B. A família perdeu a data de retorno. Recupere as datas registradas, confira o intervalo exigido para a próxima aplicação e complete o esquema. O tempo transcorrido, por si só, não apaga as doses válidas. Se a questão informar apenas relato verbal, procure a possibilidade de recuperar registros antes de contar doses.\n\nRotina e situações especiais\n\nAo nascer, separe a proteção contra formas graves de tuberculose da proteção contra hepatite B. A BCG é intradérmica. A hepatite B é intramuscular e tem indicação já ao nascimento, mesmo que a criança vá receber pentavalente depois. Aos dois meses, há vacinas orais e injetáveis na mesma visita. Leia o nome do produto antes de escolher a via.\n\nNa adolescência, a aplicação prévia de meningocócica C costuma aparecer como distração. Para a faixa de 11 a 14 anos, confira a indicação de ACWY mesmo com registro da C. Para HPV, distinga o esquema de rotina de indicações especiais, como imunossupressão. Se a prova mencionar dengue, identifique o fabricante. O intervalo entre doses da vacina Takeda não pode ser transferido para outro produto.\n\nGestação e puerpério\n\nNo calendário paulista, use o quadro específico da gestante. Confira idade gestacional, doses anteriores e indicação em cada gestação. Uma dTpa na gravidez anterior não encerra a avaliação da atual. Para o vírus sincicial respiratório, o calendário nacional de 2026 prevê uma dose a partir da 28ª semana em cada gestação. Já a tríplice viral, de vírus vivos atenuados, deve ser avaliada no puerpério quando indicada. Na alta, registre a dose aplicada e a próxima oportunidade de vacinação.\n\nTeste mental\n\nSe a alternativa acerta a idade e erra a via, descarte a combinação inteira. Confira também se a pergunta pede o intervalo mínimo permitido ou o intervalo da agenda de rotina. Os dois valores podem ser diferentes.",
+    "key_points": [
+      "Doses válidas documentadas contam no retorno.",
+      "BCG protege contra formas graves de tuberculose.",
+      "Hepatite B ao nascer antecede a penta.",
+      "HPV de rotina dos 9 aos 14 anos em dose única.",
+      "ACWY dos 11 aos 14 anos mesmo após meningocócica C.",
+      "Reavaliar dTpa a cada gestação."
+    ],
+    "legal_refs": [
+      "Lei 6.259/1975, art. 3º, formulação do PNI.",
+      "SS-SP 131/2025, calendário infantil do PEI.",
+      "SS-SP 105/2026, arts. 1º e 2º e Anexo I, adolescente e gestante.",
+      "MS, Calendário Nacional de Vacinação 2026 (criança e gestante) e Manual de Normas e Procedimentos para Vacinação (2024), vias de administração."
+    ],
+    "vunesp_traps": [
+      "Reiniciar esquema só por atraso.",
+      "Confundir VIP injetável com vacina oral.",
+      "Aplicar à gestante o quadro da puérpera.",
+      "Tratar o calendário de 2025 como integralmente revogado."
+    ],
+    "quick_tables": [
+      {
+        "title": "Calendário básico • seleção de doses de rotina",
+        "headers": [
+          "Idade",
+          "Vacina",
+          "Dose"
+        ],
+        "rows": [
+          [
+            "Nascimento",
+            "BCG e hepatite B",
+            "Única de BCG e dose neonatal de hepatite B"
+          ],
+          [
+            "2 meses",
+            "Penta, VIP e rotavírus",
+            "1ª de cada"
+          ],
+          [
+            "4 meses",
+            "Penta, VIP e rotavírus",
+            "2ª de cada"
+          ],
+          [
+            "6 meses",
+            "Penta e VIP",
+            "3ª de cada"
+          ],
+          [
+            "9 a 14 anos",
+            "HPV",
+            "Única na rotina"
+          ],
+          [
+            "11 a 14 anos",
+            "MenACWY",
+            "Uma na adolescência"
+          ]
+        ]
+      },
+      {
+        "title": "Vias e locais no lactente",
+        "headers": [
+          "Imunizante",
+          "Via",
+          "Local"
+        ],
+        "rows": [
+          [
+            "BCG",
+            "Intradérmica",
+            "Inserção inferior do deltoide direito"
+          ],
+          [
+            "Hepatite B",
+            "Intramuscular",
+            "Vasto lateral da coxa"
+          ],
+          [
+            "Pentavalente",
+            "Intramuscular",
+            "Vasto lateral da coxa"
+          ],
+          [
+            "Rotavírus",
+            "Oral",
+            "Boca"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-14",
+    "discipline": "CE",
+    "order_index": 14,
+    "title": "Cadeia de frio, conservação de imunobiológicos e ESAVI",
+    "priority": 1,
+    "summary_md": "Abertura da sala\n\nA primeira pergunta é se há evidência de conservação adequada durante todo o período. Para vacinas de rotina refrigeradas entre +2 °C e +8 °C, uma leitura de +5 °C pela manhã pode esconder uma madrugada abaixo de zero. Compare a leitura atual com a mínima, a máxima e a curva do registrador. Confira também o horário da última leitura e a ocorrência de alarmes.\n\nImagine que a equipe encontre máxima de +12 °C após falta de energia. Antes de iniciar a vacinação, retire as unidades envolvidas do fluxo de uso. Identifique os lotes e mantenha os produtos separados em condição adequada de conservação. Se o equipamento falhou, acione o local de contingência previsto. Durante o transporte, acompanhe a temperatura e documente a transferência.\n\nComo reconstruir o episódio\n\nRegistre produto, lote, quantidade, prazo de validade, temperaturas extremas e duração estimada. Se o horário da falha for desconhecido, indique a última leitura segura e o momento da detecção. Preserve os registros do equipamento. A avaliação técnica depende da intensidade e do tempo da exposição, além da estabilidade de cada produto. Aguarde a orientação sobre o destino dos lotes.\n\nCompare duas situações. Uma caixa chega com temperatura fora da faixa e nenhum frasco foi aplicado. O problema inicial é de conservação. Em outro atendimento, a dose foi aplicada por via incorreta e a pessoa está bem. Há erro de imunização a registrar e notificar, ainda que não haja sintoma. Se os dois problemas ocorrerem juntos, trate cada ocorrência pelo fluxo correspondente.\n\nDepois da aplicação\n\nDiante de intercorrência clínica, priorize a assistência e acione o plano de contingência. Registre sinais, horários, vacina e lote para a investigação. A expressão “supostamente atribuível” indica que o evento temporalmente associado ainda precisa de avaliação. Notificar permite investigar a relação causal.\n\nEm uma ação de bloqueio, a urgência epidemiológica não libera o uso de produto sob suspeita. Organize estoque em condições comprovadas, confira os contatos elegíveis com a vigilância e mantenha rastreabilidade das doses inclusive fora da unidade.",
+    "key_points": [
+      "Na rotina refrigerada, trabalhar entre +2 °C e +8 °C.",
+      "Registrar momento, máxima e mínima no início e no fim da rotina.",
+      "Verificar e registrar temperatura no recebimento.",
+      "Identificar e separar lotes suspeitos.",
+      "Manter plano de contingência atualizado.",
+      "Notificar erros de imunização no sistema adotado pelo PEI."
+    ],
+    "legal_refs": [
+      "SS-SP 199/2024, art. 7º, XIV, contingência, e art. 17, II e §§ 1º e 2º, conservação e transporte.",
+      "SS-SP 199/2024, arts. 27, 28 e 30, ESAVI, queixa técnica e excursão.",
+      "MS, Manual de Rede de Frio do PNI, conservação e excursão de temperatura."
+    ],
+    "vunesp_traps": [
+      "Liberar o estoque porque a temperatura atual normalizou.",
+      "Descartar todos os lotes antes de avaliação.",
+      "Confundir notificação com confirmação de causalidade.",
+      "Omitir o erro sem dano aparente."
+    ],
+    "quick_tables": [
+      {
+        "title": "Cadeia de frio e excursão",
+        "headers": [
+          "Situação",
+          "Ação",
+          "Conferir"
+        ],
+        "rows": [
+          [
+            "Recebimento",
+            "Medir e registrar",
+            "Faixa do produto"
+          ],
+          [
+            "Rotina refrigerada",
+            "+2 °C a +8 °C",
+            "Extremos e leitura atual"
+          ],
+          [
+            "Falha elétrica",
+            "Ativar contingência",
+            "Monitoramento contínuo"
+          ],
+          [
+            "Excursão",
+            "Segregar e conservar",
+            "Tempo, lote e extremos"
+          ],
+          [
+            "Após comunicar",
+            "Aguardar avaliação",
+            "Destino documentado"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-15",
+    "discipline": "CE",
+    "order_index": 15,
+    "title": "Meios de desinfecção e esterilização",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-16",
+    "discipline": "CE",
+    "order_index": 16,
+    "title": "Doenças de notificação compulsória e exantemáticas",
+    "priority": 1,
+    "summary_md": "Do acolhimento ao alerta\n\nUma criança chega à UBS com febre, exantema maculopapular, tosse e conjuntivite. Antes de encaminhá-la à sala de espera comum, reconheça a possibilidade de sarampo. Organize a separação do fluxo, aplique as precauções para aerossóis e comunique prontamente a suspeita à vigilância. O registro de vacina na caderneta ajuda na investigação e não exclui sozinho a suspeita.\n\nEm outra consulta, febre, exantema e linfonodos retroauriculares aumentados levantam a hipótese de rubéola. Procure informação sobre contato com gestantes e encaminhe a situação à vigilância. A preocupação com a síndrome da rubéola congênita torna essa informação especialmente relevante. A apresentação clínica orienta a suspeita, mas não permite encerrar o caso sem investigação.\n\nDois relógios diferentes\n\nPara classificar a comunicação, marque o momento em que o serviço tomou conhecimento do evento. Na notificação imediata, use o meio mais rápido disponível, em até 24 horas. Para a semanal, o limite é de sete dias. Aguardar o dia habitual de digitação pode ultrapassar o prazo. Informe pelo canal de alerta e complete os registros exigidos pelo fluxo local.\n\nPara o bloqueio, reconstrua a exposição. Liste os locais frequentados, identifique contatos suscetíveis e verifique idade, situação vacinal e contraindicações. Acione a equipe de vacinação assim que surgir a suspeita. Coleta de amostras, investigação e medidas de controle podem ocorrer em paralelo. O prazo de comunicação não é um período de espera para começar o bloqueio.\n\nQuando o enunciado muda de categoria\n\nUm caso isolado suspeito de dengue segue a rotina semanal. Se a informação nova for um óbito suspeito pela doença, comunique imediatamente. Se várias pessoas adoecem após a mesma refeição, o possível surto também exige alerta imediato, mesmo antes de identificar o agente.\n\nLeia o verbo final da questão. “Notificar” pede comunicação à autoridade. “Investigar” pede dados sobre tempo, lugar, pessoa e exposições. “Bloquear” pede intervenção sobre a transmissão. Uma alternativa pode propor medida útil e ainda errar a prioridade solicitada.",
+    "key_points": [
+      "Suspeita de sarampo ou rubéola exige alerta imediato.",
+      "Contar o prazo desde o conhecimento da ocorrência.",
+      "Usar o canal mais rápido no alerta imediato.",
+      "Óbito suspeito por dengue muda a periodicidade.",
+      "Surto exige comunicação imediata em SP.",
+      "Identificar contatos elegíveis para bloqueio."
+    ],
+    "legal_refs": [
+      "SS-SP 119/2026, arts. 1º, 3º e 4º, lista, surtos e fluxo.",
+      "Portaria de Consolidação GM/MS 4/2017, Anexo V, arts. 2º a 5º e Anexo 1, prazos e lista nacional.",
+      "MS, Guia de Vigilância em Saúde, capítulos Sarampo e Rubéola, investigação e controle."
+    ],
+    "vunesp_traps": [
+      "Contar 24 horas a partir do laudo.",
+      "Tratar todo caso isolado de dengue como óbito.",
+      "Esperar confirmação para iniciar busca de contatos.",
+      "Confundir vigilância sentinela com comunicação de surto."
+    ],
+    "quick_tables": [
+      {
+        "title": "Notificação • prazo máximo",
+        "headers": [
+          "Ocorrência",
+          "Prazo",
+          "Gatilho"
+        ],
+        "rows": [
+          [
+            "Sarampo ou rubéola",
+            "24 h",
+            "Suspeita"
+          ],
+          [
+            "Dengue isolada sem óbito",
+            "7 dias",
+            "Caso suspeito"
+          ],
+          [
+            "Óbito por dengue",
+            "24 h",
+            "Suspeita da causa"
+          ],
+          [
+            "Surto em SP",
+            "Imediato, até 24 h",
+            "Identificação do surto"
+          ],
+          [
+            "Agravo inusitado em SP",
+            "Imediato, até 24 h",
+            "Mesmo fora da lista"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-17",
+    "discipline": "CE",
+    "order_index": 17,
+    "title": "Legislação citada no Anexo II: Lei 6.259/1975, Decreto 78.231/1976, Lei Estadual 10.083/1998 e Resoluções SS-SP",
+    "priority": 1,
+    "summary_md": "Escolha a norma pela decisão exigida\n\nUm serviço privado identifica uma suspeita de doença transmissível depois de uma campanha. A questão pode perguntar quem deve comunicar o caso, qual é o prazo ou como registrar um erro de aplicação. Cada pergunta aponta para uma regra diferente. Comece separando a vigilância de doenças da regulamentação do serviço de vacinação.\n\nNa esfera federal\n\nA Lei 6.259/1975 atribui ao Ministério da Saúde a elaboração do Programa Nacional de Imunizações. O Decreto 78.231/1976 regulamenta a lei e detalha a definição das vacinações obrigatórias. Se a questão tratar da idade de uma dose específica, procure o calendário aplicável ao grupo e ao período.\n\nNos arts. 7º e 8º da lei, observe a diferença entre o dever geral do cidadão de comunicar determinados fatos e a obrigação profissional de notificar. Uma enfermeira que reconhece caso suspeito de notificação obrigatória em clínica privada não precisa aguardar que um médico faça a comunicação. O caráter sigiloso da notificação protege a pessoa atendida. A comunicação à autoridade sanitária é compatível com esse dever.\n\nNa esfera paulista\n\nO Código Sanitário integra as ações de vigilância sanitária e epidemiológica. Para reconhecer a finalidade epidemiológica, procure a sequência de identificar mudanças nos fatores que afetam a saúde e usar esse conhecimento para orientar prevenção e controle. A simples coleta de dados não esgota o trabalho.\n\nPara escolher a resolução, separe três assuntos. Primeiro, o calendário orienta quais doses conferir. Segundo, as regras do serviço definem como organizar vacinação, contingências e registros. Terceiro, a lista estadual ajuda a identificar doenças e eventos de comunicação obrigatória.\n\nLeia a cláusula de vigência\n\nNa atualização da lista, houve revogação expressa da norma anterior. Na atualização dos calendários de adolescentes e gestantes, houve manutenção expressa da resolução de 2025. A data sozinha não resolve a questão.\n\nPor fim, um gestor municipal pode acrescentar agravos segundo a situação epidemiológica local e comunicar a vigilância estadual. Essa possibilidade amplia a vigilância no território. Ela não autoriza retirar doenças da lista estadual por baixa ocorrência local.",
+    "key_points": [
+      "Ministério da Saúde elabora o PNI.",
+      "Decreto 78.231 regulamenta a Lei 6.259.",
+      "Profissionais de saúde também notificam na rede privada.",
+      "Notificação tem caráter sigiloso.",
+      "SS 119 revogou a SS 88.",
+      "SS 105 manteve a SS 131.",
+      "Município pode acrescentar agravos conforme o quadro local."
+    ],
+    "legal_refs": [
+      "Lei 6.259/1975, arts. 3º, 7º, 8º e 10, PNI, obrigação e sigilo.",
+      "Decreto 78.231/1976, arts. 26 a 29, PNI e obrigatoriedade.",
+      "Lei estadual 10.083/1998, arts. 61 e 62, vigilância epidemiológica e integração.",
+      "SS-SP 119/2026, arts. 3º, 5º e 6º, surtos, inclusão municipal e revogação.",
+      "SS-SP 105/2026, arts. 1º e 2º, alcance e vigência. SS-SP 199/2024, arts. 7º e 27, plano e notificações."
+    ],
+    "vunesp_traps": [
+      "Reservar a notificação ao médico.",
+      "Confundir sigilo com proibição de comunicar à vigilância.",
+      "Presumir que toda norma posterior revoga a anterior.",
+      "Usar a SS 88 como lista atual."
+    ],
+    "quick_tables": [
+      {
+        "title": "Cinco resoluções da SES-SP",
+        "headers": [
+          "Resolução",
+          "Objeto",
+          "Ponto de prova"
+        ],
+        "rows": [
+          [
+            "88/2024",
+            "Lista anterior",
+            "Revogada pela 119"
+          ],
+          [
+            "199/2024",
+            "Serviços de vacinação",
+            "Contingência e ESAVI"
+          ],
+          [
+            "131/2025",
+            "Calendário do PEI",
+            "Mantida pela 105"
+          ],
+          [
+            "105/2026",
+            "Adolescente e gestante",
+            "Anexo I"
+          ],
+          [
+            "119/2026",
+            "Notificação compulsória",
+            "Inclui regra para surtos"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CE-18",
+    "discipline": "CE",
+    "order_index": 18,
+    "title": "Código de Ética dos Profissionais de Enfermagem e legislação COFEN/COREN",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-19",
+    "discipline": "CE",
+    "order_index": 19,
+    "title": "Segurança do paciente e prevenção de eventos adversos",
+    "priority": 1,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-20",
+    "discipline": "CE",
+    "order_index": 20,
+    "title": "Cuidados paliativos na atenção primária",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-21",
+    "discipline": "CE",
+    "order_index": 21,
+    "title": "Doenças crônicas não transmissíveis: prevenção e tratamento",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-22",
+    "discipline": "CE",
+    "order_index": 22,
+    "title": "Atenção domiciliar e Saúde da Família",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-23",
+    "discipline": "CE",
+    "order_index": 23,
+    "title": "Política Nacional de Humanização (PNH)",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-24",
+    "discipline": "CE",
+    "order_index": 24,
+    "title": "Vigilância em saúde, indicadores e diagnóstico comunitário",
+    "priority": 3,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-25",
+    "discipline": "CE",
+    "order_index": 25,
+    "title": "Educação em saúde, trabalho com grupos e equipe multiprofissional",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  },
+  {
+    "id": "CE-26",
+    "discipline": "CE",
+    "order_index": 26,
+    "title": "Organização e gestão dos serviços de saúde",
+    "priority": 2,
+    "summary_md": "",
+    "key_points": [],
+    "legal_refs": [],
+    "vunesp_traps": [],
+    "quick_tables": []
+  }
+]

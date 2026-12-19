@@ -1,0 +1,41 @@
+Olá, Ingrid! Nesta pílula vamos revisar um bloco que tem peso altíssimo no concurso de Jandira: Programa Nacional de Imunizações, Calendário de Vacinação do Estado de São Paulo e as Resoluções estaduais SS-SP 131 de 2025 e 105 de 2026.
+
+Primeiro, a base legal federal que a VUNESP adora citar: o PNI foi instituído pela Lei Federal 6.259 de 1975 e regulamentado pelo Decreto 78.231 de 1976. Em São Paulo, as normas técnicas são coordenadas pelo Programa Estadual de Imunização, o PEI do Centro de Vigilância Epidemiológica, o CVE-SP, atualizado recentemente pelas Resoluções SS 131 de 2025 e SS 105 de 2026, que adequaram os calendários infantis, de adolescentes e de gestantes às diretrizes vigentes.
+
+Vamos revisar os pontos campeões de cobrança em vacinas, vias e locais:
+
+Ao nascer, duas vacinas são aplicadas ainda na maternidade ou o quanto antes:
+
+A BCG, contra formas graves de tuberculose, em dose única, por via intradérmica, na inserção inferior do músculo deltoide direito. Atenção: não se revacina criança que não formou cicatriz vacinal após dose comprovada.
+
+E a Hepatite B, aplicada ao nascer, preferencialmente nas primeiras 12 horas de vida, por via intramuscular, no vasto lateral da coxa. Essa primeira dose precoce previne a transmissão vertical da mãe para o bebê.
+
+Depois vêm os marcos clássicos do primeiro ano de vida:
+
+Aos 2 e 4 meses: Pentavalente (DTP, Hepatite B e Haemophilus tipo b), VIP contra poliomielite (lembrando que o esquema atual substituiu a gotinha oral pela vacina inativada injetável!), Pneumocócica 10-valente e Rotavírus humano por via oral.
+
+Aos 3 e 5 meses: Meningocócica C conjugada.
+
+Aos 6 meses: terceira dose de Pentavalente e VIP, além da vacina contra Influenza e Covid-19 conforme faixa etária vigente.
+
+Aos 9 meses: Febre Amarela (com reforço aos 4 anos).
+
+Aos 12 meses: Tríplice Viral contra sarampo, caxumba e rubéola por via subcutânea, além dos reforços de Pneumo 10 e Meningocócica ACWY ou C conforme calendário atualizado.
+
+Aos 15 meses: primeiro reforço de DTP, VIP, Hepatite A e Tetra Viral (sarampo, caxumba, rubéola e varicela).
+
+E atenção às gestantes, foco importante da Resolução SS 105 de 2026 e do PNI: a vacina dTpa (difteria, tétano e coqueluche acelular) deve ser aplicada a cada gestação, a partir da vigésima semana, para transferir anticorpos ao recém-nascido contra a coqueluche; além de Hepatite B (se não vacinada), Influenza e dT conforme histórico.
+
+Duas pegadinhas da VUNESP para você nunca cair:
+
+Pegadinha um: misturar vias de administração! BCG é sempre intradérmica no deltoide direito. Tríplice Viral e Febre Amarela são subcutâneas. Pentavalente, Hepatite B, VIP e dTpa são intramusculares. Em menores de 2 anos, o local preferencial intramuscular é o vasto lateral da coxa, nunca o glúteo.
+
+Pegadinha dois: falsas contraindicações! Resfriado comum sem febre alta, diarreia leve, desnutrição, uso de antibiótico comum e aleitamento materno não contraindicam a vacinação. Contraindicação verdadeira para vacinas de agentes vivos atenuados inclui imunodeficiência grave e, em regra, gestação.
+
+Check-in relâmpago!
+
+Primeira pergunta: qual a via, o local e o momento preferencial da vacina BCG? ... ... Resposta: via intradérmica, inserção inferior do deltoide direito, preferencialmente ao nascer.
+
+Segunda pergunta: a partir de qual semana de gestação se recomenda a vacina dTpa a cada gravidez? ... ... Resposta: a partir da vigésima semana de gestação.
+
+Excelente! Depois dá uma olhada nas tabelas rápidas do tópico CE-13 no app. Vamos juntas!

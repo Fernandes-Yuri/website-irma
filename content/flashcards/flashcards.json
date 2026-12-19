@@ -1,0 +1,250 @@
+[
+  {
+    "id": "FC-CE-01-01",
+    "topic_id": "CE-01",
+    "front": "Quais são as 5 etapas do Processo de Enfermagem segundo a Resolução COFEN nº 736/2024?",
+    "back": "1) Avaliação de Enfermagem (coleta de dados); 2) Diagnóstico; 3) Planejamento; 4) Implementação; 5) Evolução de Enfermagem (resultados alcançados).",
+    "hint": "Revogou a COFEN 358/2009: trocou Histórico por Avaliação e Avaliação final por Evolução.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-14-01",
+    "topic_id": "CE-14",
+    "front": "Qual a faixa de temperatura da Rede de Frio para conservação de vacinas na sala de vacinação?",
+    "back": "+2 °C a +8 °C (idealmente mantendo próxima a +5 °C), com registro diário mínimo de abertura e fechamento.",
+    "hint": "Não congelar vacinas adsorvidas em alumínio.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-14-02",
+    "topic_id": "CE-14",
+    "front": "Quando se deve notificar um ESAVI (Evento Supostamente Atribuível à Vacinação ou Imunização)?",
+    "back": "Diante de qualquer suspeita, sem aguardar confirmação diagnóstica ou laboratorial; casos graves/óbitos exigem notificação imediata (em até 24h).",
+    "hint": "Enfermeiro pode e deve notificar.",
+    "order_index": 2
+  },
+  {
+    "id": "FC-CE-13-01",
+    "topic_id": "CE-13",
+    "front": "Via, local e momento preferencial da vacina BCG no Calendário Nacional?",
+    "back": "Via intradérmica (ID), inserção inferior do músculo deltoide direito, preferencialmente ao nascer (dose única).",
+    "hint": "Dose de 0,1 mL (ou 0,05 mL conforme fabricante/norma vigente).",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-04-01",
+    "topic_id": "CE-04",
+    "front": "Na RCP em adulto (suporte básico), qual a relação compressão/ventilação e a frequência recomendada?",
+    "back": "30 compressões para 2 ventilações, na frequência de 100 a 120 compressões por minuto e profundidade de 5 a 6 cm.",
+    "hint": "Permitir retorno total do tórax.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-10-01",
+    "topic_id": "CE-10",
+    "front": "Pela Regra dos Nove no adulto queimado, qual o percentual de cada segmento corporal?",
+    "back": "Cabeça/pescoço: 9% | Cada membro superior: 9% | Tronco anterior: 18% | Tronco posterior: 18% | Cada membro inferior: 18% | Períneo/genitália: 1%.",
+    "hint": "Total = 100%.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-09-01",
+    "topic_id": "CE-09",
+    "front": "Quais são os pontos de corte diagnósticos de HAS em consultório e de Diabetes Mellitus (HbA1c e glicemia de jejum)?",
+    "back": "HAS: PA >= 140/90 mmHg em medidas repetidas. DM: glicemia de jejum >= 126 mg/dL, HbA1c >= 6,5% ou TOTG 2h >= 200 mg/dL.",
+    "hint": "Pré-diabetes: HbA1c 5,7% a 6,4%.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-18-01",
+    "topic_id": "CE-18",
+    "front": "Cite 3 atividades privativas do Enfermeiro segundo a Lei nº 7.498/1986.",
+    "back": "Consulta de enfermagem; prescrição da assistência de enfermagem; cuidados diretos de enfermagem a pacientes graves com risco de vida; direção do órgão de enfermagem.",
+    "hint": "Art. 11, inciso I da Lei 7.498/1986.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-19-01",
+    "topic_id": "CE-19",
+    "front": "Quais são os 5 momentos para higienização das mãos segundo a OMS?",
+    "back": "1) Antes do contato com o paciente; 2) Antes de procedimento asséptico; 3) Após risco de exposição a fluidos; 4) Após contato com o paciente; 5) Após contato com áreas próximas ao paciente.",
+    "hint": "2 antes, 3 depois.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-PS-03-01",
+    "topic_id": "PS-03",
+    "front": "Qual a diferença entre Conferência de Saúde e Conselho de Saúde na Lei nº 8.142/1990?",
+    "back": "Conferência: reúne-se a cada 4 anos para avaliar a situação e propor diretrizes. Conselho: caráter permanente e deliberativo, atua na formulação de estratégias e controle da execução, com representação paritária (50% usuários).",
+    "hint": "50% usuários, 25% trabalhadores, 25% gestores/prestadores.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-PS-04-01",
+    "topic_id": "PS-04",
+    "front": "Quais são as 4 Portas de Entrada do SUS segundo o Decreto nº 7.508/2011?",
+    "back": "1) Atenção Primária; 2) Atenção de Urgência e Emergência; 3) Atenção Psicossocial; 4) Serviços Especiais de Acesso Aberto.",
+    "hint": "Acesso universal e ordenado pela Atenção Primária.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-LP-09-01",
+    "topic_id": "LP-09",
+    "front": "Cite 4 casos em que a crase é PROIBIDA pela norma-padrão.",
+    "back": "Antes de verbo; antes de palavra masculina; antes de pronome pessoal (ela, você, mim); entre palavras repetidas (frente a frente, dia a dia); 'a' no singular antes de plural.",
+    "hint": "Troque o termo feminino por masculino: se virar 'ao', há crase.",
+    "order_index": 1
+  },
+  {
+    "id": "FC-LP-06-01",
+    "topic_id": "LP-06",
+    "front": "Como funciona a concordância dos verbos HAVER (sentido de existir) e FAZER (tempo decorrido)?",
+    "back": "São impessoais (sem sujeito): ficam sempre na 3ª pessoa do singular ('Havia muitos pacientes'; 'Faz dois anos'). Já o verbo EXISTIR concorda normalmente ('Existiam muitos pacientes').",
+    "hint": "Pegadinha clássica da VUNESP!",
+    "order_index": 1
+  },
+  {
+    "id": "FC-CE-13-02",
+    "topic_id": "CE-13",
+    "front": "Qual a via da vacina contra rotavírus?",
+    "back": "Oral.",
+    "hint": "Rotavírus pela boca.",
+    "order_index": 14
+  },
+  {
+    "id": "FC-CE-13-03",
+    "topic_id": "CE-13",
+    "front": "Qual o músculo preferencial para hepatite B no recém-nascido?",
+    "back": "Vasto lateral da coxa.",
+    "hint": "Coxa no início da vida.",
+    "order_index": 15
+  },
+  {
+    "id": "FC-CE-13-04",
+    "topic_id": "CE-13",
+    "front": "Em que faixa etária o PEI indica ACWY na adolescência?",
+    "back": "Dos 11 aos 14 anos.",
+    "hint": "SS 105, Anexo I, nota 5.",
+    "order_index": 16
+  },
+  {
+    "id": "FC-CE-13-05",
+    "topic_id": "CE-13",
+    "front": "Qual o intervalo entre as doses da vacina dengue da Takeda no PEI?",
+    "back": "12 semanas.",
+    "hint": "SS 105, Anexo I, nota 9.",
+    "order_index": 17
+  },
+  {
+    "id": "FC-CE-13-06",
+    "topic_id": "CE-13",
+    "front": "Quantas doses de HPV na rotina de adolescentes imunocompetentes de 9 a 14 anos?",
+    "back": "Uma dose.",
+    "hint": "SS 105, quadro de vacinação.",
+    "order_index": 18
+  },
+  {
+    "id": "FC-CE-14-03",
+    "topic_id": "CE-14",
+    "front": "Que leituras registrar no controle diário da câmara?",
+    "back": "Temperatura do momento, máxima e mínima.",
+    "hint": "Três M, art. 17 da SS 199.",
+    "order_index": 19
+  },
+  {
+    "id": "FC-CE-14-04",
+    "topic_id": "CE-14",
+    "front": "Em que condição manter um lote sob suspeita de excursão até avaliação?",
+    "back": "Segregado e identificado, sob conservação adequada.",
+    "hint": "Separar para proteger.",
+    "order_index": 20
+  },
+  {
+    "id": "FC-CE-14-05",
+    "topic_id": "CE-14",
+    "front": "Qual documento prevê medidas diante de falha elétrica na sala de vacinação?",
+    "back": "Plano de contingência.",
+    "hint": "SS 199, art. 7º, XIV.",
+    "order_index": 21
+  },
+  {
+    "id": "FC-CE-14-06",
+    "topic_id": "CE-14",
+    "front": "Erro de imunização sem sintomas precisa ser notificado?",
+    "back": "Sim, no sistema adotado pelo PEI.",
+    "hint": "SS 199, art. 27.",
+    "order_index": 22
+  },
+  {
+    "id": "FC-CE-14-07",
+    "topic_id": "CE-14",
+    "front": "Em campanha com doses públicas, a quem a clínica parceira comunica a excursão térmica?",
+    "back": "Ao serviço público que forneceu as doses.",
+    "hint": "SS 199, art. 30, parágrafo único.",
+    "order_index": 23
+  },
+  {
+    "id": "FC-CE-16-01",
+    "topic_id": "CE-16",
+    "front": "Qual o prazo máximo para notificar suspeita de rubéola?",
+    "back": "24 horas a partir do conhecimento.",
+    "hint": "Exantemáticas de alerta imediato.",
+    "order_index": 24
+  },
+  {
+    "id": "FC-CE-16-02",
+    "topic_id": "CE-16",
+    "front": "Qual o limite da notificação semanal?",
+    "back": "Sete dias do conhecimento da ocorrência.",
+    "hint": "Anexo V da PRC 4, art. 2º.",
+    "order_index": 25
+  },
+  {
+    "id": "FC-CE-16-03",
+    "topic_id": "CE-16",
+    "front": "Que desfecho da dengue exige alerta imediato mesmo sob suspeita?",
+    "back": "Óbito.",
+    "hint": "SS 119, art. 1º.",
+    "order_index": 26
+  },
+  {
+    "id": "FC-CE-16-04",
+    "topic_id": "CE-16",
+    "front": "Quando comunicar um surto em SP com agente ainda desconhecido?",
+    "back": "Imediatamente.",
+    "hint": "SS 119, art. 3º.",
+    "order_index": 27
+  },
+  {
+    "id": "FC-CE-17-01",
+    "topic_id": "CE-17",
+    "front": "Quem elabora o PNI?",
+    "back": "Ministério da Saúde.",
+    "hint": "Lei 6.259, art. 3º.",
+    "order_index": 28
+  },
+  {
+    "id": "FC-CE-17-02",
+    "topic_id": "CE-17",
+    "front": "Qual resolução revogou a SS 88/2024?",
+    "back": "SS 119/2026.",
+    "hint": "Art. 6º da nova lista.",
+    "order_index": 29
+  },
+  {
+    "id": "FC-CE-17-03",
+    "topic_id": "CE-17",
+    "front": "Qual resolução de 2025 foi expressamente mantida pela SS 105/2026?",
+    "back": "SS 131/2025.",
+    "hint": "SS 105, art. 2º.",
+    "order_index": 30
+  },
+  {
+    "id": "FC-CE-17-04",
+    "topic_id": "CE-17",
+    "front": "A quem comunicar a inclusão de agravo na lista municipal paulista?",
+    "back": "À vigilância epidemiológica estadual.",
+    "hint": "SS 119, art. 5º.",
+    "order_index": 31
+  }
+]

@@ -1,0 +1,626 @@
+[
+  {
+    "id": "FC2-CE-06-01",
+    "topic_id": "CE-06",
+    "front": "Que alteração uterina sugere atonia na HPP?",
+    "back": "Útero flácido sugere atonia.",
+    "hint": "T de tônus",
+    "order_index": 200
+  },
+  {
+    "id": "FC2-CE-06-02",
+    "topic_id": "CE-06",
+    "front": "Qual antídoto preparar na toxicidade pelo magnésio?",
+    "back": "Gluconato de cálcio é o antídoto.",
+    "hint": "Cálcio antagoniza magnésio",
+    "order_index": 201
+  },
+  {
+    "id": "FC2-CE-06-03",
+    "topic_id": "CE-06",
+    "front": "Até quando iniciar PEP para HIV após exposição elegível?",
+    "back": "O limite para iniciar PEP é 72 horas.",
+    "hint": "Quanto antes, melhor",
+    "order_index": 202
+  },
+  {
+    "id": "FC2-CE-06-04",
+    "topic_id": "CE-06",
+    "front": "Qual a medida de supervisão no risco suicida iminente?",
+    "back": "Manter acompanhamento contínuo até assistência segura.",
+    "hint": "Segurança primeiro",
+    "order_index": 203
+  },
+  {
+    "id": "FC2-CE-02-01",
+    "topic_id": "CE-02",
+    "front": "Qual o fator do equipo padrão de microgotas?",
+    "back": "O microgotas fornece 60 microgotas/mL.",
+    "hint": "Um minuto tem 60 segundos",
+    "order_index": 204
+  },
+  {
+    "id": "FC2-CE-02-02",
+    "topic_id": "CE-02",
+    "front": "Como obter o volume a partir da dose em mg?",
+    "back": "Divida mg prescritos pela concentração em mg/mL.",
+    "hint": "Cancele mg",
+    "order_index": 205
+  },
+  {
+    "id": "FC2-CE-02-03",
+    "topic_id": "CE-02",
+    "front": "Quantas horas diárias por paciente intensivo no parecer de 2024?",
+    "back": "O cuidado intensivo corresponde a 18 h por paciente/dia.",
+    "hint": "Parecer 1/2024",
+    "order_index": 206
+  },
+  {
+    "id": "FC2-CE-02-04",
+    "topic_id": "CE-02",
+    "front": "Qual o IST mínimo geral do parecer para cobertura de ausências?",
+    "back": "O índice de segurança técnica mínimo é 15%.",
+    "hint": "Parecer 1/2024",
+    "order_index": 207
+  },
+  {
+    "id": "FC2-CE-12-01",
+    "topic_id": "CE-12",
+    "front": "Qual direção da escala de Braden indica maior risco?",
+    "back": "Menor pontuação indica maior risco.",
+    "hint": "Braden baixa, risco alto",
+    "order_index": 208
+  },
+  {
+    "id": "FC2-CE-12-02",
+    "topic_id": "CE-12",
+    "front": "Qual posição deixa o abdome voltado ao colchão?",
+    "back": "Na prona o abdome fica voltado ao leito.",
+    "hint": "Prona, peito para baixo",
+    "order_index": 209
+  },
+  {
+    "id": "FC2-CE-12-03",
+    "topic_id": "CE-12",
+    "front": "Qual posição inclina o corpo com a cabeça mais baixa?",
+    "back": "No Trendelenburg a cabeça fica abaixo dos pés.",
+    "hint": "Observe o plano inteiro",
+    "order_index": 210
+  },
+  {
+    "id": "FC2-CE-20-01",
+    "topic_id": "CE-20",
+    "front": "Quando integrar cuidados paliativos à terapia da doença?",
+    "back": "A integração pode começar precocemente.",
+    "hint": "PNCP",
+    "order_index": 211
+  },
+  {
+    "id": "FC2-CE-20-02",
+    "topic_id": "CE-20",
+    "front": "Qual etapa do SPIKES identifica quanto a pessoa deseja saber?",
+    "back": "O convite identifica a preferência por informação.",
+    "hint": "I de invitation",
+    "order_index": 212
+  },
+  {
+    "id": "FC2-CE-20-03",
+    "topic_id": "CE-20",
+    "front": "Que efeito intestinal antecipar com opioides?",
+    "back": "Opioides podem provocar constipação.",
+    "hint": "Monitorar evacuações",
+    "order_index": 213
+  },
+  {
+    "id": "FC2-CE-21-01",
+    "topic_id": "CE-21",
+    "front": "Qual a duração mínima da alteração que caracteriza cronicidade renal?",
+    "back": "A cronicidade renal requer pelo menos três meses.",
+    "hint": "KDIGO",
+    "order_index": 214
+  },
+  {
+    "id": "FC2-CE-21-02",
+    "topic_id": "CE-21",
+    "front": "Qual exame funcional confirma obstrução persistente na DPOC?",
+    "back": "A espirometria pós-broncodilatador avalia a obstrução persistente.",
+    "hint": "Fluxo expiratório",
+    "order_index": 215
+  },
+  {
+    "id": "FC2-CE-21-03",
+    "topic_id": "CE-21",
+    "front": "Como verificar a técnica do inalador?",
+    "back": "Peça demonstração do uso pelo paciente.",
+    "hint": "Mostrar vale mais que afirmar",
+    "order_index": 216
+  },
+  {
+    "id": "FC2-CE-22-01",
+    "topic_id": "CE-22",
+    "front": "Quem responde pela AD1?",
+    "back": "A APS responde pela AD1.",
+    "hint": "Art. 538",
+    "order_index": 217
+  },
+  {
+    "id": "FC2-CE-22-02",
+    "topic_id": "CE-22",
+    "front": "Qual frequência mínima caracteriza a intensificação da AD2?",
+    "back": "Os cuidados da AD2 são no mínimo semanais.",
+    "hint": "Art. 539",
+    "order_index": 218
+  },
+  {
+    "id": "FC2-CE-22-03",
+    "topic_id": "CE-22",
+    "front": "Que serviço atua nas modalidades AD2 e AD3?",
+    "back": "O SAD atua em AD2 e AD3.",
+    "hint": "Melhor em Casa",
+    "order_index": 219
+  },
+  {
+    "id": "FC2-CE-23-01",
+    "topic_id": "CE-23",
+    "front": "Qual princípio amplia a comunicação entre coletivos?",
+    "back": "Transversalidade amplia a comunicação.",
+    "hint": "Atravessar fronteiras",
+    "order_index": 220
+  },
+  {
+    "id": "FC2-CE-23-02",
+    "topic_id": "CE-23",
+    "front": "Qual dispositivo organiza metas compartilhadas para um caso singular?",
+    "back": "O PTS organiza o cuidado singular.",
+    "hint": "Projeto Terapêutico Singular",
+    "order_index": 221
+  },
+  {
+    "id": "FC2-CE-23-03",
+    "topic_id": "CE-23",
+    "front": "Quem realiza acolhimento na PNH?",
+    "back": "Acolhimento é responsabilidade compartilhada pela equipe.",
+    "hint": "Além da recepção",
+    "order_index": 222
+  },
+  {
+    "id": "FC2-CE-23-04",
+    "topic_id": "CE-23",
+    "front": "Que princípio liga decisões administrativas ao cuidado?",
+    "back": "Atenção e gestão são indissociáveis.",
+    "hint": "Escala também afeta o cuidado",
+    "order_index": 223
+  },
+  {
+    "id": "FC2-CE-24-01",
+    "topic_id": "CE-24",
+    "front": "O que cria a adscrição?",
+    "back": "Adscrição estabelece vínculo territorial com equipe de referência.",
+    "hint": "Responsabilidade sanitária",
+    "order_index": 224
+  },
+  {
+    "id": "FC2-CE-24-02",
+    "topic_id": "CE-24",
+    "front": "Que técnica combina observação, informantes e registros?",
+    "back": "A estimativa rápida combina três fontes.",
+    "hint": "Ouvir, ver e consultar",
+    "order_index": 225
+  },
+  {
+    "id": "FC2-CE-24-03",
+    "topic_id": "CE-24",
+    "front": "Como comparar proporções entre microáreas distintas?",
+    "back": "Relacione os casos à população correspondente.",
+    "hint": "Atenção ao denominador",
+    "order_index": 226
+  },
+  {
+    "id": "FC2-CE-25-01",
+    "topic_id": "CE-25",
+    "front": "O que centra o grupo operativo de Pichon-Rivière?",
+    "back": "A tarefa organiza o grupo operativo.",
+    "hint": "Explícita e implícita",
+    "order_index": 227
+  },
+  {
+    "id": "FC2-CE-25-02",
+    "topic_id": "CE-25",
+    "front": "Qual é o ponto de partida da educação permanente?",
+    "back": "Problemas do trabalho orientam a aprendizagem.",
+    "hint": "Aprender no serviço",
+    "order_index": 228
+  },
+  {
+    "id": "FC2-CE-25-03",
+    "topic_id": "CE-25",
+    "front": "Qual estratégia sustenta a equipe de referência sem substituir seu vínculo?",
+    "back": "Apoio matricial compartilha o cuidado.",
+    "hint": "eMulti",
+    "order_index": 229
+  },
+  {
+    "id": "FC2-CE-26-01",
+    "topic_id": "CE-26",
+    "front": "Em qual fase do PDCA se comparam resultado e meta?",
+    "back": "Check compara resultado e meta.",
+    "hint": "Checar",
+    "order_index": 230
+  },
+  {
+    "id": "FC2-CE-26-02",
+    "topic_id": "CE-26",
+    "front": "Qual denominador da média de permanência hospitalar?",
+    "back": "O denominador é o número de saídas.",
+    "hint": "Inclui óbitos",
+    "order_index": 231
+  },
+  {
+    "id": "FC2-CE-26-03",
+    "topic_id": "CE-26",
+    "front": "Quando ocorre a auditoria concorrente?",
+    "back": "A auditoria concorrente ocorre durante a assistência.",
+    "hint": "Possibilita corrigir em tempo",
+    "order_index": 232
+  },
+  {
+    "id": "FC2-PS-01-01",
+    "topic_id": "PS-01",
+    "front": "Em que ano ocorreu a 8ª CNS?",
+    "back": "A 8ª CNS ocorreu em 1986.",
+    "hint": "Antes da Constituinte",
+    "order_index": 233
+  },
+  {
+    "id": "FC2-PS-01-02",
+    "topic_id": "PS-01",
+    "front": "Qual artigo define saúde como direito de todos?",
+    "back": "O art. 196 estabelece o direito universal.",
+    "hint": "CF",
+    "order_index": 234
+  },
+  {
+    "id": "FC2-PS-01-03",
+    "topic_id": "PS-01",
+    "front": "Que artigo lista competências do SUS?",
+    "back": "O art. 200 lista atribuições do SUS.",
+    "hint": "Formação e vigilância",
+    "order_index": 235
+  },
+  {
+    "id": "FC2-PS-02-01",
+    "topic_id": "PS-02",
+    "front": "Que princípio responde a quem tem acesso?",
+    "back": "Universalidade garante acesso a todos.",
+    "hint": "Quem",
+    "order_index": 236
+  },
+  {
+    "id": "FC2-PS-02-02",
+    "topic_id": "PS-02",
+    "front": "Qual princípio ajusta recursos às necessidades?",
+    "back": "Equidade considera desigualdades de necessidade.",
+    "hint": "Quanto cada um precisa",
+    "order_index": 237
+  },
+  {
+    "id": "FC2-PS-02-03",
+    "topic_id": "PS-02",
+    "front": "Quem dirige o SUS na União?",
+    "back": "O Ministério da Saúde exerce a direção federal.",
+    "hint": "Art. 9º",
+    "order_index": 238
+  },
+  {
+    "id": "FC2-PS-02-04",
+    "topic_id": "PS-02",
+    "front": "Quantas direções há em cada esfera do SUS?",
+    "back": "A direção é única em cada esfera.",
+    "hint": "Art. 198, I",
+    "order_index": 239
+  },
+  {
+    "id": "FC2-PS-07-01",
+    "topic_id": "PS-07",
+    "front": "Que ato instituiu a PNVS?",
+    "back": "A Resolução CNS 588/2018 instituiu a PNVS.",
+    "hint": "CNS",
+    "order_index": 240
+  },
+  {
+    "id": "FC2-PS-07-02",
+    "topic_id": "PS-07",
+    "front": "Quem declara ESPIN no Brasil?",
+    "back": "A declaração de ESPIN cabe ao Ministro da Saúde.",
+    "hint": "Decreto 7.616",
+    "order_index": 241
+  },
+  {
+    "id": "FC2-PS-07-03",
+    "topic_id": "PS-07",
+    "front": "Quem determina uma ESPII?",
+    "back": "O Diretor-Geral da OMS determina a ESPII.",
+    "hint": "RSI, art. 12",
+    "order_index": 242
+  },
+  {
+    "id": "FC2-PS-07-04",
+    "topic_id": "PS-07",
+    "front": "Qual vigilância estuda o processo produtivo e o adoecimento?",
+    "back": "A saúde do trabalhador investiga riscos do trabalho.",
+    "hint": "Observe a atividade exercida",
+    "order_index": 243
+  },
+  {
+    "id": "FC2-PS-09-01",
+    "topic_id": "PS-09",
+    "front": "Qual estratégia articula saúde, transporte e escola?",
+    "back": "Intersetorialidade articula políticas de setores diferentes.",
+    "hint": "Entre setores",
+    "order_index": 244
+  },
+  {
+    "id": "FC2-PS-09-02",
+    "topic_id": "PS-09",
+    "front": "Em que camada entra apoio de vizinhos?",
+    "back": "Apoio de vizinhos integra redes comunitárias.",
+    "hint": "Dahlgren e Whitehead",
+    "order_index": 245
+  },
+  {
+    "id": "FC2-PS-09-03",
+    "topic_id": "PS-09",
+    "front": "Qual princípio orienta reduzir diferenças injustas?",
+    "back": "Equidade orienta redução de desigualdades injustas.",
+    "hint": "PNPS",
+    "order_index": 246
+  },
+  {
+    "id": "FC2-PS-10-01",
+    "topic_id": "PS-10",
+    "front": "O paciente pode recusar telessaúde?",
+    "back": "A recusa do atendimento remoto é direito do paciente.",
+    "hint": "Art. 26-A",
+    "order_index": 247
+  },
+  {
+    "id": "FC2-PS-10-02",
+    "topic_id": "PS-10",
+    "front": "Qual rede conecta sistemas de dados em saúde?",
+    "back": "A RNDS viabiliza interoperabilidade.",
+    "hint": "Rede Nacional",
+    "order_index": 248
+  },
+  {
+    "id": "FC2-PS-10-03",
+    "topic_id": "PS-10",
+    "front": "Como a LGPD classifica informações de saúde identificáveis?",
+    "back": "Dados de saúde identificáveis são sensíveis.",
+    "hint": "Art. 5º, II",
+    "order_index": 249
+  },
+  {
+    "id": "FC2-PS-11-01",
+    "topic_id": "PS-11",
+    "front": "Qual comissão assessora o Ministério na incorporação de tecnologias?",
+    "back": "A Conitec assessora o Ministério da Saúde.",
+    "hint": "Art. 19-Q",
+    "order_index": 250
+  },
+  {
+    "id": "FC2-PS-11-02",
+    "topic_id": "PS-11",
+    "front": "Qual relação reúne medicamentos essenciais?",
+    "back": "A RENAME reúne medicamentos essenciais.",
+    "hint": "M de medicamentos",
+    "order_index": 251
+  },
+  {
+    "id": "FC2-PS-11-03",
+    "topic_id": "PS-11",
+    "front": "Qual órgão concede registro sanitário de medicamento no Brasil?",
+    "back": "A Anvisa concede registro sanitário.",
+    "hint": "Registro precede análise de acesso",
+    "order_index": 252
+  },
+  {
+    "id": "FC2-PS-11-04",
+    "topic_id": "PS-11",
+    "front": "Como se combinam os requisitos do Tema 6?",
+    "back": "Os requisitos de concessão excepcional são cumulativos.",
+    "hint": "STF",
+    "order_index": 253
+  },
+  {
+    "id": "FC2-PS-12-01",
+    "topic_id": "PS-12",
+    "front": "Qual prazo para notificação de evento adverso com óbito pela RDC 36?",
+    "back": "O limite é 72 horas a partir do ocorrido.",
+    "hint": "Art. 10, parágrafo único",
+    "order_index": 254
+  },
+  {
+    "id": "FC2-PS-12-02",
+    "topic_id": "PS-12",
+    "front": "Qual marco mensal de notificação pela RDC 36?",
+    "back": "Até o 15º dia útil do mês seguinte.",
+    "hint": "Art. 10",
+    "order_index": 255
+  },
+  {
+    "id": "FC2-PS-12-03",
+    "topic_id": "PS-12",
+    "front": "Qual incidente resulta em dano?",
+    "back": "Evento adverso é incidente com dano.",
+    "hint": "RDC 36, art. 3º",
+    "order_index": 256
+  },
+  {
+    "id": "FC2-PS-13-01",
+    "topic_id": "PS-13",
+    "front": "Quando cabe recorrer à complementação privada pelo art. 24?",
+    "back": "A insuficiência da oferta pública pode justificar complementação.",
+    "hint": "Lei 8.080",
+    "order_index": 257
+  },
+  {
+    "id": "FC2-PS-13-02",
+    "topic_id": "PS-13",
+    "front": "Quem tem preferência na participação complementar?",
+    "back": "Filantrópicas e entidades sem fins lucrativos têm preferência.",
+    "hint": "Art. 199, § 1º",
+    "order_index": 258
+  },
+  {
+    "id": "FC2-PS-13-03",
+    "topic_id": "PS-13",
+    "front": "Que repasse é vedado a instituição privada lucrativa?",
+    "back": "É vedado conceder auxílio ou subvenção pública.",
+    "hint": "Art. 199, § 2º",
+    "order_index": 259
+  },
+  {
+    "id": "FC2-PS-14-01",
+    "topic_id": "PS-14",
+    "front": "Qual princípio protege a decisão informada?",
+    "back": "A autonomia protege a escolha informada.",
+    "hint": "Art. 42",
+    "order_index": 260
+  },
+  {
+    "id": "FC2-PS-14-02",
+    "topic_id": "PS-14",
+    "front": "Qual princípio orienta evitar dano?",
+    "back": "Não maleficência orienta evitar dano.",
+    "hint": "Não causar mal",
+    "order_index": 261
+  },
+  {
+    "id": "FC2-PS-14-03",
+    "topic_id": "PS-14",
+    "front": "Qual princípio orienta alocar vagas escassas?",
+    "back": "Justiça distributiva orienta a alocação.",
+    "hint": "Critérios transparentes",
+    "order_index": 262
+  },
+  {
+    "id": "FC2-LP-02-01",
+    "topic_id": "LP-02",
+    "front": "Como se chama a pluralidade de sentidos de uma palavra?",
+    "back": "Polissemia é a multiplicidade de sentidos relacionados.",
+    "hint": "Poli, muitos",
+    "order_index": 263
+  },
+  {
+    "id": "FC2-LP-02-02",
+    "topic_id": "LP-02",
+    "front": "Qual o antônimo de grave ao descrever um som?",
+    "back": "Em altura sonora, grave se opõe a agudo.",
+    "hint": "Ouça a nota",
+    "order_index": 264
+  },
+  {
+    "id": "FC2-LP-02-03",
+    "topic_id": "LP-02",
+    "front": "Qual diferença existe entre atenuar e eliminar?",
+    "back": "Atenuar é reduzir a intensidade.",
+    "hint": "Pode restar parte",
+    "order_index": 265
+  },
+  {
+    "id": "FC2-LP-03-01",
+    "topic_id": "LP-03",
+    "front": "Qual figura usa transferência por semelhança?",
+    "back": "Metáfora aproxima por semelhança.",
+    "hint": "Ponte de imagens",
+    "order_index": 266
+  },
+  {
+    "id": "FC2-LP-03-02",
+    "topic_id": "LP-03",
+    "front": "Qual figura troca autor por obra?",
+    "back": "Metonímia usa associação.",
+    "hint": "Ler o autor",
+    "order_index": 267
+  },
+  {
+    "id": "FC2-LP-03-03",
+    "topic_id": "LP-03",
+    "front": "Qual figura suaviza uma expressão dura?",
+    "back": "Eufemismo atenua a expressão.",
+    "hint": "Suavizar",
+    "order_index": 268
+  },
+  {
+    "id": "FC2-LP-05-01",
+    "topic_id": "LP-05",
+    "front": "Que relação concessiva costuma exigir subjuntivo?",
+    "back": "Embora introduz concessão com subjuntivo.",
+    "hint": "Embora chova",
+    "order_index": 269
+  },
+  {
+    "id": "FC2-LP-05-02",
+    "topic_id": "LP-05",
+    "front": "Com qual nome concorda cujo?",
+    "back": "Cujo concorda com o elemento possuído.",
+    "hint": "Autora cujos livros",
+    "order_index": 270
+  },
+  {
+    "id": "FC2-LP-05-03",
+    "topic_id": "LP-05",
+    "front": "Que valor tem portanto?",
+    "back": "Portanto indica conclusão.",
+    "hint": "Logo, nesse uso",
+    "order_index": 271
+  },
+  {
+    "id": "FC2-LP-05-04",
+    "topic_id": "LP-05",
+    "front": "Qual relativo equivale a em que com lugar?",
+    "back": "Onde retoma lugar.",
+    "hint": "A casa onde moro",
+    "order_index": 272
+  },
+  {
+    "id": "FC2-LP-05-05",
+    "topic_id": "LP-05",
+    "front": "Qual tempo expressa hábito passado em “lia diariamente”?",
+    "back": "O pretérito imperfeito pode indicar hábito passado.",
+    "hint": "Ação habitual",
+    "order_index": 273
+  },
+  {
+    "id": "FC2-LP-08-01",
+    "topic_id": "LP-08",
+    "front": "Onde fica o pronome em oração com não antes do verbo?",
+    "back": "A negativa exige próclise nessa estrutura.",
+    "hint": "Não me diga",
+    "order_index": 274
+  },
+  {
+    "id": "FC2-LP-08-02",
+    "topic_id": "LP-08",
+    "front": "Qual a colocação em “disseram-me”?",
+    "back": "Ênclise coloca o pronome depois do verbo.",
+    "hint": "Hífen final",
+    "order_index": 275
+  },
+  {
+    "id": "FC2-LP-08-03",
+    "topic_id": "LP-08",
+    "front": "Quais futuros simples admitem mesóclise?",
+    "back": "Futuro do presente e futuro do pretérito admitem mesóclise.",
+    "hint": "Direi e diria",
+    "order_index": 276
+  },
+  {
+    "id": "FC2-LP-08-04",
+    "topic_id": "LP-08",
+    "front": "Que efeito tem o relativo que sobre pronome átono junto ao verbo subordinado?",
+    "back": "O relativo que atrai o pronome.",
+    "hint": "A carta que me deram",
+    "order_index": 277
+  }
+]

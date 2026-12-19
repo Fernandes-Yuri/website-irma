@@ -1,0 +1,31 @@
+Olá, Ingrid! Para fechar o bloco de vigilância e legislação estadual do edital de Jandira, hoje vamos revisar Doenças de Notificação Compulsória, Doenças Exantemáticas, Bloqueio Vacinal, a Resolução SS-SP número 119 de 2026 e o Código Sanitário do Estado de São Paulo, a Lei Estadual 10.083 de 1998.
+
+Primeiro, atenção à atualização normativa paulista que está escrita com todas as letras no seu edital: em junho de 2026 foi publicada a Resolução SS-SP 119 de 2026, que atualizou a Lista de Doenças, Agravos e Eventos de Saúde Pública de Notificação Compulsória no Estado de São Paulo, revogando a antiga Resolução SS 88 de 2024 e alinhando os fluxos com o Ministério da Saúde e o CVE-SP.
+
+Na prática de prova, a VUNESP foca em quatro pilares desse assunto:
+
+Pilar um: quem deve notificar e quando. Pela Lei Federal 6.259 de 1975 e pelo Código Sanitário de São Paulo, a Lei 10.083 de 1998, a notificação compulsória é obrigatória para médicos, enfermeiros e outros profissionais de saúde, além dos responsáveis por estabelecimentos públicos e privados. E atenção: notifica-se sempre a suspeita clínica, não se espera a confirmação laboratorial!
+
+Pilar dois: notificação imediata em até 24 horas versus notificação semanal.
+Notificação imediata em até 24 horas vale para agravos de alto potencial epidêmico, gravidade ou risco de disseminação rápida, como: sarampo, rubéola, meningite, raiva humana, febre amarela, dengue com sinais de alarme ou óbito, botulismo, cólera, peste, poliomielite, eventos de saúde pública inusitados, surtos e ESAVI grave.
+Já a notificação semanal, em até 7 dias, abrange agravos de acompanhamento contínuo sem necessidade de bloqueio em horas, como tuberculose, hanseníase, hepatites virais em geral, sífilis adquirida e gestacional, esquistossomose e toxoplasmose gestacional.
+
+Pilar três: doenças exantemáticas e bloqueio vacinal.
+O sarampo é a estrela das questões! É doença viral altamente contagiosa transmitida por aerossóis, com febre alta, tosse, coriza, conjuntivite, manchas de Koplik na mucosa oral e exantema maculopapular que começa atrás das orelhas e no rosto e desce para o corpo.
+Diante de um caso suspeito de sarampo ou rubéola, além da notificação imediata em até 24 horas e coleta de sorologia, a enfermeira coordena o bloqueio vacinal seletivo! Esse bloqueio deve ser realizado preferencialmente em até 72 horas após o contato com o caso suspeito, vacinando contatos suscetíveis a partir de 6 meses de idade conforme as normas do PEI/CVE-SP e do PNI.
+
+Pilar quatro: o Código Sanitário Paulista, Lei Estadual 10.083 de 1998. Ele integra ações de vigilância sanitária e epidemiológica no estado, garante o direito à informação em saúde, prevê o dever de notificação de agravos e estabelece que as ações sanitárias devem proteger a saúde coletiva e prevenir riscos ambientais, ocupacionais e transmissíveis.
+
+Duas pegadinhas clássicas da VUNESP:
+
+Pegadinha um: colocar sarampo ou meningite como notificação semanal. Nunca! Sarampo, rubéola, raiva humana e meningites são notificação imediata em até 24 horas.
+
+Pegadinha dois: dizer que o bloqueio vacinal do sarampo só começa depois que sair o resultado positivo do exame de sangue. Errado! O bloqueio vacinal seletivo é feito diante da suspeita clínica, idealmente em até 72 horas do contato, justamente para cortar a cadeia de transmissão antes que o surto se espalhe.
+
+Check-in relâmpago!
+
+Primeira pergunta: qual resolução paulista de 2026 atualizou a lista de doenças de notificação compulsória em São Paulo, revogando a SS 88 de 2024? ... ... Resposta: Resolução SS-SP número 119 de 2026.
+
+Segunda pergunta: diante de um caso suspeito de sarampo, qual o prazo da notificação e o prazo ideal para o bloqueio vacinal seletivo? ... ... Resposta: notificação imediata em até 24 horas e bloqueio vacinal seletivo em até 72 horas do contato, sem esperar confirmação laboratorial.
+
+Parabéns por fechar todo o bloco de imunização e vigilância em áudio! Você está construindo uma base fortíssima para a prova.

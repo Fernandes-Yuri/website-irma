@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b6b62" id="meta-theme-color">
+  <meta name="description" content="Aplicativo PWA de estudos para Enfermeira SMS Jandira/SP (VUNESP 03/2026) com progresso offline, simulados, flashcards e podcast.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Enfermeira SMS">
+  <title>Enfermeira SMS · Estudos</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/study.css">
+</head>
+<body>
+
+  <!-- Sprite SVG inline (zero dependencias externas) -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-quiz" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 6V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-2"/></symbol>
+    <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M17.94 17.94A10.94 10.94 0 0 1 12 19c-6.5 0-10-7-10-7a18.4 18.4 0 0 1 5.06-5.94"/><path d="M1 1l22 22"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 5c6.5 0 10 7 10 7a18.5 18.5 0 0 1-2.16 3.19"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor" stroke="none"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 2v6h-6"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 22v-6h6"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></symbol>
+  </svg>
+
+  <!-- TOAST DE ATUALIZAÇÃO DO APP -->
+  <div class="toast" id="update-toast" role="status" hidden>
+    <span>Nova versão do app pronta</span>
+    <button type="button" id="btn-apply-update">Atualizar</button>
+  </div>
+
+  <!-- TELA DE LOGIN -->
+  <section class="auth-screen" id="view-login">
+    <div class="auth-card">
+      <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.1rem;">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <div>
+          <strong style="display:block;font-size:1rem;">Enfermeira SMS · Jandira/SP</strong>
+          <small class="muted">Concurso 03/2026 · VUNESP · PJAN2603</small>
+        </div>
+      </div>
+
+      <h1 style="margin:0 0 0.4rem;font-size:1.38rem;">Sua memória de estudos</h1>
+      <p class="muted small" style="margin:0 0 1.2rem;">Sem cadastro e sem dados pessoais — apenas seu nome e sua senha para salvar progresso, anotações, simulados e flashcards entre celular e computador.</p>
+
+      <form id="login-form" class="form-stack" novalidate>
+        <label class="field">
+          <span>Nome</span>
+          <input type="text" id="login-name" name="name" autocomplete="username" autocapitalize="words" placeholder="Ex.: Ingrid" required>
+        </label>
+        <label class="field">
+          <span>Senha</span>
+          <div class="pass-wrap">
+            <input type="password" id="login-pass" name="password" autocomplete="current-password" placeholder="Digite sua senha" required>
+            <button type="button" class="pass-eye" id="btn-toggle-pass" aria-label="Mostrar senha">
+              <svg class="icon"><use href="#i-eye"/></svg>
+            </button>
+          </div>
+        </label>
+        <p class="alert alert--error" id="login-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn--primary btn--lg btn--block" id="login-submit">Entrar</button>
+      </form>
+
+      <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-top:1.25rem;padding-top:0.9rem;border-top:1px solid var(--border);font-size:0.8rem;" class="muted">
+        <span>Prova: <strong>21/02/2027</strong> · 46 vagas</span>
+        <span>PWA Offline + HTTPS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP SHELL AUTENTICADO -->
+  <div class="app-shell" id="view-app" hidden>
+
+    <!-- Sidebar Desktop (>= 960px) -->
+    <aside class="sidebar" aria-label="Menu lateral">
+      <div class="sidebar__brand">
+        <span class="brand-mark brand-mark--sm" aria-hidden="true">+</span>
+        <div>
+          <strong style="display:block;font-size:0.95rem;">Enfermeira SMS</strong>
+          <small class="muted">Jandira/SP · 03/2026</small>
+        </div>
+      </div>
+      <nav class="sidebar__nav">
+        <button type="button" class="sidebar__btn is-active" data-tab="painel"><svg class="icon"><use href="#i-home"/></svg> Início</button>
+        <button type="button" class="sidebar__btn" data-tab="conteudo"><svg class="icon"><use href="#i-book"/></svg> 49 Tópicos</button>
+        <button type="button" class="sidebar__btn" data-tab="simulado"><svg class="icon"><use href="#i-quiz"/></svg> Simulado</button>
+        <button type="button" class="sidebar__btn" data-tab="flashcards"><svg class="icon"><use href="#i-cards"/></svg> Flashcards <span class="sidebar-badge" id="sb-fc-badge" hidden>0</span></button>
+        <button type="button" class="sidebar__btn" data-tab="recursos"><svg class="icon"><use href="#i-audio"/></svg> Podcast &amp; Editais</button>
+      </nav>
+      <div class="sidebar__foot">
+        <button type="button" class="btn btn--outline btn--sm btn--block" data-open-account>
+          <svg class="icon"><use href="#i-user"/></svg>
+          <span id="sb-user-name">Conta</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- App Bar Fixa no Topo -->
+    <header class="appbar">
+      <div class="appbar__inner">
+        <div class="appbar__left">
+          <span class="brand-mark brand-mark--sm" aria-hidden="true">+</span>
+          <h1 class="appbar__title" id="appbar-title">Início</h1>
+        </div>
+        <div class="appbar__right">
+          <button type="button" class="sync-pill" id="sync-pill" title="Status de sincronização">
+            <span class="sync-pill__dot" aria-hidden="true"></span>
+            <span id="sync-pill-text">Online</span>
+          </button>
+          <button type="button" class="icon-btn" id="btn-open-account" data-open-account aria-label="Conta e configurações">
+            <svg class="icon"><use href="#i-user"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+
+      <!-- ABA 1: INÍCIO / PAINEL -->
+      <section class="panel-view" id="tab-painel">
+        <div class="install-card" id="install-card" hidden>
+          <div>
+            <strong style="display:block;font-size:0.92rem;">Instalar no celular</strong>
+            <small class="muted" id="install-card-desc">Abra com 1 toque na tela inicial e estude offline.</small>
+          </div>
+          <div style="display:flex;gap:0.4rem;flex-shrink:0;">
+            <button type="button" class="btn btn--primary btn--sm" id="btn-install-now">Instalar</button>
+            <button type="button" class="icon-btn icon-btn--ghost" id="btn-install-dismiss" aria-label="Dispensar"><svg class="icon"><use href="#i-x"/></svg></button>
+          </div>
+        </div>
+
+        <div class="hero-banner">
+          <div>
+            <p class="eyebrow">Concurso 03/2026 · VUNESP</p>
+            <h1 id="welcome-title">Olá!</h1>
+            <p class="hero-sub">50 questões objetivas · Meta de 35 acertos</p>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-box__num" id="stat-days">—</span>
+            <span class="countdown-box__lbl">dias para a prova<br>21/02/2027</span>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <button type="button" class="btn btn--primary btn--lg" data-quick-preset="rapido">
+            <svg class="icon"><use href="#i-quiz"/></svg> Simulado rápido
+          </button>
+          <button type="button" class="btn btn--accent btn--lg" data-go-tab="flashcards">
+            <svg class="icon"><use href="#i-cards"/></svg> Flashcards (<span id="cta-fc-count">0</span>)
+          </button>
+        </div>
+
+        <section class="card" id="weekly-plan"></section>
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span class="stat-card__label">Tópicos revisados</span>
+            <strong class="stat-card__value" id="stat-topics">0 / 49</strong>
+            <span class="stat-card__hint" id="stat-topics-sub">0 estudando</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__label">Flashcards hoje</span>
+            <strong class="stat-card__value" id="stat-fc-due">0</strong>
+            <span class="stat-card__hint">revisão espaçada</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__label">Sequência</span>
+            <strong class="stat-card__value" id="stat-streak">0 dias</strong>
+            <span class="stat-card__hint" id="stat-attempts">0 simulados</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__label">Meta na prova</span>
+            <strong class="stat-card__value">≥ 70%</strong>
+            <span class="stat-card__hint">35+ acertos de 50</span>
+          </article>
+        </div>
+
+        <div class="two-col">
+          <section class="card">
+            <div class="card__head">
+              <h2>Aproveitamento por disciplina</h2>
+              <span class="muted small">Meta 70%</span>
+            </div>
+            <div id="disc-bars" class="bars-list"></div>
+            <div style="margin-top:0.95rem;display:flex;gap:0.55rem;flex-wrap:wrap;">
+              <button type="button" class="btn btn--outline btn--sm" data-quick-preset="erros">Refazer só as erradas</button>
+              <button type="button" class="btn btn--outline btn--sm" data-go-tab="conteudo">Ver os 49 tópicos</button>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card__head">
+              <h2>Pontos prioritários</h2>
+              <span class="muted small">Menor acerto</span>
+            </div>
+            <div id="weak-topics-list" class="list-stack">
+              <p class="muted small" style="margin:0;">Responda seu primeiro simulado para mapear os tópicos que mais precisam de revisão.</p>
+            </div>
+          </section>
+        </div>
+
+        <section class="card" style="margin-top:0.9rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:0.75rem;flex-wrap:wrap;">
+            <div style="min-width:0;flex:1;">
+              <strong style="display:block;font-size:0.96rem;">Exportar estudos em PDF (Gemini / ChatGPT)</strong>
+              <small class="muted">Leve seu progresso, erros e anotações em PDF pronto para tirar dúvidas com IA — funciona até offline.</small>
+            </div>
+            <button type="button" class="btn btn--outline" data-open-export>
+              <svg class="icon"><use href="#i-share"/></svg> Exportar PDF
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <!-- ABA 2: 49 TÓPICOS -->
+      <section class="panel-view" id="tab-conteudo" hidden>
+        <div style="display:flex;flex-direction:column;gap:0.65rem;margin-bottom:0.9rem;">
+          <div class="chips-scroll" id="topic-disc-filter">
+            <button type="button" class="chip is-active" data-disc="">Todas (49)</button>
+            <button type="button" class="chip" data-disc="CE">Enfermagem (26)</button>
+            <button type="button" class="chip" data-disc="LP">Português (9)</button>
+            <button type="button" class="chip" data-disc="PS">Política de Saúde (14)</button>
+          </div>
+          <div class="two-col-tight">
+            <input type="search" id="topic-search" placeholder="Buscar tópico ou anotação…">
+            <select id="topic-status-filter" class="select-input" aria-label="Filtrar por status">
+              <option value="">Todos os status</option>
+              <option value="nao_iniciado">Não iniciado</option>
+              <option value="estudando">Estudando</option>
+              <option value="revisado">Revisado</option>
+              <option value="dominado">Dominado</option>
+            </select>
+          </div>
+        </div>
+        <div id="topics-list" class="topics-grid"></div>
+      </section>
+
+      <!-- ABA 3: SIMULADO -->
+      <section class="panel-view" id="tab-simulado" hidden>
+        <div id="quiz-setup-wrap">
+          <section class="card" style="margin-bottom:1rem">
+            <h3>Simulados fechados</h3>
+            <p class="small muted">Cadernos autorais reservados · 50 questões · 3h. Conecte-se para abrir. O cronômetro começa ao tocar.</p>
+            <div class="form-stack">
+              <button class="btn btn--primary" data-book="1">Fazer Simulado Fechado #1</button>
+              <button class="btn btn--outline" data-book="2">Fazer Simulado Fechado #2</button>
+            </div>
+            <p class="alert alert--error" id="book-error" hidden></p>
+          </section>
+          <div class="preset-grid">
+            <button type="button" class="preset-btn" data-quick-preset="rapido">
+              <strong>Treino rápido · 10q</strong>
+              <small>Corrige na hora, todas as matérias</small>
+            </button>
+            <button type="button" class="preset-btn" data-quick-preset="erros">
+              <strong>Só as que errei</strong>
+              <small>Revisão direta dos seus erros</small>
+            </button>
+            <button type="button" class="preset-btn" data-quick-preset="prova50">
+              <strong>Prova completa · 50q</strong>
+              <small>Cronômetro 3h · formato VUNESP</small>
+            </button>
+          </div>
+
+          <div class="two-col">
+            <section class="card">
+              <div class="card__head"><h3>Personalizar simulado</h3></div>
+              <div class="form-stack">
+                <div class="field">
+                  <span>Modo</span>
+                  <div class="chips" id="quiz-mode-chips">
+                    <button type="button" class="chip is-active" data-mode="estudo">Estudo</button>
+                    <button type="button" class="chip" data-mode="prova">Prova (3h)</button>
+                    <button type="button" class="chip" data-mode="erros">Só erradas</button>
+                    <button type="button" class="chip" data-mode="ineditas">Inéditas</button>
+                  </div>
+                </div>
+                <div class="field">
+                  <span>Disciplina</span>
+                  <div class="chips" id="quiz-disc-chips">
+                    <button type="button" class="chip is-active" data-disc="todas">Todas</button>
+                    <button type="button" class="chip" data-disc="CE">Enfermagem</button>
+                    <button type="button" class="chip" data-disc="LP">Português</button>
+                    <button type="button" class="chip" data-disc="PS">Política de Saúde</button>
+                  </div>
+                </div>
+                <label class="field">
+                  <span>Tópico específico (opcional)</span>
+                  <select id="quiz-topic-select" class="select-input">
+                    <option value="">Qualquer tópico</option>
+                  </select>
+                </label>
+                <div class="field">
+                  <span>Quantidade</span>
+                  <div class="chips" id="quiz-count-chips">
+                    <button type="button" class="chip" data-count="10">10</button>
+                    <button type="button" class="chip is-active" data-count="20">20</button>
+                    <button type="button" class="chip" data-count="50">50</button>
+                  </div>
+                </div>
+                <p class="alert alert--error" id="quiz-setup-error" hidden></p>
+                <button type="button" class="btn btn--primary btn--lg btn--block" id="btn-start-quiz">Iniciar simulado</button>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="card__head">
+                <h3>Histórico recente</h3>
+                <span class="muted small">Sincronizado</span>
+              </div>
+              <div id="attempts-history" class="list-stack">
+                <p class="muted small" style="margin:0;">Nenhum simulado concluído ainda.</p>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- Execução do Simulado -->
+        <section id="quiz-runner" hidden>
+          <div class="card">
+            <div class="runner-bar">
+              <div style="display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap;">
+                <span class="badge" id="q-disc-badge">—</span>
+                <span class="badge" id="q-topic-badge">—</span>
+                <span class="small"><strong><span id="q-num">1</span>/<span id="q-total">20</span></strong></span>
+              </div>
+              <div style="display:flex;align-items:center;gap:0.4rem;">
+                <span class="runner-timer" id="q-timer">00:00</span>
+                <button type="button" class="btn btn--ghost btn--sm" id="btn-q-cancel">Sair</button>
+              </div>
+            </div>
+            <div class="progress-track"><div class="progress-fill" id="q-progress"></div></div>
+
+            <div class="q-context" id="q-context" hidden></div>
+            <h3 class="q-stem" id="q-stem"></h3>
+            <div class="q-options" id="q-options"></div>
+            <div class="q-feedback" id="q-feedback" hidden></div>
+          </div>
+
+          <!-- Barra Fixa na Zona do Polegar -->
+          <div class="quiz-dock" id="quiz-dock">
+            <button type="button" class="btn btn--outline btn--sm" id="btn-q-prev">← Anterior</button>
+            <button type="button" class="btn btn--outline btn--sm" id="btn-q-map">
+              <svg class="icon"><use href="#i-grid"/></svg> Mapa
+            </button>
+            <button type="button" class="btn btn--primary btn--sm" id="btn-q-next">Próxima →</button>
+          </div>
+        </section>
+
+        <!-- Resultado do Simulado -->
+        <section class="card" id="quiz-result" hidden>
+          <div style="display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;margin-bottom:1.1rem;">
+            <div class="score-circle" id="res-pct">0%</div>
+            <div style="flex:1;min-width:200px;">
+              <h3 id="res-title" style="margin:0 0 0.25rem;">Simulado salvo!</h3>
+              <p id="res-summary" class="muted small" style="margin:0 0 0.7rem;"></p>
+              <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                <button type="button" class="btn btn--accent btn--sm" id="btn-retry-wrong" hidden>Refazer só erradas</button>
+                <button class="btn btn--outline btn--sm" id="result-pdf">Baixar PDF</button>
+                <button type="button" class="btn btn--primary btn--sm" id="btn-new-quiz">Novo simulado</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="two-col" style="margin-bottom:1rem;">
+            <div>
+              <h4 style="margin:0 0 0.5rem;">Por disciplina</h4>
+              <div id="res-by-disc" class="bars-list"></div>
+            </div>
+            <div>
+              <h4 style="margin:0 0 0.5rem;">Por tópico</h4>
+              <div id="res-by-topic" class="bars-list"></div>
+            </div>
+          </div>
+
+          <details open>
+            <summary style="cursor:pointer;font-weight:800;padding:0.4rem 0;">Correção comentada</summary>
+            <div id="res-review-list" class="list-stack" style="margin-top:0.65rem;"></div>
+          </details>
+        </section>
+      </section>
+
+      <!-- ABA 4: FLASHCARDS SM-2 -->
+      <section class="panel-view" id="tab-flashcards" hidden>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.6rem;flex-wrap:wrap;margin-bottom:0.9rem;">
+          <div class="chips-scroll" id="fc-disc-filter">
+            <button type="button" class="chip is-active" data-disc="">Todas</button>
+            <button type="button" class="chip" data-disc="CE">Enfermagem</button>
+            <button type="button" class="chip" data-disc="LP">Português</button>
+            <button type="button" class="chip" data-disc="PS">Política de Saúde</button>
+          </div>
+          <span class="muted small" id="fc-counter">0 pendentes</span>
+        </div>
+        <div id="fc-stage"></div>
+      </section>
+
+      <!-- ABA 5: PODCAST & EDITAIS -->
+      <section class="panel-view" id="tab-recursos" hidden>
+        <section class="card" style="margin-bottom:1rem;">
+          <p class="eyebrow">Áudio sob demanda + tela de bloqueio</p>
+          <h2 id="aud-now-title" style="margin:0 0 0.3rem;font-size:1.18rem;">Podcast de Revisão</h2>
+          <p id="aud-now-desc" class="muted small" style="margin:0 0 0.85rem;">Áudios hospedados no servidor para manter o app leve — continue ouvindo mesmo navegando ou com a tela bloqueada.</p>
+
+          <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.75rem;">
+            <button type="button" class="btn btn--outline btn--sm" id="aud-back">-15s</button>
+            <button type="button" class="btn btn--primary" id="aud-play">
+              <svg class="icon"><use href="#i-play"/></svg> Ouvir
+            </button>
+            <button type="button" class="btn btn--outline btn--sm" id="aud-fwd">+15s</button>
+            <button type="button" class="btn btn--outline btn--sm" id="aud-speed">1×</button>
+            <span class="muted small" id="aud-time" style="margin-left:auto;">00:00 / --:--</span>
+          </div>
+          <input type="range" id="aud-seek" min="0" max="1000" value="0" style="width:100%;" aria-label="Posição do áudio">
+          <audio id="podcast-audio" preload="metadata"></audio>
+
+          <details id="aud-refs-box" style="margin-top:0.85rem;" hidden>
+            <summary style="cursor:pointer;font-weight:700;font-size:0.88rem;color:var(--primary);">Ver referências oficiais e roteiro deste episódio</summary>
+            <div id="aud-refs-body" style="margin-top:0.65rem;font-size:0.86rem;"></div>
+          </details>
+        </section>
+
+        <section class="card" style="margin-bottom:1rem;">
+          <div class="card__head">
+            <h3>Episódios disponíveis</h3>
+            <span class="muted small" id="aud-playlist-count">0 episódios</span>
+          </div>
+          <div class="chips-scroll" id="aud-disc-filter" style="margin-bottom:0.75rem;">
+            <button type="button" class="chip is-active" data-disc="">Todos</button>
+            <button type="button" class="chip" data-disc="CE">Enfermagem</button>
+            <button type="button" class="chip" data-disc="PS">Política de Saúde</button>
+            <button type="button" class="chip" data-disc="LP">Português</button>
+          </div>
+          <div id="aud-playlist" class="list-stack">
+            <p class="muted small" style="margin:0;">Carregando episódios…</p>
+          </div>
+        </section>
+
+        <div class="two-col">
+          <section class="card">
+            <h3 style="margin:0 0 0.75rem;">Editais em PDF (offline após abrir)</h3>
+            <div class="list-stack">
+              <a class="doc-link" href="pdfs/Edital_03_2026_VUNESP.pdf" target="_blank" rel="noopener noreferrer">
+                <strong>Edital 03/2026 — Concurso Vigente (VUNESP)</strong>
+                <small class="muted">PDF · 85 páginas · abre em nova aba</small>
+              </a>
+              <a class="doc-link" href="pdfs/Edital_001_2023.pdf" target="_blank" rel="noopener noreferrer">
+                <strong>Edital 001/2023 — Prova Anterior (INDEPAC)</strong>
+                <small class="muted">PDF · 70 páginas · abre em nova aba</small>
+              </a>
+            </div>
+          </section>
+
+          <section class="card">
+            <h3 style="margin:0 0 0.75rem;">Canais oficiais</h3>
+            <div class="list-stack">
+              <a class="doc-link" href="https://www.vunesp.com.br/PJAN2603" target="_blank" rel="noopener noreferrer">
+                <strong>Concurso na VUNESP (PJAN2603)</strong>
+                <small class="muted">Inscrições, retificações e avisos</small>
+              </a>
+              <a class="doc-link" href="https://portal.jandira.sp.gov.br/" target="_blank" rel="noopener noreferrer">
+                <strong>Portal da Prefeitura de Jandira/SP</strong>
+                <small class="muted">Jornal Oficial e publicações municipais</small>
+              </a>
+            </div>
+          </section>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- MINI-PLAYER PERSISTENTE (ACIMA DA BOTTOM NAV) -->
+    <div class="mini-player" id="mini-player" hidden>
+      <button type="button" class="mini-player__btn" id="mp-play" aria-label="Reproduzir ou pausar">
+        <svg class="icon"><use href="#i-pause"/></svg>
+      </button>
+      <div class="mini-player__info">
+        <strong id="mp-title">Podcast · Edital 03/2026</strong>
+        <small id="mp-time">00:00 / --:--</small>
+      </div>
+      <button type="button" class="mini-player__btn" id="mp-fwd" aria-label="Avançar 15 segundos">+15</button>
+      <button type="button" class="mini-player__btn" id="mp-close" aria-label="Fechar mini-player">
+        <svg class="icon"><use href="#i-x"/></svg>
+      </button>
+    </div>
+
+    <!-- BOTTOM NAVIGATION BAR (MOBILE THUMB ZONE) -->
+    <nav class="bottom-nav" aria-label="Navegação inferior">
+      <button type="button" class="bottom-nav__btn is-active" data-tab="painel">
+        <span class="bottom-nav__pill"><svg class="icon"><use href="#i-home"/></svg></span>
+        <span>Início</span>
+      </button>
+      <button type="button" class="bottom-nav__btn" data-tab="conteudo">
+        <span class="bottom-nav__pill"><svg class="icon"><use href="#i-book"/></svg></span>
+        <span>Tópicos</span>
+      </button>
+      <button type="button" class="bottom-nav__btn" data-tab="simulado">
+        <span class="bottom-nav__pill"><svg class="icon"><use href="#i-quiz"/></svg></span>
+        <span>Simulado</span>
+      </button>
+      <button type="button" class="bottom-nav__btn" data-tab="flashcards">
+        <span class="bottom-nav__pill"><svg class="icon"><use href="#i-cards"/></svg></span>
+        <span class="nav-badge" id="bn-fc-badge" hidden>0</span>
+        <span>Cards</span>
+      </button>
+      <button type="button" class="bottom-nav__btn" data-tab="recursos">
+        <span class="bottom-nav__pill"><svg class="icon"><use href="#i-audio"/></svg></span>
+        <span>Áudio</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <!-- FULLSCREEN SHEET: FICHA DO TÓPICO + ANOTAÇÕES -->
+  <div class="sheet-backdrop" id="topic-sheet" hidden>
+    <div class="sheet sheet--fullscreen" role="dialog" aria-modal="true" aria-labelledby="ts-title">
+      <div class="sheet__head">
+        <button type="button" class="icon-btn icon-btn--ghost" id="ts-close" aria-label="Voltar">
+          <svg class="icon"><use href="#i-back"/></svg>
+        </button>
+        <div style="flex:1;min-width:0;">
+          <span class="badge" id="ts-id">—</span>
+          <h2 id="ts-title" style="margin:0.15rem 0 0;font-size:1rem;line-height:1.25;">Tópico</h2>
+        </div>
+      </div>
+
+      <div class="sheet__body">
+        <div class="seg-tabs" id="ts-seg-tabs">
+          <button type="button" class="is-active" data-ts-panel="ficha">Ficha de Estudo</button>
+          <button type="button" data-ts-panel="notas">Progresso &amp; Anotações</button>
+        </div>
+
+        <div id="ts-panel-ficha"></div>
+
+        <form id="ts-panel-notas" class="form-stack" hidden>
+          <div class="two-col-tight">
+            <label class="field">
+              <span>Status</span>
+              <select id="ts-status" class="select-input">
+                <option value="nao_iniciado">Não iniciado</option>
+                <option value="estudando">Estudando</option>
+                <option value="revisado">Revisado</option>
+                <option value="dominado">Dominado</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Confiança (1 a 5)</span>
+              <select id="ts-confidence" class="select-input">
+                <option value="">Sem nota</option>
+                <option value="1">1 — Preciso revisar muito</option>
+                <option value="2">2 — Ainda insegura</option>
+                <option value="3">3 — Razoável</option>
+                <option value="4">4 — Segura</option>
+                <option value="5">5 — Dominado</option>
+              </select>
+            </label>
+          </div>
+          <label class="field">
+            <span>Suas anotações</span>
+            <textarea id="ts-notes" rows="5" placeholder="Escreva resumos curtos, prazos, artigos de lei ou dúvidas…"></textarea>
+          </label>
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+            <span class="muted small">Tempo acumulado: <strong id="ts-minutes">0 min</strong></span>
+            <div class="chips" id="ts-add-mins">
+              <button type="button" class="chip" data-add="15">+15m</button>
+              <button type="button" class="chip" data-add="30">+30m</button>
+            </div>
+          </div>
+          <p class="alert alert--ok" id="ts-saved-msg" hidden>Salvo na sua memória de estudos!</p>
+        </form>
+      </div>
+
+      <div class="sheet__foot">
+        <button type="button" class="btn btn--primary" id="ts-save" style="flex:1;">Salvar progresso</button>
+        <button type="button" class="btn btn--outline" id="ts-audio" hidden>Áudio</button>
+        <button class="btn btn--outline" id="ts-pdf">Baixar PDF</button>
+        <button type="button" class="btn btn--outline" id="ts-practice">Questões</button>
+        <button type="button" class="btn btn--outline" id="ts-flashcards">Cards</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM SHEET: MAPA DE QUESTÕES DO SIMULADO -->
+  <div class="sheet-backdrop" id="map-sheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-label="Mapa das questões">
+      <div class="sheet__head">
+        <strong>Mapa das questões</strong>
+        <button type="button" class="icon-btn icon-btn--ghost" id="map-close" aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <div class="palette-grid" id="q-palette"></div>
+      </div>
+      <div class="sheet__foot">
+        <button type="button" class="btn btn--primary btn--block" id="btn-q-finish-sheet">Finalizar e salvar simulado</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM SHEET: CONTA & CONFIGURAÇÕES -->
+  <div class="sheet-backdrop" id="review-sheet" hidden>
+    <section class="sheet sheet--fullscreen" role="dialog" aria-modal="true" aria-label="Correção do simulado">
+      <header class="sheet__head"><strong>Correção do simulado</strong><button class="btn btn--outline btn--sm" id="review-close">Fechar</button></header>
+      <div class="sheet__body">
+        <div id="review-summary"></div>
+        <div class="seg-tabs" id="review-tabs">
+          <button data-kind="all">Todas</button><button data-kind="wrong">Só erros</button><button data-kind="right">Só acertos</button>
+        </div>
+        <div id="review-list"></div>
+      </div>
+      <footer class="sheet__foot">
+        <button class="btn btn--primary" id="review-retry">Refazer só as erradas deste simulado</button>
+        <button class="btn btn--outline" id="review-pdf">Baixar PDF</button>
+      </footer>
+    </section>
+  </div>
+  <div class="sheet-backdrop" id="admin-sheet" hidden>
+    <section class="sheet sheet--fullscreen" role="dialog" aria-modal="true" aria-label="Painel Admin">
+      <header class="sheet__head"><strong>Painel Admin</strong>
+        <button class="btn btn--outline btn--sm" id="admin-refresh">Atualizar</button>
+        <button class="btn btn--outline btn--sm" id="admin-close">Fechar</button>
+      </header>
+      <div class="sheet__body" id="admin-body" aria-live="polite"></div>
+    </section>
+  </div>
+  <div class="sheet-backdrop" id="account-sheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-label="Conta e configurações">
+      <div class="sheet__head">
+        <div>
+          <strong id="acc-name">—</strong>
+          <div class="small muted" id="acc-meta">Memória de estudos sincronizada</div>
+        </div>
+        <button type="button" class="icon-btn icon-btn--ghost" id="acc-close" aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="sheet__body form-stack">
+        <button class="btn btn--primary btn--block" id="admin-open" hidden>Painel Admin</button>
+        <button type="button" class="btn btn--outline btn--block" data-open-export>
+          <svg class="icon"><use href="#i-share"/></svg> Exportar PDF para IA (Gemini / ChatGPT)
+        </button>
+        <button type="button" class="btn btn--outline btn--block" id="btn-toggle-theme">
+          <svg class="icon"><use href="#i-moon"/></svg>
+          <span id="theme-label">Alternar modo escuro</span>
+        </button>
+        <button type="button" class="btn btn--outline btn--block" id="btn-force-sync">
+          <svg class="icon"><use href="#i-refresh"/></svg> Sincronizar agora
+        </button>
+        <button type="button" class="btn btn--outline btn--block" id="btn-install-account" hidden>
+          <svg class="icon"><use href="#i-download"/></svg> Instalar aplicativo no celular
+        </button>
+        <p class="small muted" id="acc-sync-info" style="margin:0.25rem 0;"></p>
+        <button type="button" class="btn btn--danger btn--block" id="btn-logout">Sair desta conta</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM SHEET: EXPORTAR PDF PARA IA (GEMINI / CHATGPT) -->
+  <div class="sheet-backdrop" id="export-sheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-label="Exportar dados em PDF para IA">
+      <div class="sheet__head">
+        <div>
+          <strong>Exportar PDF para Gemini / ChatGPT</strong>
+          <div class="small muted">Gera PDF no seu aparelho (funciona offline)</div>
+        </div>
+        <button type="button" class="icon-btn icon-btn--ghost" id="exp-close" aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="sheet__body form-stack">
+        <p class="small muted" style="margin:0;">Escolha o relatório que deseja baixar ou compartilhar diretamente para o app do Gemini, ChatGPT ou WhatsApp:</p>
+        <button type="button" class="btn btn--primary btn--lg btn--block" id="exp-dossier">
+          <svg class="icon"><use href="#i-download"/></svg> <span id="exp-dossier-lbl">Dossiê Completo de Estudos (PDF)</span>
+        </button>
+        <button type="button" class="btn btn--outline btn--block" id="exp-dossier-dl" hidden>
+          Apenas baixar Dossiê (.pdf)
+        </button>
+        <button type="button" class="btn btn--outline btn--block" id="exp-errors">
+          Caderno Só de Erros &amp; Pontos Fracos (PDF)
+        </button>
+        <button type="button" class="btn btn--outline btn--block" id="exp-notes">
+          Minhas Anotações de Estudo (PDF)
+        </button>
+        <hr style="border:none;border-top:1px solid var(--border);margin:0.2rem 0;">
+        <button type="button" class="btn btn--accent btn--block" id="exp-copy-prompt">
+          Copiar Prompt Pronto para Gemini / ChatGPT
+        </button>
+        <p class="small muted" style="margin:0;">Dica: toque em <strong>Copiar Prompt</strong>, abra o Gemini ou ChatGPT, cole o texto e anexe o PDF gerado.</p>
+        <p class="alert alert--ok" id="exp-feedback" role="status" hidden></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM SHEET: GUIA DE INSTALAÇÃO IOS SAFARI -->
+  <div class="sheet-backdrop" id="ios-sheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-label="Instalar no iPhone">
+      <div class="sheet__head">
+        <strong>Instalar no iPhone / iPad</strong>
+        <button type="button" class="icon-btn icon-btn--ghost" id="ios-close" aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="sheet__body">
+        <ol style="margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:0.65rem;">
+          <li>Toque no botão <strong>Compartilhar</strong> (quadrado com seta para cima) na barra inferior do Safari.</li>
+          <li>Role a lista e toque em <strong>“Adicionar à Tela de Início”</strong>.</li>
+          <li>Toque em <strong>Adicionar</strong> no canto superior direito. O ícone aparecerá igual a um aplicativo!</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/store.js" defer></script>
+  <script src="js/api.js" defer></script>
+  <script src="js/pwa.js" defer></script>
+  <script src="js/audio.js" defer></script>
+  <script src="js/vendor/jspdf.umd.min.js" defer></script>
+  <script src="js/study.js" defer></script>
+  <script src="js/reports.js" defer></script>
+  <script src="js/admin.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
