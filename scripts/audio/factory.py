@@ -361,20 +361,103 @@ def extract_json_object(raw_text: str) -> dict:
     return json.loads(txt)
 
 
+# ================= VARIACAO CRIATIVA DE ABERTURA E FECHAMENTO =================
+OPENING_STYLES = [
+    ("pergunta_prova", "Comece direto com uma pergunta intrigante de prova VUNESP que desperte curiosidade, sem saudacao padrao."),
+    ("chegada_acolhedora", "Comece com uma saudacao leve e acolhedora de colega para colega (sem usar nome proprio!), convidando a ouvir com calma."),
+    ("direto_ao_ponto", "Comece direto no assunto central do edital, explicando em 1 frase por que esse tema garante pontos preciosos em Jandira."),
+    ("mito_vs_norma", "Comece contrastando uma confusao comum de candidatos com o que a norma vigente realmente exige."),
+    ("pausa_estudo", "Comece como uma pausa estrategica de revisao rapida no fone de ouvido (ex.: 'Bora aproveitar estes minutos para destravar...')."),
+    ("foco_edital", "Comece destacando um detalhe curioso ou especifico do Edital 03/2026 sobre este topico."),
+    ("saudacao_energia", "Comece com uma saudacao breve e animada para quem esta na reta de preparacao para a SMS de Jandira, sem usar nome proprio."),
+    ("alerta_banca", "Comece chamando atencao para como a banca VUNESP costuma cobrar esse assunto nas questoes."),
+    ("conexao_pratica", "Comece conectando o tema com o olhar do enfermeiro na rotina do servico municipal de saude, sem inventar casos ficticios."),
+    ("revisao_leve", "Comece convidando a pessoa ouvinte a respirar fundo e transformar um tema denso em pontos claros e memorizaveis."),
+]
+
+CLOSING_ANGLES = [
+    ("resumo_tres_pilares", "Feche amarrando 3 pilares essenciais especificos deste tema e termine com uma frase criativa ligada ao universo do assunto."),
+    ("frase_ancora", "Feche com uma frase-ancora curta para lembrar na hora da prova sobre este topico exato e uma despedida natural vinculada ao tema."),
+    ("conexao_vaga", "Feche resumindo o ponto que mais diferencia quem acerta este tema na VUNESP e encerre conectando o assunto a atuacao em Jandira."),
+    ("checklist_mental", "Feche propondo um mini checklist mental de 3 pontos deste assunto e despeça-se de forma leve e original."),
+    ("provocacao_fixacao", "Feche deixando uma pergunta rapida de auto-revisao ligada ao tema para a ouvinte responder mentalmente ao pausar o audio."),
+    ("confianca_tecnica", "Feche reforçando o dominio tecnico especifico conquistado neste tema (citando o nucleo do assunto) e termine de forma calorosa sem cliches."),
+]
+
+
+def choose_creative_brief(topic_id: str, state_dir: str) -> tuple[tuple[str, str], tuple[str, str]]:
+    hist_path = os.path.join(state_dir, 'style_history.json')
+    hist = {'openings': [], 'closings': []}
+    if os.path.isfile(hist_path):
+        try:
+            with open(hist_path, encoding='utf-8') as f:
+                data = json.load(f)
+                if isinstance(data, dict):
+                    hist['openings'] = data.get('openings', [])
+                    hist['closings'] = data.get('closings', [])
+        except Exception:
+            pass
+
+    blocked_open = set(hist['openings'][-4:])
+    blocked_close = set(hist['closings'][-4:])
+    open_cands = [x for x in OPENING_STYLES if x[0] not in blocked_open] or OPENING_STYLES
+    close_cands = [x for x in CLOSING_ANGLES if x[0] not in blocked_close] or CLOSING_ANGLES
+
+    seed = hashlib.sha256(f"{topic_id}:{len(hist['openings'])}:{int(time.time() // 60)}".encode()).hexdigest()
+    op = open_cands[int(seed[:8], 16) % len(open_cands)]
+    cl = close_cands[int(seed[8:16], 16) % len(close_cands)]
+
+    try:
+        os.makedirs(state_dir, exist_ok=True)
+        hist['openings'] = (hist['openings'] + [op[0]])[-30:]
+        hist['closings'] = (hist['closings'] + [cl[0]])[-30:]
+        with open(hist_path, 'w', encoding='utf-8') as f:
+            json.dump(hist, f, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+    return op, cl
+
+
+def fetch_recent_edges(exclude_episode_id: str = '', limit: int = 8) -> tuple[list[str], list[str]]:
+    if not is_ec2_pg_available():
+        return [], []
+    rows = pg_query_json(f"""
+        SELECT id, transcript FROM audio_episodes
+        WHERE transcript <> '' AND id <> {sql_lit(exclude_episode_id)}
+        ORDER BY updated_at DESC LIMIT {int(limit)}
+    """)
+    openings, closings = [], []
+    for r in rows:
+        tr = (r.get('transcript') or '').strip()
+        if not tr:
+            continue
+        first_sent = re.split(r'(?<=[.!?])\s+', tr)[0][:180].strip()
+        sents = [s.strip() for s in re.split(r'(?<=[.!?])\s+', tr) if s.strip()]
+        last_sent = sents[-1][-180:].strip() if sents else ''
+        if first_sent:
+            openings.append(first_sent)
+        if last_sent:
+            closings.append(last_sent)
+    return openings, closings
+
+
 # ================= CAMADA 1: CONSTRUTOR (TOKENROUTER FREE) =================
 BUILDER_SYSTEM = """Voce e um roteirista senior de podcasts educacionais para concursos de Enfermagem (banca VUNESP).
-Sua ouvinte se chama Ingrid e esta se preparando para Enfermeira do Sistema Municipal de Saude de Jandira/SP (Edital 03/2026).
+O podcast e voltado a candidatas e candidatos que estudam para Enfermeira do Sistema Municipal de Saude de Jandira/SP (Edital 03/2026) — e pode ser compartilhado livremente entre amigas e colegas de profissao.
 
-REGRAS ABSOLUTAS ANTI-ALUCINACAO:
+REGRAS ABSOLUTAS ANTI-ALUCINACAO E DE ESTILO:
 1. Voce SO pode afirmar fatos, numeros, prazos, doses, leis, resolucoes, atribuicoes e conceitos que estejam EXPLICITAMENTE presentes no EVIDENCE_PACK fornecido.
 2. PROIBIDO inventar historias, casos clinicos ficticios, estatisticas, datas, artigos de lei ou nomes de normas que nao estejam no EVIDENCE_PACK.
    PROIBIDO tambem usar palavras restritivas absolutas ("apenas", "somente", "unicamente", "exclusivamente") quando a evidencia apresentar apenas uma selecao ou exemplos e nao declarar literalmente exclusividade.
-3. Escreva em portugues brasileiro natural, acolhedor, tom de conversa clara de quem ensina uma amiga — sem pressao e sem culpa.
-4. O texto dos blocos sera lido diretamente por sintese de voz (AWS Polly Generative): NAO use markdown (**negrito**, #, listas com hifen), NAO use URLs, NAO use SSML, NAO use emojis. Use frases curtas, pontuacao clara e transicoes naturais de fala.
-5. Tamanho total somado dos blocos: entre 3.200 e 4.500 caracteres (aprox. 4 a 5 minutos de audio).
-6. Divida o roteiro em 4 ou 5 blocos com tipos exatos dentro de: "abertura", "conceito", "pegadinha", "fechamento".
-   - Sempre comece com "abertura", tenha 1 ou 2 blocos "conceito", 1 bloco "pegadinha" (armadilhas da VUNESP) e termine com "fechamento" (resumo de fixacao).
-7. No campo "claims", agrupe as principais afirmacoes factuais/normativas feitas no roteiro em 10 a 18 itens objetivos, cada um apontando o "evidence_id" exato (ex: "E2") e uma "exact_quote" COPIADA LITERALMENTE (substring fiel) daquela evidencia!
+3. PROIBIDO CITAR NOMES PROPRIOS DE OUVINTES (NUNCA escreva nem fale "Ingrid" ou qualquer nome pessoal). Fale sempre com "voce" de forma natural, acolhedora e inclusiva, como quem conversa com colegas da enfermagem — sem pressao e sem culpa.
+4. CRIATIVIDADE OBRIGATORIA NA ABERTURA E NO FECHAMENTO:
+   - NUNCA repita a mesma saudacao padrao de inicio de outros episodios; siga o estilo de abertura sorteado para este episodio.
+   - NUNCA use fechamento generico igual em todos os audios; o fechamento DEVE ser criativo e conectado ao contexto especifico do tema tratado neste episodio.
+5. O texto dos blocos sera lido diretamente por sintese de voz (AWS Polly Generative): NAO use markdown (**negrito**, #, listas com hifen), NAO use URLs, NAO use SSML, NAO use emojis. Use frases curtas, pontuacao clara e transicoes naturais de fala.
+6. Tamanho total somado dos blocos: entre 3.200 e 4.500 caracteres (aprox. 4 a 5 minutos de audio).
+7. Divida o roteiro em 4 ou 5 blocos com tipos exatos dentro de: "abertura", "conceito", "pegadinha", "fechamento".
+   - Sempre comece com "abertura", tenha 1 ou 2 blocos "conceito", 1 bloco "pegadinha" (armadilhas da VUNESP) e termine com "fechamento" (resumo criativo e contextualizado ao assunto).
+8. No campo "claims", agrupe as principais afirmacoes factuais/normativas feitas no roteiro em 10 a 18 itens objetivos, cada um apontando o "evidence_id" exato (ex: "E2") e uma "exact_quote" COPIADA LITERALMENTE (substring fiel) daquela evidencia!
 
 Responda EXCLUSIVAMENTE com um JSON valido no formato:
 {
@@ -396,9 +479,34 @@ Responda EXCLUSIVAMENTE com um JSON valido no formato:
 }"""
 
 
-def run_builder(cfg: dict, topic: dict, evidence: list[dict], feedback: str = '', prev_draft: dict | None = None) -> tuple[dict, str]:
+def run_builder(
+    cfg: dict,
+    topic: dict,
+    evidence: list[dict],
+    opening_style: tuple[str, str],
+    closing_angle: tuple[str, str],
+    recent_openings: list[str],
+    recent_closings: list[str],
+    feedback: str = '',
+    prev_draft: dict | None = None,
+) -> tuple[dict, str]:
     ev_text = json.dumps(evidence, ensure_ascii=False, indent=2)
-    user_msg = f"TOPICO ALVO: {topic['id']} - {topic['title']} (Disciplina: {topic['discipline']})\n\nEVIDENCE_PACK:\n{ev_text}"
+    creative_box = (
+        f"DIRECAO CRIATIVA OBRIGATORIA DESTE EPISODIO:\n"
+        f"- Estilo de abertura ({opening_style[0]}): {opening_style[1]}\n"
+        f"- Estilo de fechamento ({closing_angle[0]}): {closing_angle[1]}\n"
+        f"- Lembrete: NAO cite o nome 'Ingrid' nem nenhum nome proprio de ouvinte.\n"
+    )
+    if recent_openings:
+        creative_box += "- Aberturas ja usadas recentemente (PROIBIDO repetir ou imitar): " + " | ".join(recent_openings[:5]) + "\n"
+    if recent_closings:
+        creative_box += "- Fechamentos ja usados recentemente (PROIBIDO repetir ou imitar): " + " | ".join(recent_closings[:5]) + "\n"
+
+    user_msg = (
+        f"TOPICO ALVO: {topic['id']} - {topic['title']} (Disciplina: {topic['discipline']})\n\n"
+        f"{creative_box}\n"
+        f"EVIDENCE_PACK:\n{ev_text}"
+    )
     if prev_draft and feedback:
         user_msg += (
             f"\n\nROTEIRO DA RODADA ANTERIOR (mantenha o que ja foi aprovado e faca apenas as correcoes cirurgicas abaixo):\n"
@@ -418,7 +526,7 @@ def run_builder(cfg: dict, topic: dict, evidence: list[dict], feedback: str = ''
                     {'role': 'system', 'content': BUILDER_SYSTEM},
                     {'role': 'user', 'content': user_msg},
                 ],
-                temperature=0.25,
+                temperature=0.35,
                 max_tokens=16000,
             )
             return extract_json_object(raw), model
@@ -435,7 +543,19 @@ def _norm_words(s: str) -> set[str]:
     return {w for w in re.findall(r'[a-z0-9]+', s) if len(w) >= 3}
 
 
-def validate_deterministic(draft: dict, evidence: list[dict]) -> list[str]:
+def _jaccard(a: str, b: str) -> float:
+    wa, wb = _norm_words(a), _norm_words(b)
+    if not wa or not wb:
+        return 0.0
+    return len(wa & wb) / len(wa | wb)
+
+
+def validate_deterministic(
+    draft: dict,
+    evidence: list[dict],
+    recent_openings: list[str] | None = None,
+    recent_closings: list[str] | None = None,
+) -> list[str]:
     errors = []
     ev_map = {e['id']: e['content'] for e in evidence}
 
@@ -474,6 +594,24 @@ def validate_deterministic(draft: dict, evidence: list[dict]) -> list[str]:
     total_chars = len(full_script)
     if total_chars < 2400 or total_chars > 5200:
         errors.append(f'Tamanho total do roteiro fora da faixa ideal 2400..5200 chars (atual: {total_chars}).')
+
+    # Regra estrita: zero mencao ao nome pessoal "Ingrid" (material compartilhavel entre colegas)
+    if re.search(r'\bingrid\b', f'{title} {desc} {full_script}', re.I):
+        errors.append('PROIBIDO citar o nome "Ingrid" no titulo, descricao ou roteiro. Reescreva de forma neutra com "voce".')
+
+    # Anti-repeticao de abertura e fechamento em relacao aos episodios recentes
+    if full_parts:
+        first_sent = re.split(r'(?<=[.!?])\s+', full_parts[0])[0][:180].strip()
+        for prev in (recent_openings or []):
+            if _jaccard(first_sent, prev) >= 0.55:
+                errors.append(f'Abertura muito parecida com episodio anterior ({prev[:70]}...). Crie uma saudacao/gancho diferente.')
+                break
+        last_sents = [s.strip() for s in re.split(r'(?<=[.!?])\s+', full_parts[-1]) if s.strip()]
+        last_sent = last_sents[-1][-180:].strip() if last_sents else ''
+        for prev in (recent_closings or []):
+            if _jaccard(last_sent, prev) >= 0.55:
+                errors.append(f'Fechamento muito parecido com episodio anterior ({prev[:70]}...). Crie um encerramento criativo ligado ao contexto deste assunto.')
+                break
 
     # Normas revogadas
     for pat, ctx_pat, msg in REVOKED_NORM_CHECKS:
@@ -532,7 +670,7 @@ Audite RIGOROSAMENTE:
 1. Cada frase factual, prazo, numero, dose, competencia, atribuicao ou nome de lei no ROTEIRO_PROPOSTO esta 100% sustentado pelo EVIDENCE_PACK?
 2. O modelo construtor inventou alguma historia, estatistica, caso clinico ficticio ou dado "de memoria" fora do EVIDENCE_PACK? (Exemplos didaticos claramente genericos de fala como "imagine que voce esta na hora da prova" sao OK; dados tecnicos, normas, numeros ou casos clinicos inventados sao PROIBIDOS.)
 3. Ha qualquer contradicao normativa (ex.: COFEN 358/2009 como vigente, SS-SP 88/2024 como vigente, data de prova errada)?
-4. O texto esta natural, claro e limpo para ser narrado em voz alta (sem markdown, siglas quebradas ou erros graves de portugues)?
+4. O texto esta natural, claro, sem citar o nome proprio "Ingrid" (deve ser neutro para qualquer candidata/candidato), com abertura natural e fechamento contextualizado ao assunto, limpo para ser narrado em voz alta?
 
 CRITERIO DE VEREDITO:
 - "APPROVED": SOMENTE se 100% das afirmacoes factuais tiverem lastro no EVIDENCE_PACK, hallucination_risk == "NONE", unsupported_claims == [] e factual_score >= 95.
@@ -777,6 +915,10 @@ def process_topic(cfg: dict, topic_id: str, repo_root: str, dry_run: bool = Fals
     topic, evidence = load_topic_and_evidence(topic_id, repo_root)
     print(f"  Evidencias carregadas: {[e['id'] for e in evidence]}", flush=True)
 
+    opening_style, closing_angle = choose_creative_brief(topic_id, cfg['AUDIO_STATE_DIR'])
+    recent_openings, recent_closings = fetch_recent_edges(exclude_episode_id=episode_id)
+    print(f"  Estilo criativo: abertura={opening_style[0]} | fechamento={closing_angle[0]}", flush=True)
+
     builder_attempts = 0
     auditor_rounds = 0
     builder_model = TOKENROUTER_MODELS[0]
@@ -790,8 +932,16 @@ def process_topic(cfg: dict, topic_id: str, repo_root: str, dry_run: bool = Fals
         for det_try in range(1, 4):
             builder_attempts += 1
             print(f"=== [{topic_id}] Camada 1: Construtor FREE (tentativa {builder_attempts}) ===", flush=True)
-            draft, builder_model = run_builder(cfg, topic, evidence, feedback=feedback, prev_draft=draft)
-            det_errors = validate_deterministic(draft, evidence)
+            draft, builder_model = run_builder(
+                cfg, topic, evidence,
+                opening_style=opening_style,
+                closing_angle=closing_angle,
+                recent_openings=recent_openings,
+                recent_closings=recent_closings,
+                feedback=feedback,
+                prev_draft=draft,
+            )
+            det_errors = validate_deterministic(draft, evidence, recent_openings, recent_closings)
             if not det_errors:
                 det_ok = True
                 total_chars = sum(len(b['text']) for b in draft['blocks'])
