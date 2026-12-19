@@ -4,8 +4,8 @@
  * - Nunca intercepta chamadas cross-origin da API
  */
 
-const CACHE_SHELL = 'enf-pwa-shell-v9';
-const CACHE_MEDIA = 'enf-pwa-media-v2';
+const CACHE_SHELL = 'enf-pwa-shell-v10';
+const CACHE_MEDIA = 'enf-pwa-media-v3';
 const EXPECTED_CACHES = new Set([CACHE_SHELL, CACHE_MEDIA]);
 
 const SHELL_ASSETS = [
