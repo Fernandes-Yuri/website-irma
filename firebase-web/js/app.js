@@ -566,8 +566,10 @@
     $('#stat-topics-sub').textContent = `${summary.topics_in_progress} estudando`;
     $('#stat-fc-due').textContent = summary.flashcards_due_today;
     $('#cta-fc-count').textContent = summary.flashcards_due_today;
-    $('#stat-streak').textContent = `${summary.streak_days} ${summary.streak_days === 1 ? 'dia' : 'dias'}`;
-    $('#stat-attempts').textContent = `${summary.attempts_count} ${summary.attempts_count === 1 ? 'simulado' : 'simulados'}`;
+    const totalDays = summary.study_days_total ?? summary.streak_days ?? 0;
+    const weekDays = summary.study_days_week ?? 0;
+    $('#stat-streak').textContent = `${totalDays} ${totalDays === 1 ? 'dia' : 'dias'}`;
+    $('#stat-attempts').textContent = `${weekDays}/7 na semana · ${summary.attempts_count} ${summary.attempts_count === 1 ? 'simulado' : 'simulados'}`;
 
     const dueN = summary.flashcards_due_today || 0;
     ['#bn-fc-badge', '#sb-fc-badge'].forEach((sel) => {

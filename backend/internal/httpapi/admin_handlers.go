@@ -1,9 +1,13 @@
 package httpapi
 
 import (
+	"crypto/rand"
 	_ "embed"
 	"encoding/json"
+	"math/big"
 	"net/http"
+
+	"github.com/Fernandes-Yuri/website-irma/backend/internal/auth"
 )
 
 //go:embed admin_overview.sql
@@ -165,4 +169,57 @@ func (s *Server) handleAdminToggleAudio(w http.ResponseWriter, r *http.Request) 
 		return
 	}
 	s.writeJSON(w, 200, map[string]any{"id": epID, "active": active})
+}
+
+func generateReadableTempPassword(length int) (string, error) {
+	const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789"
+	out := make([]byte, length)
+	max := big.NewInt(int64(len(alphabet)))
+	for i := range out {
+		n, err := rand.Int(rand.Reader, max)
+		if err != nil {
+			return "", err
+		}
+		out[i] = alphabet[n.Int64()]
+	}
+	return string(out), nil
+}
+
+func (s *Server) handleAdminResetStudentPassword(w http.ResponseWriter, r *http.Request) {
+	slug := r.PathValue("slug")
+	tempPw, err := generateReadableTempPassword(8)
+	if err != nil {
+		s.writeError(w, 500, "INTERNAL_ERROR", "Erro ao gerar senha temporária.")
+		return
+	}
+	hash, err := auth.HashAccessCode(tempPw)
+	if err != nil {
+		s.writeError(w, 500, "INTERNAL_ERROR", "Erro ao proteger senha temporária.")
+		return
+	}
+	var uid, displayName string
+	err = s.pool.QueryRow(r.Context(), `
+		UPDATE users SET access_code_hash = $1, updated_at = now()
+		WHERE slug = $2 AND role = 'student'
+		RETURNING id::text, display_name
+	`, hash, slug).Scan(&uid, &displayName)
+	if err != nil {
+		s.writeError(w, 404, "NOT_FOUND", "Estudante não encontrado.")
+		return
+	}
+	_, _ = s.pool.Exec(r.Context(), `DELETE FROM sessions WHERE user_id = $1::uuid`, uid)
+	s.writeJSON(w, 200, map[string]any{
+		"slug":               slug,
+		"display_name":       displayName,
+		"temporary_password": tempPw,
+	})
+}
+
+func (s *Server) handleAdminCleanupSessions(w http.ResponseWriter, r *http.Request) {
+	tag, err := s.pool.Exec(r.Context(), `DELETE FROM sessions WHERE expires_at <= now()`)
+	if err != nil {
+		s.writeError(w, 500, "INTERNAL_ERROR", "Erro ao limpar sessões expiradas.")
+		return
+	}
+	s.writeJSON(w, 200, map[string]any{"removed": tag.RowsAffected()})
 }

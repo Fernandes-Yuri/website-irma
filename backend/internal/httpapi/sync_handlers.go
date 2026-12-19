@@ -35,8 +35,16 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 		daysUntil = 0
 	}
 
-	// Streak
+	// Study rhythm (guilt-free cumulative days + days studied in last 7 days) + streak
 	streak := 0
+	var studyDaysTotal, studyDaysWeek int
+	_ = s.pool.QueryRow(ctx, `
+		SELECT
+			COUNT(*),
+			COUNT(*) FILTER (WHERE study_date >= (current_date - 6))
+		FROM study_daily_logs
+		WHERE user_id = $1::uuid AND (minutes_studied > 0 OR questions_answered > 0 OR flashcards_reviewed > 0)
+	`, uid).Scan(&studyDaysTotal, &studyDaysWeek)
 	if rows, err := s.pool.Query(ctx, `
 		SELECT study_date FROM study_daily_logs
 		WHERE user_id = $1::uuid AND (minutes_studied > 0 OR questions_answered > 0 OR flashcards_reviewed > 0)
@@ -79,7 +87,7 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 			COALESCE(tp.study_minutes, 0) AS study_minutes,
 			tp.last_studied_at,
 			tp.next_review_at,
-			(SELECT COUNT(*) FROM questions q WHERE q.topic_id = t.id AND q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')),
+			(SELECT COUNT(*) FROM questions q WHERE q.topic_id = t.id AND q.active = true AND q.source NOT LIKE 'simulado_fechado_%'),
 			(SELECT COUNT(*) FROM flashcards f WHERE f.topic_id = t.id AND f.active = true),
 			COALESCE(qa.answered, 0),
 			COALESCE(qa.correct, 0)
@@ -174,7 +182,7 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 		       l.is_correct
 		FROM questions q
 		LEFT JOIN latest l ON l.question_id = q.id
-		WHERE q.active = true AND q.source NOT IN ('simulado_fechado_1','simulado_fechado_2')
+		WHERE q.active = true AND q.source NOT LIKE 'simulado_fechado_%'
 		ORDER BY q.discipline, q.id
 	`, uid)
 	if err == nil {
@@ -379,6 +387,8 @@ func (s *Server) handleSyncBootstrap(w http.ResponseWriter, r *http.Request) {
 			"topics_in_progress":     topicsInProgress,
 			"flashcards_due_today":   dueToday,
 			"streak_days":            streak,
+			"study_days_total":       studyDaysTotal,
+			"study_days_week":        studyDaysWeek,
 			"attempts_count":         attemptsCount,
 			"accuracy_by_discipline": acc,
 		},

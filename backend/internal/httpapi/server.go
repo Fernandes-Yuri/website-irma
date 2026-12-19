@@ -63,6 +63,8 @@ func (s *Server) routes() {
 	s.mux.Handle("PUT /v1/auth/password", s.requireAuth(http.HandlerFunc(s.handleChangePassword)))
 	s.mux.Handle("GET /v1/admin/overview", s.requireAuth(s.requireAdmin(http.HandlerFunc(s.handleAdminOverview))))
 	s.mux.Handle("PUT /v1/admin/students/{slug}/goal", s.requireAuth(s.requireAdmin(http.HandlerFunc(s.handleStudentGoal))))
+	s.mux.Handle("POST /v1/admin/students/{slug}/reset-password", s.requireAuth(s.requireAdmin(http.HandlerFunc(s.handleAdminResetStudentPassword))))
+	s.mux.Handle("POST /v1/admin/sessions/cleanup", s.requireAuth(s.requireAdmin(http.HandlerFunc(s.handleAdminCleanupSessions))))
 	s.mux.Handle("GET /v1/admin/audio-factory", s.requireAuth(s.requireAdmin(http.HandlerFunc(s.handleAdminAudioFactory))))
 	s.mux.Handle("POST /v1/admin/audios/{id}/toggle", s.requireAuth(s.requireAdmin(http.HandlerFunc(s.handleAdminToggleAudio))))
 	s.mux.Handle("DELETE /v1/auth/session", s.requireAuth(http.HandlerFunc(s.handleLogout)))

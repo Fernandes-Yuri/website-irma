@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "SIM3-01",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "Faz cinco anos que o relógio da recepção do ambulatório anda cinco minutos adiantado. Ninguém soube dizer quem teve a ideia, mas a equipe repetia que o pequeno truque ajudava a conter atrasos e a dissipar a impaciência de quem aguardava atendimento.\n\nNa semana passada, um estagiário zeloso acertou os ponteiros pela hora oficial. À medida que a manhã avançava, os colegas notavam algo inesperado: as consultas começaram no horário combinado e, curiosamente, ninguém reclamou da espera.\n\nÀ tarde, a coordenadora riu ao perceber que o adiantamento nunca havia apressado os pacientes — servira apenas para tranquilizar a própria equipe, que olhava para a parede acreditando ganhar tempo sem alterar a rotina.",
+    "stem": "Com base na leitura do texto, o ajuste dos ponteiros pelo estagiário permitiu constatar que o adiantamento do relógio",
+    "options": [
+      "impedia que os pacientes chegassem antes da abertura do ambulatório.",
+      "provocava reclamações frequentes sobre o tempo médio das consultas.",
+      "não garantia pontualidade real, mas dava à equipe uma sensação ilusória de ganho de tempo.",
+      "resultava de uma determinação formal da coordenação para reduzir a fila matinal.",
+      "passou a ser indispensável depois que as consultas foram reorganizadas à tarde."
+    ],
+    "correct_index": 2,
+    "explanation": "Ao acertar o relógio, as consultas ocorreram no horário sem reclamações, revelando que o truque apenas tranquilizava a equipe sem mudar a rotina real.",
+    "legal_ref": "Texto-base autoral, leitura, compreensão e inferência.",
+    "active": true
+  },
+  {
+    "id": "SIM3-02",
+    "discipline": "LP",
+    "topic_id": "LP-02",
+    "difficulty": 1,
+    "source": "simulado_fechado_3",
+    "context_text": "Faz cinco anos que o relógio da recepção do ambulatório anda cinco minutos adiantado. Ninguém soube dizer quem teve a ideia, mas a equipe repetia que o pequeno truque ajudava a conter atrasos e a dissipar a impaciência de quem aguardava atendimento.\n\nNa semana passada, um estagiário zeloso acertou os ponteiros pela hora oficial. À medida que a manhã avançava, os colegas notavam algo inesperado: as consultas começaram no horário combinado e, curiosamente, ninguém reclamou da espera.\n\nÀ tarde, a coordenadora riu ao perceber que o adiantamento nunca havia apressado os pacientes — servira apenas para tranquilizar a própria equipe, que olhava para a parede acreditando ganhar tempo sem alterar a rotina.",
+    "stem": "No primeiro parágrafo, o verbo “dissipar” pode ser substituído, preservando-se o sentido no contexto, por",
+    "options": [
+      "desfazer.",
+      "agravar.",
+      "suscitar.",
+      "reter.",
+      "prolongar."
+    ],
+    "correct_index": 0,
+    "explanation": "No contexto, dissipar a impaciência equivale a desfazê-la ou fazê-la desaparecer. Agravar e prolongar operam em sentido oposto.",
+    "legal_ref": "Semântica lexical, sinonímia e antonímia no texto-base autoral.",
+    "active": true
+  },
+  {
+    "id": "SIM3-03",
+    "discipline": "LP",
+    "topic_id": "LP-05",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "Faz cinco anos que o relógio da recepção do ambulatório anda cinco minutos adiantado. Ninguém soube dizer quem teve a ideia, mas a equipe repetia que o pequeno truque ajudava a conter atrasos e a dissipar a impaciência de quem aguardava atendimento.\n\nNa semana passada, um estagiário zeloso acertou os ponteiros pela hora oficial. À medida que a manhã avançava, os colegas notavam algo inesperado: as consultas começaram no horário combinado e, curiosamente, ninguém reclamou da espera.\n\nÀ tarde, a coordenadora riu ao perceber que o adiantamento nunca havia apressado os pacientes — servira apenas para tranquilizar a própria equipe, que olhava para a parede acreditando ganhar tempo sem alterar a rotina.",
+    "stem": "Em “À medida que a manhã avançava, os colegas notavam algo inesperado”, a locução conjuntiva destacada estabelece relação de",
+    "options": [
+      "condição.",
+      "concessão.",
+      "finalidade.",
+      "consequência.",
+      "proporção."
+    ],
+    "correct_index": 4,
+    "explanation": "A locução “à medida que” indica progressão simultânea entre dois fatos, caracterizando circunstância de proporção.",
+    "legal_ref": "Gramática normativa, locuções conjuntivas e relações de sentido.",
+    "active": true
+  },
+  {
+    "id": "SIM3-04",
+    "discipline": "LP",
+    "topic_id": "LP-06",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "Faz cinco anos que o relógio da recepção do ambulatório anda cinco minutos adiantado. Ninguém soube dizer quem teve a ideia, mas a equipe repetia que o pequeno truque ajudava a conter atrasos e a dissipar a impaciência de quem aguardava atendimento.\n\nNa semana passada, um estagiário zeloso acertou os ponteiros pela hora oficial. À medida que a manhã avançava, os colegas notavam algo inesperado: as consultas começaram no horário combinado e, curiosamente, ninguém reclamou da espera.\n\nÀ tarde, a coordenadora riu ao perceber que o adiantamento nunca havia apressado os pacientes — servira apenas para tranquilizar a própria equipe, que olhava para a parede acreditando ganhar tempo sem alterar a rotina.",
+    "stem": "Assinale a reescrita elaborada a partir do texto que apresenta concordância verbal integralmente de acordo com a norma-padrão.",
+    "options": [
+      "Fazem cinco anos que existe um relógio adiantado na recepção do ambulatório.",
+      "Faz cinco anos que há um relógio adiantado na recepção do ambulatório.",
+      "Faz cinco anos que haviam reclamações sobre o horário na recepção.",
+      "Existem no relógio cinco minutos que falta para coincidir com a hora oficial.",
+      "Deve haverem outras estratégias para organizar o início das consultas."
+    ],
+    "correct_index": 1,
+    "explanation": "Tanto “fazer” indicando tempo decorrido quanto “haver” com sentido de existir são impessoais e permanecem na terceira pessoa do singular.",
+    "legal_ref": "Gramática normativa, concordância verbal com verbos impessoais.",
+    "active": true
+  },
+  {
+    "id": "SIM3-05",
+    "discipline": "LP",
+    "topic_id": "LP-09",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "Faz cinco anos que o relógio da recepção do ambulatório anda cinco minutos adiantado. Ninguém soube dizer quem teve a ideia, mas a equipe repetia que o pequeno truque ajudava a conter atrasos e a dissipar a impaciência de quem aguardava atendimento.\n\nNa semana passada, um estagiário zeloso acertou os ponteiros pela hora oficial. À medida que a manhã avançava, os colegas notavam algo inesperado: as consultas começaram no horário combinado e, curiosamente, ninguém reclamou da espera.\n\nÀ tarde, a coordenadora riu ao perceber que o adiantamento nunca havia apressado os pacientes — servira apenas para tranquilizar a própria equipe, que olhava para a parede acreditando ganhar tempo sem alterar a rotina.",
+    "stem": "Assinale a alternativa em que o emprego do acento indicativo de crase está correto conforme a norma-padrão.",
+    "options": [
+      "O estagiário passou à conferir os ponteiros do relógio toda manhã.",
+      "A equipe recorreu à um truque simples para tentar conter atrasos.",
+      "Os colegas ficaram frente à frente com o próprio hábito na recepção.",
+      "À tarde, a coordenadora se referiu àquela antiga prática do ambulatório.",
+      "A coordenadora comunicou o ajuste à todos os pacientes da unidade."
+    ],
+    "correct_index": 3,
+    "explanation": "“À tarde” é locução adverbial feminina e “referir-se a + aquela” exige fusão em “àquela”. Não ocorre crase antes de verbo, artigo indefinido masculino, palavras repetidas ou “todos”.",
+    "legal_ref": "Gramática normativa, emprego do sinal indicativo de crase.",
+    "active": true
+  },
+  {
+    "id": "SIM3-06",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "Nos corredores das cidades grandes, a pressa costuma vestir-se de eficiência. Quem fala depressa, interrompe explicações e abrevia instruções parece economizar minutos preciosos ao longo do expediente.\n\nEsse atalho, contudo, cobra juros altos. Uma orientação dada às carreiras produz dúvidas, telefonemas repetidos e retrabalho — desgaste evitável que consome o dobro do tempo supostamente poupado.\n\nEscutar por dois minutos sem olhar o relógio não atrasa o serviço; ao contrário, evita que a equipe percorra o mesmo caminho duas vezes. O verdadeiro ritmo produtivo nasce da clareza, não da correria.",
+    "stem": "A tese central defendida pelo texto é a de que",
+    "options": [
+      "a velocidade na comunicação verbal reduz o número de dúvidas no expediente.",
+      "a pressa cria falsa aparência de eficiência e tende a gerar retrabalho que consome mais tempo.",
+      "o atendimento em cidades grandes impede qualquer pausa para escutar o usuário.",
+      "os telefonemas repetidos decorrem exclusivamente da falta de interesse de quem recebe a instrução.",
+      "o ritmo produtivo de uma equipe depende de suprimir explicações demoradas."
+    ],
+    "correct_index": 1,
+    "explanation": "O autor contrapõe a aparência de economia imediata da pressa ao custo real do retrabalho, defendendo que clareza e escuta tornam o serviço efetivamente produtivo.",
+    "legal_ref": "Texto-base autoral, identificação da tese e da argumentação.",
+    "active": true
+  },
+  {
+    "id": "SIM3-07",
+    "discipline": "LP",
+    "topic_id": "LP-03",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "Nos corredores das cidades grandes, a pressa costuma vestir-se de eficiência. Quem fala depressa, interrompe explicações e abrevia instruções parece economizar minutos preciosos ao longo do expediente.\n\nEsse atalho, contudo, cobra juros altos. Uma orientação dada às carreiras produz dúvidas, telefonemas repetidos e retrabalho — desgaste evitável que consome o dobro do tempo supostamente poupado.\n\nEscutar por dois minutos sem olhar o relógio não atrasa o serviço; ao contrário, evita que a equipe percorra o mesmo caminho duas vezes. O verdadeiro ritmo produtivo nasce da clareza, não da correria.",
+    "stem": "Na frase “a pressa costuma vestir-se de eficiência” (1º parágrafo), o uso da linguagem figurada sugere que a pressa",
+    "options": [
+      "garante maior organização visual nos ambientes urbanos.",
+      "elimina a necessidade de padronizar orientações técnicas.",
+      "substitui integralmente o planejamento do expediente.",
+      "exige roupas adequadas ao ritmo acelerado das cidades.",
+      "assume uma aparência enganosa que a faz parecer produtividade."
+    ],
+    "correct_index": 4,
+    "explanation": "A personificação “vestir-se de eficiência” indica disfarce ou aparência: a pressa simula ser eficiência, embora o parágrafo seguinte desmonte essa impressão.",
+    "legal_ref": "Estilística e semântica, sentido figurado e personificação.",
+    "active": true
+  },
+  {
+    "id": "SIM3-08",
+    "discipline": "LP",
+    "topic_id": "LP-04",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "Nos corredores das cidades grandes, a pressa costuma vestir-se de eficiência. Quem fala depressa, interrompe explicações e abrevia instruções parece economizar minutos preciosos ao longo do expediente.\n\nEsse atalho, contudo, cobra juros altos. Uma orientação dada às carreiras produz dúvidas, telefonemas repetidos e retrabalho — desgaste evitável que consome o dobro do tempo supostamente poupado.\n\nEscutar por dois minutos sem olhar o relógio não atrasa o serviço; ao contrário, evita que a equipe percorra o mesmo caminho duas vezes. O verdadeiro ritmo produtivo nasce da clareza, não da correria.",
+    "stem": "Assinale a reescrita de passagem do texto em que a pontuação atende integralmente à norma-padrão.",
+    "options": [
+      "Quem interrompe explicações e abrevia instruções, parece economizar minutos preciosos.",
+      "Uma orientação dada às carreiras produz, dúvidas, telefonemas repetidos e retrabalho.",
+      "Quando a orientação é dada às carreiras, surgem dúvidas, telefonemas repetidos e retrabalho.",
+      "Esse atalho contudo, cobra juros altos ao longo do expediente.",
+      "Escutar por dois minutos sem olhar o relógio, não atrasa o serviço da equipe."
+    ],
+    "correct_index": 2,
+    "explanation": "A oração adverbial anteposta é corretamente isolada por vírgula e os termos enumerados estão pontuados sem romper a relação sujeito-verbo ou verbo-complemento. Nas demais, há vírgula indevida entre sujeito e verbo, entre verbo e objeto ou isolamento incompleto de “contudo”.",
+    "legal_ref": "Gramática normativa, pontuação do período composto e ordem sintática.",
+    "active": true
+  },
+  {
+    "id": "SIM3-09",
+    "discipline": "LP",
+    "topic_id": "LP-07",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "Nos corredores das cidades grandes, a pressa costuma vestir-se de eficiência. Quem fala depressa, interrompe explicações e abrevia instruções parece economizar minutos preciosos ao longo do expediente.\n\nEsse atalho, contudo, cobra juros altos. Uma orientação dada às carreiras produz dúvidas, telefonemas repetidos e retrabalho — desgaste evitável que consome o dobro do tempo supostamente poupado.\n\nEscutar por dois minutos sem olhar o relógio não atrasa o serviço; ao contrário, evita que a equipe percorra o mesmo caminho duas vezes. O verdadeiro ritmo produtivo nasce da clareza, não da correria.",
+    "stem": "Assinale a alternativa que apresenta regência verbal e nominal em conformidade com a norma-padrão.",
+    "options": [
+      "A equipe prefere uma escuta atenta à correria que gera retrabalho.",
+      "A equipe prefere mais uma escuta atenta do que a correria do expediente.",
+      "A pressa excessiva implica em retrabalho constante para o setor.",
+      "Quem não obedece as etapas de orientação acaba repetindo a tarefa.",
+      "O desgaste evitável é incompatível de um ritmo produtivo equilibrado."
+    ],
+    "correct_index": 0,
+    "explanation": "O verbo “preferir” rege objeto direto e indireto com preposição “a” (sem “mais” nem “do que”). “Implicar” (acarretar) é transitivo direto, “obedecer” exige preposição “a” e “incompatível” rege “com”.",
+    "legal_ref": "Gramática normativa, regência verbal e nominal.",
+    "active": true
+  },
+  {
+    "id": "SIM3-10",
+    "discipline": "LP",
+    "topic_id": "LP-08",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "Nos corredores das cidades grandes, a pressa costuma vestir-se de eficiência. Quem fala depressa, interrompe explicações e abrevia instruções parece economizar minutos preciosos ao longo do expediente.\n\nEsse atalho, contudo, cobra juros altos. Uma orientação dada às carreiras produz dúvidas, telefonemas repetidos e retrabalho — desgaste evitável que consome o dobro do tempo supostamente poupado.\n\nEscutar por dois minutos sem olhar o relógio não atrasa o serviço; ao contrário, evita que a equipe percorra o mesmo caminho duas vezes. O verdadeiro ritmo produtivo nasce da clareza, não da correria.",
+    "stem": "Assinale a reescrita em que a colocação do pronome oblíquo átono obedece à norma-padrão.",
+    "options": [
+      "Se evita o retrabalho quando as instruções são transmitidas com clareza.",
+      "Ninguém queixou-se da orientação depois que o tempo de escuta aumentou.",
+      "As explicações breves tornarão-se confusas se houver pressa excessiva.",
+      "Não se atrasa o serviço quando a equipe escuta o usuário com atenção.",
+      "A pressa que reveste-se de eficiência costuma gerar mais desgaste."
+    ],
+    "correct_index": 3,
+    "explanation": "A palavra negativa “não” exige próclise (“Não se atrasa”). É incorreto iniciar período com pronome átono, usar ênclise após pronome indefinido ou relativo e pospor pronome ao futuro do presente.",
+    "legal_ref": "Gramática normativa, colocação dos pronomes oblíquos átonos.",
+    "active": true
+  },
+  {
+    "id": "SIM3-11",
+    "discipline": "LP",
+    "topic_id": "LP-01",
+    "difficulty": 1,
+    "source": "simulado_fechado_3",
+    "context_text": "Antes de os aplicativos de geolocalização se tornarem comuns, muitas equipes de campo desenhavam mapas de bairro à mão, em folhas quadriculadas. Nesses croquis, além das ruas principais, surgiam detalhes que raramente aparecem nas telas: vielas sem placa, escadarias escorregadias em dias de chuva e pontos de encontro de idosos sob as árvores.\n\nHoje, as ferramentas digitais oferecem precisão de metros e atualização instantânea. Ainda assim, técnicos experientes mantêm anotações artesanais anexas aos relatórios eletrônicos, pois a linha traçada a lápis registra o que os moradores vivem no trajeto diário.\n\nCombinar o dado digital ao olhar de quem caminha pelo território não significa rejeitar a tecnologia; trata-se de reconhecer que o mapa só ganha sentido quando dialoga com a vida concreta do lugar.",
+    "stem": "De acordo com o texto, técnicos experientes preservam anotações artesanais junto aos relatórios eletrônicos porque elas",
+    "options": [
+      "dispensam a precisão e a atualização das ferramentas digitais.",
+      "substituem integralmente os aplicativos de geolocalização nas visitas de campo.",
+      "indicam que a equipe tem dificuldade para operar sistemas informatizados.",
+      "restringem o mapeamento às vias principais com sinalização oficial.",
+      "registram particularidades concretas do cotidiano que o dado digital isolado não captura."
+    ],
+    "correct_index": 4,
+    "explanation": "O texto defende a combinação entre recursos digitais e registros artesanais, destacando que o olhar de campo capta vivências e barreiras reais do território.",
+    "legal_ref": "Texto-base autoral, compreensão e síntese de ideias.",
+    "active": true
+  },
+  {
+    "id": "SIM3-12",
+    "discipline": "LP",
+    "topic_id": "LP-05",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "Antes de os aplicativos de geolocalização se tornarem comuns, muitas equipes de campo desenhavam mapas de bairro à mão, em folhas quadriculadas. Nesses croquis, além das ruas principais, surgiam detalhes que raramente aparecem nas telas: vielas sem placa, escadarias escorregadias em dias de chuva e pontos de encontro de idosos sob as árvores.\n\nHoje, as ferramentas digitais oferecem precisão de metros e atualização instantânea. Ainda assim, técnicos experientes mantêm anotações artesanais anexas aos relatórios eletrônicos, pois a linha traçada a lápis registra o que os moradores vivem no trajeto diário.\n\nCombinar o dado digital ao olhar de quem caminha pelo território não significa rejeitar a tecnologia; trata-se de reconhecer que o mapa só ganha sentido quando dialoga com a vida concreta do lugar.",
+    "stem": "Considere o período adaptado do texto: “Se os técnicos ________ o hábito de percorrer o território e ________ na atualização dos mapas, os relatórios ________ mais completos.” Assinale a alternativa que preenche corretamente as lacunas, respectivamente.",
+    "options": [
+      "mantessem … intervissem … seriam",
+      "mantivessem … intervissem … serão",
+      "mantivessem … interviessem … seriam",
+      "mantessem … interviessem … seriam",
+      "mantiverem … interviessem … seriam"
+    ],
+    "correct_index": 2,
+    "explanation": "“Manter” conjuga-se como “ter” (mantivessem) e “intervir” conjuga-se como “vir” (interviessem) no pretérito imperfeito do subjuntivo, correlacionando-se com o futuro do pretérito “seriam”.",
+    "legal_ref": "Gramática normativa, flexão de verbos irregulares e correlação verbal.",
+    "active": true
+  },
+  {
+    "id": "SIM3-13",
+    "discipline": "LP",
+    "topic_id": "LP-06",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "Antes de os aplicativos de geolocalização se tornarem comuns, muitas equipes de campo desenhavam mapas de bairro à mão, em folhas quadriculadas. Nesses croquis, além das ruas principais, surgiam detalhes que raramente aparecem nas telas: vielas sem placa, escadarias escorregadias em dias de chuva e pontos de encontro de idosos sob as árvores.\n\nHoje, as ferramentas digitais oferecem precisão de metros e atualização instantânea. Ainda assim, técnicos experientes mantêm anotações artesanais anexas aos relatórios eletrônicos, pois a linha traçada a lápis registra o que os moradores vivem no trajeto diário.\n\nCombinar o dado digital ao olhar de quem caminha pelo território não significa rejeitar a tecnologia; trata-se de reconhecer que o mapa só ganha sentido quando dialoga com a vida concreta do lugar.",
+    "stem": "Assinale a frase elaborada a partir do texto que segue integralmente a norma-padrão de concordância verbal e nominal.",
+    "options": [
+      "Tratava-se de anotações artesanais anexas aos relatórios eletrônicos da equipe.",
+      "Tratavam-se de anotações artesanais anexas aos relatórios eletrônicos da equipe.",
+      "Seguem anexo as folhas quadriculadas com o traçado das vielas do bairro.",
+      "No croqui antigo, desenhava-se todas as escadarias e vielas sem placa.",
+      "Houveram atualizações instantâneas nas ferramentas digitais utilizadas em campo."
+    ],
+    "correct_index": 0,
+    "explanation": "Em “tratar-se de”, o pronome “se” é índice de indeterminação do sujeito e o verbo fica invariavelmente no singular; “anexas” concorda em gênero e número com “anotações”. Nas demais, ocorrem erros em “tratavam-se”, “anexo”, “desenhava-se” (voz passiva sintética exige plural) e “houveram”.",
+    "legal_ref": "Gramática normativa, concordância verbal e concordância nominal.",
+    "active": true
+  },
+  {
+    "id": "SIM3-14",
+    "discipline": "LP",
+    "topic_id": "LP-03",
+    "difficulty": 1,
+    "source": "simulado_fechado_3",
+    "context_text": "Antes de os aplicativos de geolocalização se tornarem comuns, muitas equipes de campo desenhavam mapas de bairro à mão, em folhas quadriculadas. Nesses croquis, além das ruas principais, surgiam detalhes que raramente aparecem nas telas: vielas sem placa, escadarias escorregadias em dias de chuva e pontos de encontro de idosos sob as árvores.\n\nHoje, as ferramentas digitais oferecem precisão de metros e atualização instantânea. Ainda assim, técnicos experientes mantêm anotações artesanais anexas aos relatórios eletrônicos, pois a linha traçada a lápis registra o que os moradores vivem no trajeto diário.\n\nCombinar o dado digital ao olhar de quem caminha pelo território não significa rejeitar a tecnologia; trata-se de reconhecer que o mapa só ganha sentido quando dialoga com a vida concreta do lugar.",
+    "stem": "Assinale a passagem do texto em que se observa emprego de expressão em sentido figurado.",
+    "options": [
+      "“muitas equipes de campo desenhavam mapas de bairro à mão, em folhas quadriculadas.”",
+      "“escadarias escorregadias em dias de chuva e pontos de encontro de idosos sob as árvores.”",
+      "“Hoje, as ferramentas digitais oferecem precisão de metros e atualização instantânea.”",
+      "“o mapa só ganha sentido quando dialoga com a vida concreta do lugar.”",
+      "“técnicos experientes mantêm anotações artesanais anexas aos relatórios eletrônicos”"
+    ],
+    "correct_index": 3,
+    "explanation": "Atribuir ao mapa a ação humana de “dialogar” configura sentido figurado (personificação), indicando correspondência ativa com a realidade vivida pelos moradores.",
+    "legal_ref": "Semântica e estilística, sentido próprio e sentido figurado.",
+    "active": true
+  },
+  {
+    "id": "SIM3-15",
+    "discipline": "LP",
+    "topic_id": "LP-04",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "Antes de os aplicativos de geolocalização se tornarem comuns, muitas equipes de campo desenhavam mapas de bairro à mão, em folhas quadriculadas. Nesses croquis, além das ruas principais, surgiam detalhes que raramente aparecem nas telas: vielas sem placa, escadarias escorregadias em dias de chuva e pontos de encontro de idosos sob as árvores.\n\nHoje, as ferramentas digitais oferecem precisão de metros e atualização instantânea. Ainda assim, técnicos experientes mantêm anotações artesanais anexas aos relatórios eletrônicos, pois a linha traçada a lápis registra o que os moradores vivem no trajeto diário.\n\nCombinar o dado digital ao olhar de quem caminha pelo território não significa rejeitar a tecnologia; trata-se de reconhecer que o mapa só ganha sentido quando dialoga com a vida concreta do lugar.",
+    "stem": "No primeiro parágrafo, em “surgiam detalhes que raramente aparecem nas telas: vielas sem placa, escadarias escorregadias em dias de chuva e pontos de encontro de idosos sob as árvores.”, os dois-pontos são empregados para",
+    "options": [
+      "marcar a interrupção súbita de uma ideia deixada em aberto.",
+      "introduzir uma enumeração que especifica os detalhes mencionados anteriormente.",
+      "sinalizar a transcrição literal da fala de um morador do bairro.",
+      "indicar contraste de sentido entre as ruas principais e os aplicativos digitais.",
+      "separar o sujeito composto do predicado verbal da oração."
+    ],
+    "correct_index": 1,
+    "explanation": "Os dois-pontos anunciam a enumeração explicativa que concretiza o substantivo “detalhes” citado antes do sinal.",
+    "legal_ref": "Gramática normativa, emprego dos dois-pontos.",
+    "active": true
+  },
+  {
+    "id": "SIM3-16",
+    "discipline": "PS",
+    "topic_id": "PS-01",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "O movimento da Reforma Sanitária Brasileira, consolidado na 8ª Conferência Nacional de Saúde (1986) e incorporado no art. 196 da Constituição Federal de 1988, promoveu uma ruptura histórica com o modelo assistencial anterior ao estabelecer a saúde como",
+    "options": [
+      "benefício previdenciário condicionado à contribuição regular dos trabalhadores formais.",
+      "serviço filantrópico supletivo destinado exclusivamente à população em situação de extrema pobreza.",
+      "encargo privativo da iniciativa privada, cabendo ao Estado apenas ações de saneamento.",
+      "direito universal de cidadania e dever do Estado, garantido mediante políticas sociais e econômicas.",
+      "prerrogativa restrita a ações médico-curativas individuais financiadas por seguros obrigatórios."
+    ],
+    "correct_index": 3,
+    "explanation": "A Reforma Sanitária e o art. 196 da CF/1988 superaram o modelo contributivo-previdenciário (INAMPS), instituindo a saúde como direito de todos e dever do Estado baseado em conceito ampliado e políticas sociais e econômicas.",
+    "legal_ref": "CF/1988, art. 196; Relatório Final da 8ª Conferência Nacional de Saúde, 1986.",
+    "active": true
+  },
+  {
+    "id": "SIM3-17",
+    "discipline": "PS",
+    "topic_id": "PS-02",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Um projeto municipal propõe dividir a condução do SUS local entre dois órgãos autônomos e independentes: um responsável pelas unidades básicas e outro pelos serviços de urgência, sem subordinação à Secretaria Municipal de Saúde. À luz da CF/1988 e da Lei nº 8.080/1990, essa proposta contraria diretamente",
+    "options": [
+      "a diretriz da descentralização político-administrativa com direção única em cada esfera de governo.",
+      "o princípio da participação complementar exclusiva de entidades com fins lucrativos.",
+      "a atribuição privativa da União de gerir diretamente todas as unidades básicas municipais.",
+      "o princípio da centralização normativa das ações assistenciais nas regiões metropolitanas.",
+      "a vedação constitucional de o município organizar serviços de urgência e emergência."
+    ],
+    "correct_index": 0,
+    "explanation": "O art. 198, I, da CF/1988 e o art. 9º da Lei 8.080/1990 estabelecem direção única em cada esfera de governo, exercida nos municípios pela respectiva Secretaria de Saúde ou órgão equivalente.",
+    "legal_ref": "CF/1988, art. 198, I; Lei 8.080/1990, art. 9º, III.",
+    "active": true
+  },
+  {
+    "id": "SIM3-18",
+    "discipline": "PS",
+    "topic_id": "PS-03",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Segundo o art. 4º da Lei nº 8.142/1990, para receberem de forma regular e automática os recursos financeiros do Fundo Nacional de Saúde, os municípios devem contar com um conjunto obrigatório de instrumentos e estruturas, que inclui",
+    "options": [
+      "autorização prévia de operadoras de planos privados de saúde atuantes no território.",
+      "conselho municipal formado exclusivamente por representantes dos gestores e prestadores.",
+      "isenção de contrapartida financeira no orçamento próprio do município.",
+      "aprovação quadrienal do relatório de gestão pela Câmara dos Deputados.",
+      "Fundo de Saúde, Conselho de Saúde, Plano de Saúde, relatórios de gestão, contrapartida orçamentária e comissão de elaboração do PCCS."
+    ],
+    "correct_index": 4,
+    "explanation": "O art. 4º da Lei 8.142/1990 elenca exatamente esses seis requisitos para o repasse regular e automático fundo a fundo, preservando o controle social e o planejamento local.",
+    "legal_ref": "Lei 8.142/1990, art. 4º, incisos I a VI.",
+    "active": true
+  },
+  {
+    "id": "SIM3-19",
+    "discipline": "PS",
+    "topic_id": "PS-04",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Um usuário apresenta na farmácia municipal uma receita de medicamento constante da RENAME, emitida em consultório estritamente particular, sem vínculo ou atendimento no SUS. Segundo os requisitos cumulativos do art. 28 do Decreto nº 7.508/2011 para o acesso à assistência farmacêutica no SUS, a dispensação pressupõe, entre outros critérios,",
+    "options": [
+      "apenas o registro sanitário do fármaco na Anvisa, independentemente da origem da prescrição.",
+      "estar o usuário assistido por ações e serviços do SUS e ter prescrição feita por profissional no exercício regular de suas funções no SUS.",
+      "autorização judicial prévia sempre que o medicamento integrar a RENAME.",
+      "comprovação de renda familiar inferior a um salário mínimo no cadastro municipal.",
+      "aquisição inicial pelo usuário para posterior reembolso pelo Fundo Municipal de Saúde."
+    ],
+    "correct_index": 1,
+    "explanation": "O art. 28 do Decreto 7.508/2011 exige cumulativamente: usuário assistido no SUS, prescrição por profissional no exercício regular de suas funções no SUS, conformidade com RENAME/PCDT (ou relação complementar) e dispensação em unidade indicada pela direção do SUS.",
+    "legal_ref": "Decreto 7.508/2011, art. 28, incisos I a IV.",
+    "active": true
+  },
+  {
+    "id": "SIM3-20",
+    "discipline": "PS",
+    "topic_id": "PS-05",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "De acordo com a Política Nacional de Atenção Básica (Portaria GM/MS nº 2.436/2017), na organização da Estratégia Saúde da Família (eSF), a composição profissional mínima da equipe e a população adscrita recomendada por equipe correspondem, respectivamente, a",
+    "options": [
+      "médico, enfermeiro e farmacêutico; de 5.000 a 8.000 pessoas por equipe.",
+      "enfermeiro, cirurgião-dentista e assistente social; de 1.000 a 1.500 pessoas por equipe.",
+      "médico, enfermeiro, auxiliar e/ou técnico de enfermagem e agente comunitário de saúde; de 2.000 a 3.500 pessoas por equipe.",
+      "médico, fisioterapeuta, técnico de enfermagem e agente de combate às endemias; de 4.000 a 6.000 pessoas por equipe.",
+      "médico, enfermeiro e psicólogo; sem parâmetro populacional de referência no território."
+    ],
+    "correct_index": 2,
+    "explanation": "A PNAB (Portaria 2.436/2017) prevê como composição mínima da eSF médico, enfermeiro, auxiliar e/ou técnico de enfermagem e ACS, recomendando população adscrita de 2.000 a 3.500 pessoas, respeitados critérios de equidade e vulnerabilidade.",
+    "legal_ref": "Portaria GM/MS 2.436/2017 (PNAB), organização das equipes de Saúde da Família.",
+    "active": true
+  },
+  {
+    "id": "SIM3-21",
+    "discipline": "PS",
+    "topic_id": "PS-06",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Na estrutura operacional das Redes de Atenção à Saúde (Portaria de Consolidação GM/MS nº 3/2017), o prontuário clínico eletrônico compartilhado, o cartão de identificação dos usuários, os sistemas de acesso regulado e o transporte sanitário compõem os",
+    "options": [
+      "sistemas logísticos.",
+      "sistemas de apoio diagnóstico e terapêutico.",
+      "serviços hospitalares de alta densidade tecnológica.",
+      "mecanismos exclusivos de auditoria financeira.",
+      "núcleos de vigilância sanitária de fronteiras."
+    ],
+    "correct_index": 0,
+    "explanation": "Nas RAS, os sistemas logísticos garantem a organização racional dos fluxos e contrafluxos de pessoas, informações e produtos (identificação, prontuário clínico, acesso regulado e transporte em saúde), diferindo dos sistemas de apoio (diagnóstico/terapêutico, assistência farmacêutica e sistemas de informação).",
+    "legal_ref": "Portaria de Consolidação GM/MS 3/2017, Anexo I, diretrizes para organização das RAS.",
+    "active": true
+  },
+  {
+    "id": "SIM3-22",
+    "discipline": "PS",
+    "topic_id": "PS-07",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Nos termos da Política Nacional de Vigilância em Saúde (Resolução CNS nº 588/2018), a vigilância em saúde caracteriza-se fundamentalmente como um processo",
+    "options": [
+      "eventual, restrito à notificação hospitalar durante epidemias formalmente decretadas.",
+      "burocrático de coleta estatística anual sem vínculo com o planejamento local de ações.",
+      "exclusivo das secretarias estaduais, cabendo aos municípios apenas a execução vacinal.",
+      "contínuo e sistemático de coleta, consolidação, análise e disseminação de dados sobre eventos relacionados à saúde, visando ao planejamento e à implementação de medidas de saúde pública.",
+      "limitado ao controle de produtos industrializados e estabelecimentos comerciais pela fiscalização sanitária."
+    ],
+    "correct_index": 3,
+    "explanation": "A PNVS define a vigilância em saúde como processo contínuo e sistemático voltado à produção de informação para a ação, abrangendo promoção, proteção, prevenção e controle de riscos e agravos de forma integrada.",
+    "legal_ref": "Resolução CNS 588/2018 (PNVS), arts. 2º e 3º.",
+    "active": true
+  },
+  {
+    "id": "SIM3-23",
+    "discipline": "PS",
+    "topic_id": "PS-08",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Em um município com 120.000 habitantes, foram confirmados 250 casos de determinada doença infecciosa aguda em um trimestre, dos quais 15 evoluíram para óbito pela doença. Considerando esses dados, a taxa de letalidade e o aspecto epidemiológico que ela expressa correspondem, respectivamente, a",
+    "options": [
+      "0,0125% e risco médio de a população geral contrair a doença.",
+      "6,0% e gravidade ou poder da doença de provocar morte entre os acometidos.",
+      "12,5% e proporção de casos antigos somados aos casos novos no território.",
+      "6,0% e proporção de óbitos por todas as causas na população residente.",
+      "16,7% e capacidade de o agente infeccioso se disseminar entre suscetíveis."
+    ],
+    "correct_index": 1,
+    "explanation": "A taxa de letalidade divide o número de óbitos pela doença pelo total de casos da doença (15 ÷ 250 × 100 = 6,0%), medindo sua gravidade entre os doentes — não utilizando a população total no denominador.",
+    "legal_ref": "Epidemiologia e indicadores de saúde, coeficiente de letalidade.",
+    "active": true
+  },
+  {
+    "id": "SIM3-24",
+    "discipline": "PS",
+    "topic_id": "PS-09",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Ao analisar o adoecimento respiratório recorrente em um bairro com moradias precárias, esgoto a céu aberto e elevada rotatividade de trabalho informal, a equipe da UBS relaciona esses achados ao modelo de Determinantes Sociais da Saúde de Dahlgren e Whitehead. Esses fatores situam-se diretamente na camada referente",
+    "options": [
+      "às características hereditárias, idade e sexo dos indivíduos.",
+      "exclusivamente às escolhas de estilo de vida individual.",
+      "às práticas clínicas protocolares de terapia intensiva.",
+      "apenas às redes afetivas e laços familiares imediatos.",
+      "às condições de vida e de trabalho, incluindo habitação, saneamento e emprego."
+    ],
+    "correct_index": 4,
+    "explanation": "No modelo de Dahlgren e Whitehead, habitação, saneamento, ambiente de trabalho, emprego, educação e acesso a serviços integram a camada de condições de vida e trabalho, intermediária entre redes comunitárias e determinantes macroeconômicos.",
+    "legal_ref": "Portaria de Consolidação GM/MS 2/2017, Anexo I (PNPS); modelo de Dahlgren e Whitehead.",
+    "active": true
+  },
+  {
+    "id": "SIM3-25",
+    "discipline": "PS",
+    "topic_id": "PS-12",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Conforme a Resolução RDC Anvisa nº 36/2013, o Núcleo de Segurança do Paciente (NSP) de um serviço de saúde deve notificar ao Sistema Nacional de Vigilância Sanitária os eventos adversos que não evoluíram para óbito",
+    "options": [
+      "anualmente, consolidados no relatório de auditoria interna do hospital.",
+      "em até 30 dias úteis após a alta definitiva do paciente envolvido.",
+      "mensalmente, até o 15º dia útil do mês subsequente ao mês de vigilância.",
+      "somente quando houver solicitação formal do paciente ou de seus familiares.",
+      "exclusivamente quando o evento causar incapacidade permanente comprovada por perícia."
+    ],
+    "correct_index": 2,
+    "explanation": "Pelo art. 10 da RDC Anvisa 36/2013, eventos adversos que evoluem para óbito devem ser notificados em até 72 horas a partir do ocorrido, enquanto os demais devem ser notificados mensalmente até o 15º dia útil do mês subsequente.",
+    "legal_ref": "RDC Anvisa 36/2013, art. 10, notificação de eventos adversos.",
+    "active": true
+  },
+  {
+    "id": "SIM3-26",
+    "discipline": "CE",
+    "topic_id": "CE-01",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Na unidade de internação, após a enfermeira estabelecer os diagnósticos de enfermagem e elaborar a prescrição de cuidados, a equipe de enfermagem executa os curativos, administra os medicamentos prescritos e realiza as orientações planejadas, observadas as competências legais de cada categoria. Pela Resolução COFEN nº 736/2024, essas ações correspondem à etapa de",
+    "options": [
+      "Avaliação de Enfermagem.",
+      "Implementação de Enfermagem.",
+      "Diagnóstico de Enfermagem.",
+      "Evolução de Enfermagem.",
+      "Planejamento de Enfermagem."
+    ],
+    "correct_index": 1,
+    "explanation": "A Implementação de Enfermagem (4ª etapa da Resolução COFEN 736/2024) compreende a realização das ações, intervenções e atividades previstas no planejamento, executadas pelos membros da equipe conforme competência legal.",
+    "legal_ref": "Resolução COFEN 736/2024, arts. 4º, IV, e 7º.",
+    "active": true
+  },
+  {
+    "id": "SIM3-27",
+    "discipline": "CE",
+    "topic_id": "CE-01",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Ao implantar a Sistematização da Assistência em uma Unidade Básica de Saúde, parte da equipe questiona se o Processo de Enfermagem seria obrigatório fora do ambiente hospitalar. Segundo a Resolução COFEN nº 736/2024 (que revogou a Resolução COFEN nº 358/2009), o Processo de Enfermagem",
+    "options": [
+      "aplica-se apenas a unidades de terapia intensiva e enfermarias de internação clínica.",
+      "dispensa suporte teórico quando desenvolvido em consultas ambulatoriais de atenção primária.",
+      "exige registro em prontuário exclusivamente para diagnósticos de alta complexidade.",
+      "tem caráter opcional nos serviços municipais que utilizam protocolos clínicos do Ministério da Saúde.",
+      "deve ser realizado de modo deliberado e sistemático em todo contexto socioambiental em que ocorre o cuidado de enfermagem, com fundamentação teórica e registro formal."
+    ],
+    "correct_index": 4,
+    "explanation": "Os arts. 1º, 2º e 8º da Resolução COFEN 736/2024 determinam que o Processo de Enfermagem é obrigatório em qualquer contexto socioambiental de cuidado (inclusive APS e domicílio), devendo apoiar-se em suporte teórico e ser formalmente documentado.",
+    "legal_ref": "Resolução COFEN 736/2024, arts. 1º, 2º e 8º.",
+    "active": true
+  },
+  {
+    "id": "SIM3-28",
+    "discipline": "CE",
+    "topic_id": "CE-02",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "No planejamento da força de trabalho de uma unidade de internação, seguindo o Parecer Normativo COFEN nº 1/2024 (adotado após a Resolução COFEN nº 743/2024, que revogou a Resolução COFEN nº 543/2017), para cobertura de férias e ausências não previstas deve ser acrescido ao quantitativo calculado um Índice de Segurança Técnica (IST) mínimo de",
+    "options": [
+      "15%.",
+      "5%.",
+      "8%.",
+      "10%.",
+      "25%."
+    ],
+    "correct_index": 0,
+    "explanation": "O Parecer Normativo COFEN 1/2024 estabelece IST não inferior a 15% do total de profissionais calculado (correspondendo a 8,33% referentes a férias e 6,67% a ausências não previstas), garantindo cobertura segura da assistência.",
+    "legal_ref": "Resolução COFEN 743/2024, art. 1º; Parecer Normativo COFEN 1/2024, IST.",
+    "active": true
+  },
+  {
+    "id": "SIM3-29",
+    "discipline": "CE",
+    "topic_id": "CE-02",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Foi prescrita a infusão intravenosa de 450 mL de solução fisiológica a 0,9% para correr em 5 horas, utilizando equipo macrogotas padrão (20 gotas/mL). Qual gotejamento deve ser ajustado pela enfermagem?",
+    "options": [
+      "15 gotas/min.",
+      "25 gotas/min.",
+      "30 gotas/min.",
+      "45 gotas/min.",
+      "90 gotas/min."
+    ],
+    "correct_index": 2,
+    "explanation": "Aplicando a fórmula (volume × fator do equipo) ÷ minutos: (450 × 20) ÷ 300 = 9.000 ÷ 300 = 30 gotas/min. O valor 90 corresponderia a mL/h ou microgotas/min (60 microgotas/mL).",
+    "legal_ref": "MS e Anvisa, Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos, cálculo de gotejamento.",
+    "active": true
+  },
+  {
+    "id": "SIM3-30",
+    "discipline": "CE",
+    "topic_id": "CE-03",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Motociclista vítima de colisão dá entrada na sala de emergência consciente, porém pálido, com ferimento lacerante profundo em coxa direita apresentando jato sanguíneo pulsátil volumoso. De acordo com a sequência atualizada de avaliação primária do trauma (XABCDE), qual intervenção tem prioridade imediata?",
+    "options": [
+      "Realizar exame neurológico detalhado pela Escala de Coma de Glasgow antes de abordar o membro.",
+      "Expor completamente o paciente e aferir temperatura retal antes de qualquer curativo.",
+      "Proceder à imobilização definitiva de possíveis fraturas fechadas de antebraço.",
+      "Controlar imediatamente a hemorragia externa exsanguinante por compressão direta e, se necessário, torniquete ou agente hemostático.",
+      "Obter radiografia de bacia e tórax antes de conter o sangramento ativo do membro inferior."
+    ],
+    "correct_index": 3,
+    "explanation": "Na abordagem XABCDE, a letra “X” prioriza o controle imediato da hemorragia externa exsanguinante, pois a perda maciça de sangue mata em minutos e precede a sequência tradicional de via aérea e exposição.",
+    "legal_ref": "PHTLS / ATLS e MS, Protocolos de Suporte Avançado no Trauma, avaliação primária XABCDE.",
+    "active": true
+  },
+  {
+    "id": "SIM3-31",
+    "discipline": "CE",
+    "topic_id": "CE-04",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Homem de 62 anos chega à UPA com dor torácica retroesternal em aperto há 40 minutos, irradiada para mandíbula e associada a sudorese fria. Está lúcido, sem desconforto respiratório e com SpO2 de 96% em ar ambiente. Na abordagem inicial de suspeita de síndrome coronariana aguda, a conduta prioritária da enfermagem inclui",
+    "options": [
+      "realizar eletrocardiograma de 12 derivações em até 10 minutos da admissão, instalar monitorização contínua e abster-se de oxigênio suplementar de rotina diante da normoxemia.",
+      "instalar oxigênio em máscara não reinalante a 15 L/min imediatamente para todos os pacientes com dor torácica e realizar o eletrocardiograma após 30 minutos.",
+      "aguardar a dosagem laboratorial de troponina antes de realizar o primeiro eletrocardiograma.",
+      "manter o paciente deambulando na sala de espera até melhora espontânea da dor.",
+      "aplicar compressa quente sobre o precórdio e adiar o acesso venoso periférico até confirmação diagnóstica."
+    ],
+    "correct_index": 0,
+    "explanation": "Na suspeita de IAM/SCA, o ECG de 12 derivações deve ser obtido e interpretado em até 10 minutos para definir rapidamente reperfusão. Oxigênio suplementar não é indicado de rotina quando SpO2 está normal (≥ 90%–94% sem dispneia).",
+    "legal_ref": "Diretrizes Brasileiras de Síndrome Coronariana Aguda / AHA, tempo porta-ECG e manejo inicial.",
+    "active": true
+  },
+  {
+    "id": "SIM3-32",
+    "discipline": "CE",
+    "topic_id": "CE-05",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Adulto com diabetes mellitus tipo 1 é admitido com náuseas, respiração de Kussmaul, mucosas secas, glicemia capilar de 480 mg/dL e acidose metabólica compatível com cetoacidose diabética. Na condução inicial em equipe, qual cuidado de segurança é indispensável antes de iniciar a infusão intravenosa contínua de insulina regular?",
+    "options": [
+      "Administrar bicarbonato de sódio em bolus independentemente do valor do pH arterial.",
+      "Restringir hidratação venosa até normalização completa da glicemia capilar.",
+      "Oferecer solução oral açucarada para prevenir queda abrupta da osmolaridade.",
+      "Aplicar insulina NPH por via subcutânea na mesma hora da insulina regular intravenosa.",
+      "Iniciar expansão volêmica com solução fisiológica a 0,9% e verificar o nível sérico de potássio para evitar hipocalemia grave."
+    ],
+    "correct_index": 4,
+    "explanation": "Na cetoacidose diabética, a prioridade inicial é a reposição volêmica com SF 0,9% e a checagem do potássio sérico antes da insulina IV, pois a insulina desloca potássio para o meio intracelular e pode desencadear arritmias fatais se houver hipocalemia.",
+    "legal_ref": "Diretriz da Sociedade Brasileira de Diabetes / MS, manejo das emergências hiperglicêmicas (CAD).",
+    "active": true
+  },
+  {
+    "id": "SIM3-33",
+    "discipline": "CE",
+    "topic_id": "CE-06",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Gestante na 32ª semana procura o pronto-atendimento relatando sangramento vaginal vermelho vivo, indolor, de início súbito em repouso. Ao exame, o útero apresenta tônus normal e os batimentos cardiofetais estão preservados. Diante da hipótese principal de placenta prévia, qual procedimento deve ser evitado na avaliação inicial?",
+    "options": [
+      "Monitorização dos sinais vitais maternos e da vitalidade fetal.",
+      "Realização de toque vaginal antes da localização placentária por ultrassonografia.",
+      "Estabelecimento de acesso venoso calibroso para suporte hemodinâmico.",
+      "Avaliação visual cuidadosa da intensidade do sangramento externo.",
+      "Comunicação imediata à equipe obstétrica para definição da conduta."
+    ],
+    "correct_index": 1,
+    "explanation": "Sangramento vermelho vivo, indolor e com útero normotônico no 3º trimestre sugere placenta prévia. O toque vaginal é contraindicado antes da ultrassonografia pelo risco de descolamento e hemorragia maciça.",
+    "legal_ref": "MS, Manual de Gestação de Alto Risco (2022), síndromes hemorrágicas da segunda metade da gestação.",
+    "active": true
+  },
+  {
+    "id": "SIM3-34",
+    "discipline": "CE",
+    "topic_id": "CE-07",
+    "difficulty": 1,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Na consulta de puericultura de uma recém-nascida a termo que recebeu alta da maternidade com 48 horas de vida, a mãe pergunta sobre o período ideal para a coleta da triagem neonatal biológica (Teste do Pezinho) na UBS. A orientação correta segundo o Ministério da Saúde é realizar a coleta preferencialmente",
+    "options": [
+      "nas primeiras 12 horas após o nascimento, ainda na sala de parto.",
+      "somente após a criança completar 30 dias de vida e iniciar ganho ponderal regular.",
+      "entre o 3º e o 5º dia de vida, sem deixar de coletar caso a família compareça após esse prazo.",
+      "entre o 15º e o 20º dia de vida, após o término da icterícia fisiológica.",
+      "apenas quando houver histórico familiar conhecido de doenças metabólicas."
+    ],
+    "correct_index": 2,
+    "explanation": "O período ideal preconizado pelo PNTN/MS é do 3º ao 5º dia de vida (garantindo ingestão proteica prévia para detecção fidedigna da fenilcetonúria e início precoce do tratamento). O atraso não contraindica a coleta.",
+    "legal_ref": "MS, Programa Nacional de Triagem Neonatal (PNTN), Manual Técnico de Triagem Neonatal Biológica.",
+    "active": true
+  },
+  {
+    "id": "SIM3-35",
+    "discipline": "CE",
+    "topic_id": "CE-08",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Gestante na 14ª semana comparece à primeira consulta de pré-natal na UBS e apresenta teste rápido reagente para sífilis, sem registro de tratamento prévio adequado. Para prevenir a sífilis congênita conforme os protocolos do Ministério da Saúde, a conduta correta da enfermeira é",
+    "options": [
+      "aguardar o resultado laboratorial do VDRL por duas semanas antes de iniciar qualquer antibiótico.",
+      "encaminhar a gestante para o hospital de referência, pois a penicilina benzatina é proibida na atenção básica.",
+      "prescrever tratamento apenas após a 28ª semana para reduzir a exposição fetal ao medicamento.",
+      "iniciar imediatamente o tratamento com penicilina G benzatina na UBS, coletar exame não treponêmico para seguimento, notificar o caso e avaliar/tratar a parceria sexual.",
+      "repetir o teste rápido no trimestre seguinte sem notificação, caso a gestante esteja assintomática."
+    ],
+    "correct_index": 3,
+    "explanation": "Diante de teste rápido reagente para sífilis na gestante sem tratamento prévio documentado, inicia-se imediatamente a penicilina G benzatina na própria UBS, colhendo o teste não treponêmico (VDRL) para monitorar resposta terapêutica e tratando a parceria sexual.",
+    "legal_ref": "MS, PCDT para Prevenção da Transmissão Vertical de HIV, Sífilis e Hepatites Virais; Nota Técnica COFEN/MS.",
+    "active": true
+  },
+  {
+    "id": "SIM3-36",
+    "discipline": "CE",
+    "topic_id": "CE-09",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Durante consulta de enfermagem na UBS, um paciente com diabetes mellitus utiliza insulina NPH e insulina Regular associadas na mesma seringa. Qual orientação está correta quanto ao preparo e à aplicação subcutânea segura?",
+    "options": [
+      "Agitar vigorosamente o frasco de NPH para formar espuma, aspirar primeiro a NPH e aplicar sempre no mesmo ponto do abdome.",
+      "Aspirar primeiro a insulina NPH e depois a Regular, realizando massagem vigorosa no local logo após a retirada da agulha.",
+      "Manter os frascos em uso congelados no freezer doméstico e descongelá-los antes de cada aplicação.",
+      "Aplicar a insulina exclusivamente por via intramuscular profunda para acelerar a absorção basal.",
+      "Homogeneizar suavemente a NPH sem agitar, aspirar primeiro a Regular e depois a NPH e fazer rodízio dos locais de aplicação para prevenir lipohipertrofia."
+    ],
+    "correct_index": 4,
+    "explanation": "Na mistura na mesma seringa, aspira-se primeiro a insulina Regular (límpida) e depois a NPH (turva, homogeneizada suavemente) para evitar contaminação da Regular com protamina. O rodízio sistemático previne lipohipertrofia, que torna errática a absorção.",
+    "legal_ref": "MS, Caderno de Atenção Básica nº 36 (Diabetes Mellitus); Diretrizes da Sociedade Brasileira de Diabetes.",
+    "active": true
+  },
+  {
+    "id": "SIM3-37",
+    "discipline": "CE",
+    "topic_id": "CE-10",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Um adulto de 80 kg sofre queimaduras de espessura parcial e total comprometendo 25% da superfície corporal queimada (SCQ) e chega ao pronto-socorro exatamente 2 horas após o acidente. Aplicando a fórmula de Parkland (4 mL × peso em kg × %SCQ) com Ringer Lactato, o volume total para 24 horas e a fração inicial devem ser programados como",
+    "options": [
+      "4.000 mL em 24 horas, sendo 2.000 mL nas primeiras 8 horas após a admissão hospitalar.",
+      "8.000 mL em 24 horas, sendo 4.000 mL nas primeiras 8 horas contadas do momento da queimadura (nas 6 horas restantes) e 4.000 mL nas 16 horas seguintes.",
+      "8.000 mL em 24 horas, sendo 4.000 mL nas primeiras 8 horas contadas a partir da chegada ao hospital.",
+      "10.000 mL em 24 horas, infundidos em velocidade constante ao longo de todo o período.",
+      "8.000 mL em 24 horas, sendo 6.000 mL nas primeiras 12 horas e 2.000 mL nas 12 horas finais."
+    ],
+    "correct_index": 1,
+    "explanation": "Pela fórmula de Parkland: 4 × 80 × 25 = 8.000 mL em 24 h. Metade (4.000 mL) deve ser administrada nas primeiras 8 horas contadas a partir da hora da queimadura — como já se passaram 2 h, essa metade corre nas 6 h restantes — e a outra metade nas 16 h subsequentes.",
+    "legal_ref": "MS, Cartilha para Tratamento de Emergência das Queimaduras; ATLS, reposição volêmica pela fórmula de Parkland.",
+    "active": true
+  },
+  {
+    "id": "SIM3-38",
+    "discipline": "CE",
+    "topic_id": "CE-10",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Uma adulta é trazida à UPA 30 minutos após ingestão acidental de soda cáustica líquida, queixando-se de dor orofaríngea intensa e sialorreia. Na assistência inicial a essa intoxicação exógena por agente corrosivo, a conduta correta da equipe é",
+    "options": [
+      "priorizar avaliação de via aérea e estabilização clínica, abstendo-se de induzir vômito, passar sonda para lavagem gástrica ou administrar carvão ativado.",
+      "induzir êmese imediatamente para reduzir o tempo de permanência do produto no estômago.",
+      "realizar lavagem gástrica com sonda de grosso calibre seguida de solução ácida neutralizante.",
+      "administrar carvão ativado em dose dobrada para adsorver integralmente a substância alcalina.",
+      "liberar a paciente após ingestão de leite frio se os sinais vitais iniciais estiverem normais."
+    ],
+    "correct_index": 0,
+    "explanation": "Na ingestão de cáusticos, indução de vômito e lavagem gástrica são contraindicadas pelo risco de nova lesão corrosiva esofágica, perfuração e broncoaspiração; o carvão ativado não adsorve cáusticos e prejudica eventual endoscopia.",
+    "legal_ref": "MS / CIATox, Diretrizes de Atendimento às Intoxicações Exógenas Agudas por Agentes Cáusticos.",
+    "active": true
+  },
+  {
+    "id": "SIM3-39",
+    "discipline": "CE",
+    "topic_id": "CE-11",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Trabalhador rural é admitido após picada de serpente na perna esquerda, evoluindo em poucas horas com dor intensa, edema duro progressivo, equimose, bolhas locais, gengivorragia e tempo de coagulação prolongado. O quadro clínico-laboratorial é característico de qual acidente ofídico e requer qual soroterapia específica?",
+    "options": [
+      "Acidente crotálico; soro anticrotálico (SAC).",
+      "Acidente elapídico; soro antielapídico (SAEla).",
+      "Acidente escorpiônico; soro antiescorpiônico (SAEsc).",
+      "Acidente botrópico; soro antibotrópico (SAB).",
+      "Acidente loxoscélico; soro antiaracnídico (SAA)."
+    ],
+    "correct_index": 3,
+    "explanation": "O veneno botrópico (jararaca) possui ações proteolítica (dor, edema, equimose, bolhas), coagulante (alteração do tempo de coagulação) e hemorrágica (gengivorragia), sendo tratado com soro antibotrópico (SAB) conforme gravidade. No acidente crotálico predominam manifestações neurotóxicas e miotóxicas com discreta alteração local.",
+    "legal_ref": "MS, Guia de Vigilância em Saúde, acidentes por animais peçonhentos (ofidismo botrópico).",
+    "active": true
+  },
+  {
+    "id": "SIM3-40",
+    "discipline": "CE",
+    "topic_id": "CE-13",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Um lactente saudável de 2 meses comparece à sala de vacinas com registro de BCG e hepatite B ao nascimento para receber o esquema de rotina dessa faixa etária (Resolução SS-SP nº 131/2025 e Calendário Nacional do PNI). Assinale a associação correta entre os imunizantes indicados e suas vias de administração.",
+    "options": [
+      "Pentavalente e pneumocócica 10-valente por via subcutânea; VIP e rotavírus por via oral.",
+      "Pentavalente por via intradérmica; VIP e pneumocócica 10-valente por via intramuscular; rotavírus por via oral.",
+      "Pentavalente, VIP e pneumocócica 10-valente por via intramuscular (vasto lateral da coxa); rotavírus humano por via oral.",
+      "Pentavalente e VIP por via intramuscular; pneumocócica 10-valente por via oral; rotavírus por via subcutânea.",
+      "BCG reforço por via intradérmica; pentavalente e rotavírus por via intramuscular."
+    ],
+    "correct_index": 2,
+    "explanation": "Aos 2 meses, administram-se as primeiras doses de pentavalente, VIP e pneumocócica 10-valente por via intramuscular (músculo vasto lateral da coxa no lactente) e a primeira dose da vacina rotavírus humano por via oral. A VIP é injetável, não oral.",
+    "legal_ref": "Resolução SS-SP 131/2025 (calendário infantil do PEI); MS, Manual de Normas e Procedimentos para Vacinação (2024).",
+    "active": true
+  },
+  {
+    "id": "SIM3-41",
+    "discipline": "CE",
+    "topic_id": "CE-13",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Uma gestante na 28ª semana comparece à UBS sem contraindicações clínicas. Sua caderneta mostra uma dose de dTpa em gestação anterior há 3 anos e ausência de registro de tríplice viral. À luz da Resolução SS-SP nº 105/2026 e do Calendário Nacional de Vacinação 2026, a enfermeira deve",
+    "options": [
+      "indicar nova dose de dTpa e uma dose da vacina contra o vírus sincicial respiratório (VSR) nesta gestação, adiando a tríplice viral para o puerpério.",
+      "dispensar a dTpa pela dose recebida há 3 anos e aplicar imediatamente a tríplice viral para proteção materna.",
+      "aplicar simultaneamente tríplice viral e dTpa, postergando a vacina contra VSR para após o parto.",
+      "contraindicar todas as vacinas no terceiro trimestre, aguardando a alta da maternidade.",
+      "administrar apenas a vacina contra VSR, pois a dTpa é indicada uma única vez na vida adulta."
+    ],
+    "correct_index": 0,
+    "explanation": "Tanto a dTpa (a partir da 20ª semana) quanto a vacina contra o VSR (a partir da 28ª semana no calendário nacional de 2026) são indicadas a cada gestação. Já a tríplice viral, por conter vírus vivos atenuados, é contraindicada na gravidez e avaliada no puerpério.",
+    "legal_ref": "Resolução SS-SP 105/2026, Anexo I (gestante e puerpério); MS, Calendário Nacional de Vacinação 2026.",
+    "active": true
+  },
+  {
+    "id": "SIM3-42",
+    "discipline": "CE",
+    "topic_id": "CE-14",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Antes de aspirar uma vacina na UBS, a enfermeira observa partículas estranhas e alteração de coloração em um frasco fechado, dentro do prazo de validade e conservado regularmente entre +2 °C e +8 °C. Nenhuma dose desse frasco foi administrada. Segundo a Resolução SS-SP nº 199/2024, essa ocorrência caracteriza e exige",
+    "options": [
+      "evento supostamente atribuível à vacinação ou imunização (ESAVI), devendo ser notificada apenas se algum usuário apresentar reação.",
+      "erro de imunização, devendo ser descartada imediatamente no lixo comum sem registro.",
+      "excursão de temperatura assintomática, permitindo a utilização dos demais frascos do mesmo lote sem avaliação.",
+      "variação física esperada em imunobiológicos refrigerados, bastando agitar o frasco até dissolução.",
+      "queixa técnica (suspeita de desvio de qualidade), exigindo suspensão do uso, segregação sob conservação adequada e notificação no sistema pertinente."
+    ],
+    "correct_index": 4,
+    "explanation": "Sem administração ao usuário e sem desvio térmico, a presença de corpo estranho/alteração física no frasco fechado configura queixa técnica (desvio de qualidade), demandando segregação identificada em condição adequada e notificação conforme os arts. 27 e 28 da SS-SP 199/2024.",
+    "legal_ref": "Resolução SS-SP 199/2024, arts. 27, 28 e 30, serviços de vacinação.",
+    "active": true
+  },
+  {
+    "id": "SIM3-43",
+    "discipline": "CE",
+    "topic_id": "CE-15",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Em uma Central de Material e Esterilização (CME) que opera autoclave a vapor assistida por bomba de vácuo (pré-vácuo), o monitoramento rotineiro previsto pela RDC Anvisa nº 15/2012 estabelece que",
+    "options": [
+      "o indicador biológico deve ser utilizado apenas uma vez por mês, dispensando teste específico de remoção de ar.",
+      "o teste de Bowie & Dick deve ser realizado no primeiro ciclo do dia e o indicador biológico diariamente em pacote desafio, além de em toda carga com produtos implantáveis.",
+      "os parâmetros físicos (tempo, temperatura e pressão) dispensam registro quando se utiliza integrador químico.",
+      "as cargas contendo produtos implantáveis podem ser liberadas imediatamente após a leitura do indicador químico externo.",
+      "o teste de Bowie & Dick substitui o monitoramento biológico nos equipamentos com menos de cinco anos de uso."
+    ],
+    "correct_index": 1,
+    "explanation": "A RDC Anvisa 15/2012 exige teste de Bowie & Dick no primeiro ciclo do dia em autoclaves com pré-vácuo, monitoramento diário com indicador biológico em pacote desafio e uso de indicador biológico em toda carga contendo implantáveis (aguardando resultado negativo para liberação).",
+    "legal_ref": "RDC Anvisa 15/2012, Seção VIII, monitoramento do processo de esterilização.",
+    "active": true
+  },
+  {
+    "id": "SIM3-44",
+    "discipline": "CE",
+    "topic_id": "CE-16",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Uma criança frequentadora de creche municipal apresenta febre alta, exantema maculopapular cefalocaudal, tosse, coriza e conjuntivite, levando à suspeita de sarampo. Além da notificação compulsória imediata em até 24 horas (Resolução SS-SP nº 119/2026), qual conduta de controle deve ser prontamente articulada pela equipe junto aos contatos?",
+    "options": [
+      "Aguardar o resultado sorológico de IgM antes de identificar os contatos da creche.",
+      "Aplicar vacina tríplice viral indiscriminadamente em todas as gestantes e imunodeprimidos expostos.",
+      "Substituir a investigação de contatos pelo fechamento administrativo da creche por 30 dias.",
+      "Realizar busca ativa e bloqueio vacinal seletivo preferencialmente em até 72 horas nos contatos suscetíveis elegíveis, respeitando contraindicações.",
+      "Notificar apenas semanalmente se a criança tiver recebido alguma dose vacinal prévia."
+    ],
+    "correct_index": 3,
+    "explanation": "Na suspeita de sarampo, notificação imediata (até 24 h), coleta de amostras e busca ativa de contatos ocorrem em paralelo; o bloqueio vacinal seletivo deve ser realizado oportunamente (preferencialmente em até 72 h) nos contatos elegíveis, observando contraindicações como gestação e imunossupressão.",
+    "legal_ref": "Resolução SS-SP 119/2026, art. 1º; MS, Guia de Vigilância em Saúde, sarampo.",
+    "active": true
+  },
+  {
+    "id": "SIM3-45",
+    "discipline": "CE",
+    "topic_id": "CE-17",
+    "difficulty": 3,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Uma enfermeira de ambulatório privado identifica caso suspeito de meningite bacteriana. A gerência alega que apenas médicos do serviço público notificam e que o sigilo profissional impediria enviar dados do paciente à vigilância municipal. À luz da Lei nº 6.259/1975 e do Código Sanitário de São Paulo (Lei Estadual nº 10.083/1998), essa alegação está",
+    "options": [
+      "correta, pois a notificação compulsória vincula exclusivamente profissionais estatutários do SUS.",
+      "parcialmente correta, pois o enfermeiro da rede privada só pode notificar mediante autorização judicial prévia.",
+      "incorreta, pois profissionais de saúde da rede pública e privada têm o dever legal de notificar, e o caráter sigiloso da notificação não impede a comunicação à autoridade sanitária.",
+      "correta quanto ao sigilo, devendo o ambulatório comunicar apenas o número mensal agregado sem identificar o caso.",
+      "incorreta apenas se o paciente tiver sido previamente encaminhado por uma UBS do município."
+    ],
+    "correct_index": 2,
+    "explanation": "Os arts. 8º e 10 da Lei 6.259/1975 obrigam médicos e outros profissionais de saúde no exercício da profissão — inclusive na rede privada — a notificar doenças de notificação compulsória, preservando o sigilo perante terceiros sem obstar a comunicação à autoridade sanitária, em consonância com a Lei Estadual 10.083/1998.",
+    "legal_ref": "Lei 6.259/1975, arts. 8º e 10; Lei Estadual SP 10.083/1998, arts. 61 e 62.",
+    "active": true
+  },
+  {
+    "id": "SIM3-46",
+    "discipline": "CE",
+    "topic_id": "CE-18",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Em atendimento eletivo (não emergencial), a enfermeira recebe uma prescrição medicamentosa sem assinatura nem número de registro do profissional prescritor e com dose claramente acima do limite seguro. Conforme o Código de Ética dos Profissionais de Enfermagem (Resolução COFEN nº 564/2017), cabe à enfermeira",
+    "options": [
+      "recusar-se a executar a prescrição, esclarecer a inconsistência com o prescritor ou outro profissional e registrar o ocorrido no prontuário.",
+      "administrar metade da dose por iniciativa própria para não atrasar o horário da medicação.",
+      "cumprir integralmente a prescrição escrita e solicitar a assinatura do prescritor apenas ao final do plantão.",
+      "delegar a administração ao técnico de enfermagem para isentar-se de responsabilidade ética.",
+      "arquivar a prescrição sem comunicá-la ao prescritor e sem anotar o motivo da não administração."
+    ],
+    "correct_index": 0,
+    "explanation": "Pelo art. 46 (caput e § 1º) da Resolução COFEN 564/2017, é dever recusar-se a executar prescrição sem assinatura e registro do prescritor (fora de urgência/emergência) ou com erro/ilegibilidade, esclarecendo a situação e documentando no prontuário.",
+    "legal_ref": "Resolução COFEN 564/2017, art. 46, caput e § 1º.",
+    "active": true
+  },
+  {
+    "id": "SIM3-47",
+    "discipline": "CE",
+    "topic_id": "CE-19",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Durante visita técnica em um pronto-atendimento, constatou-se que ampolas de cloreto de potássio concentrado (KCl 19,1%) estavam armazenadas lado a lado com ampolas de água destilada e soro fisiológico na bancada comum. Alinhada à RDC Anvisa nº 36/2013 e ao Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos, qual barreira sistêmica reduz o risco de evento adverso grave?",
+    "options": [
+      "Retirar os rótulos originais das ampolas de KCl para evitar confusão visual na bancada.",
+      "Manter todas as ampolas misturadas na mesma gaveta, reforçando apenas advertência verbal à equipe.",
+      "Substituir a conferência da prescrição pela memorização das diluições mais frequentes do setor.",
+      "Permitir o preparo antecipado de seringas sem identificação nominal para agilizar o plantão.",
+      "Retirar eletrólitos concentrados do estoque livre das áreas assistenciais (ou segregá-los com identificação diferenciada de alerta) e adotar dupla checagem independente."
+    ],
+    "correct_index": 4,
+    "explanation": "Cloreto de potássio concentrado é medicamento potencialmente perigoso (alta vigilância). Barreiras físicas — como remoção do estoque livre, segregação com alerta visual e dupla checagem independente — previnem administração acidental letal.",
+    "legal_ref": "RDC Anvisa 36/2013; MS e Anvisa, Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos.",
+    "active": true
+  },
+  {
+    "id": "SIM3-48",
+    "discipline": "CE",
+    "topic_id": "CE-12",
+    "difficulty": 1,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Um paciente idoso acamado com alto risco na Escala de Braden apresenta hiperemia não branqueável sobre a região sacral. De acordo com a Nota Técnica GVIMS/GGTES Anvisa nº 05/2023 sobre prevenção de lesão por pressão, qual medida de enfermagem é adequada?",
+    "options": [
+      "Massagear vigorosamente a região sacral hiperemiada a cada duas horas para estimular a circulação.",
+      "Programar reposicionamento periódico com decúbito lateral inclinado a 30°, manter calcâneos flutuantes e evitar massagem sobre a área hiperemiada.",
+      "Manter o paciente continuamente em decúbito lateral estrito a 90° apoiado diretamente sobre o trocânter.",
+      "Elevar permanentemente a cabeceira do leito a 75° mesmo sem indicação respiratória.",
+      "Utilizar almofadas em formato de anel (rosca) sob o sacro para concentrar o apoio periférico."
+    ],
+    "correct_index": 1,
+    "explanation": "Na prevenção de lesão por pressão, recomenda-se reposicionamento programado (como lateralização a 30°, evitando apoio direto a 90° no trocânter), calcâneos elevados/flutuantes e contraindicação de massagem em áreas hiperemiadas e de almofadas tipo anel.",
+    "legal_ref": "Anvisa, Nota Técnica GVIMS/GGTES 05/2023, prevenção de lesão por pressão.",
+    "active": true
+  },
+  {
+    "id": "SIM3-49",
+    "discipline": "CE",
+    "topic_id": "CE-21",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Homem de 64 anos, com carga tabágica de 40 maços-ano, procura a UBS por dispneia progressiva aos esforços e tosse produtiva crônica há dois anos. Considerando o PCDT de Doença Pulmonar Obstrutiva Crônica (DPOC) do Ministério da Saúde, qual exame confirma a obstrução persistente ao fluxo aéreo e qual medida não farmacológica tem maior impacto na redução da progressão da doença?",
+    "options": [
+      "Radiografia simples de tórax em inspiração; restrição hídrica rigorosa.",
+      "Hemograma completo com eosinófilos; repouso absoluto em domicílio.",
+      "Espirometria pós-broncodilatador; cessação do tabagismo.",
+      "Oximetria de pulso isolada em repouso; uso exclusivo de inalação com soro fisiológico.",
+      "Eletrocardiograma de esforço; substituição do cigarro comum por cigarro eletrônico."
+    ],
+    "correct_index": 2,
+    "explanation": "A espirometria pós-broncodilatador confirma a limitação persistente ao fluxo aéreo (VEF1/CVF < 0,70) na DPOC, e a cessação do tabagismo é a intervenção mais efetiva para desacelerar o declínio da função pulmonar.",
+    "legal_ref": "MS, Protocolo Clínico e Diretrizes Terapêuticas (PCDT) da Doença Pulmonar Obstrutiva Crônica.",
+    "active": true
+  },
+  {
+    "id": "SIM3-50",
+    "discipline": "CE",
+    "topic_id": "CE-25",
+    "difficulty": 2,
+    "source": "simulado_fechado_3",
+    "context_text": "",
+    "stem": "Na Atenção Primária, a enfermeira propõe organizar um grupo operativo (referencial de Enrique Pichon-Rivière) com usuários que convivem com hipertensão e diabetes para fortalecer a autonomia no cuidado cotidiano. A principal característica dessa modalidade grupal é",
+    "options": [
+      "a transmissão vertical de normas técnicas em aula expositiva sem espaço para questionamentos.",
+      "a substituição definitiva das consultas individuais de enfermagem por palestras padronizadas.",
+      "a condução centrada exclusivamente no diagnóstico médico sem interação entre os participantes.",
+      "a organização dos participantes em torno de uma tarefa explícita e implícita, mediada pela coordenação para elaborar obstáculos e construir aprendizagem ativa.",
+      "a exigência de homogeneidade absoluta de escolaridade e renda para ingresso nos encontros."
+    ],
+    "correct_index": 3,
+    "explanation": "No referencial de Pichon-Rivière, o grupo operativo estrutura-se em torno de uma tarefa (objetivo explícito e elaboração implícita de ansiedades/obstáculos), promovendo comunicação horizontal, protagonismo e aprendizagem significativa.",
+    "legal_ref": "Pichon-Rivière, O processo grupal; Portaria GM/MS 2.761/2013 (PNEPS-SUS).",
+    "active": true
+  }
+]

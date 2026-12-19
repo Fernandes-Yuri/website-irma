@@ -274,9 +274,9 @@
             <span class="stat-card__hint">revisão espaçada</span>
           </article>
           <article class="stat-card">
-            <span class="stat-card__label">Sequência</span>
+            <span class="stat-card__label">Dias estudados</span>
             <strong class="stat-card__value" id="stat-streak">0 dias</strong>
-            <span class="stat-card__hint" id="stat-attempts">0 simulados</span>
+            <span class="stat-card__hint" id="stat-attempts">0 na semana · 0 simulados</span>
           </article>
           <article class="stat-card">
             <span class="stat-card__label">Meta na prova</span>
@@ -352,6 +352,7 @@
             <div class="form-stack">
               <button class="btn btn--primary" data-book="1">Fazer Simulado Fechado #1</button>
               <button class="btn btn--outline" data-book="2">Fazer Simulado Fechado #2</button>
+              <button class="btn btn--outline" data-book="3">Fazer Simulado Fechado #3 (Reta Final)</button>
             </div>
             <p class="alert alert--error" id="book-error" hidden></p>
           </section>
@@ -509,7 +510,7 @@
           <h2 id="aud-now-title" style="margin:0 0 0.3rem;font-size:1.18rem;">Podcast de Revisão</h2>
           <p id="aud-now-desc" class="muted small" style="margin:0 0 0.85rem;">Áudios hospedados no servidor para manter o app leve — continue ouvindo mesmo navegando ou com a tela bloqueada.</p>
 
-          <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.75rem;">
+          <div style="display:flex;align-items:center;gap:0.45rem;flex-wrap:wrap;margin-bottom:0.75rem;">
             <button type="button" class="btn btn--outline btn--sm" id="aud-back">-15s</button>
             <button type="button" class="btn btn--primary" id="aud-play">
               <svg class="icon"><use href="#i-play"/></svg> Ouvir
@@ -519,6 +520,10 @@
             <span class="muted small" id="aud-time" style="margin-left:auto;">00:00 / --:--</span>
           </div>
           <input type="range" id="aud-seek" min="0" max="1000" value="0" style="width:100%;" aria-label="Posição do áudio">
+          <div style="display:flex;align-items:center;gap:0.45rem;flex-wrap:wrap;margin-top:0.65rem;">
+            <button type="button" class="chip is-active" id="aud-autoplay">Auto-play: ON</button>
+            <button type="button" class="btn btn--outline btn--sm" id="aud-offline">Salvar offline</button>
+          </div>
           <audio id="podcast-audio" preload="metadata"></audio>
 
           <details id="aud-refs-box" style="margin-top:0.85rem;" hidden>

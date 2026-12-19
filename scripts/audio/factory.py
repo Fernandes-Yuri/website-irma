@@ -187,7 +187,7 @@ def load_topic_and_evidence(topic_id: str, repo_root: str) -> tuple[dict, list[d
                 SELECT id, stem, explanation, legal_ref, options_json, correct_index
                 FROM questions
                 WHERE topic_id = {sql_lit(topic_id)} AND active = true
-                  AND source NOT IN ('simulado_fechado_1', 'simulado_fechado_2')
+                  AND source NOT LIKE 'simulado_fechado_%'
                 ORDER BY id LIMIT 8
             """)
             flashcards = pg_query_json(f"""

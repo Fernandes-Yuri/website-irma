@@ -1,0 +1,792 @@
+[
+  {
+    "id": "PS-03",
+    "discipline": "PS",
+    "order_index": 3,
+    "title": "Lei 8.080/1990 e Lei 8.142/1990",
+    "priority": 1,
+    "summary_md": "### Lei 8.080/1990: princípios, diretrizes e competências\nA Lei Orgânica da Saúde regula a promoção, proteção e recuperação da saúde e o funcionamento do SUS. A saúde é direito fundamental, dever do Estado sem excluir o das pessoas, da família, das empresas e da sociedade. Entre os determinantes e condicionantes (art. 3º) figuram alimentação, moradia, saneamento, meio ambiente, trabalho, renda, educação, atividade física, transporte e lazer.\n\nO **art. 7º** reúne os princípios e diretrizes do SUS: universalidade; integralidade (ações preventivas e curativas, individuais e coletivas); autonomia; igualdade sem preconceitos ou privilégios; direito à informação; uso da epidemiologia para prioridades e alocação de recursos; participação da comunidade; descentralização político-administrativa com direção única em cada esfera, ênfase nos municípios, regionalização e hierarquização; resolutividade e vedação à duplicidade de meios. A União formula políticas e coordena redes nacionais; os Estados promovem descentralização, apoiam municípios e executam supletivamente; os Municípios gerem e executam os serviços públicos locais.\n\n### Saúde privada complementar e financiamento\nQuando a rede pública for insuficiente, o SUS recorre de modo **complementar** à iniciativa privada por contrato ou convênio, com **preferência a filantrópicas e sem fins lucrativos** (arts. 24 e 25). Dirigentes de serviços contratados não podem exercer chefia ou função de confiança no SUS. Recursos são depositados em conta especial, fiscalizados pelos Conselhos, com repasse regular e automático **fundo a fundo**.\n\n### Lei 8.142/1990: participação social e repasses\nEm cada esfera atuam duas instâncias colegiadas: a **Conferência de Saúde**, a cada 4 anos, para avaliar a situação de saúde e propor diretrizes; e o **Conselho de Saúde**, **permanente e deliberativo**, que formula estratégias e controla a execução da política — inclusive finanças — com homologação do Executivo. A paridade fixa 50% usuários, 25% trabalhadores e 25% gestores/prestadores. Para repasses fundo a fundo (art. 4º), exigem-se Fundo, Conselho, Plano, Relatórios de Gestão, contrapartida e comissão de PCCS.",
+    "key_points": [
+      "Art. 7º da Lei 8.080/1990: traz igualdade da assistência (a equidade é princípio doutrinário complementar), universalidade, integralidade e uso da epidemiologia para prioridades.",
+      "Competências: União formula e coordena; Estado apoia e executa supletivamente; Município gere e executa serviços públicos de saúde.",
+      "Participação privada no SUS é complementar (contrato ou convênio), com preferência para entidades filantrópicas e sem fins lucrativos.",
+      "Conferência de Saúde reúne-se a cada 4 anos para avaliar a situação de saúde e propor diretrizes (caráter propositivo).",
+      "Conselho de Saúde tem caráter permanente e deliberativo, controla inclusive aspectos econômicos/financeiros e tem decisões homologadas pelo chefe do Executivo.",
+      "Composição paritária (Lei 8.142/1990 e Res. CNS 453/2012): 50% usuários, 25% trabalhadores da saúde e 25% gestores/prestadores.",
+      "Requisitos do art. 4º da Lei 8.142/1990 para repasse fundo a fundo: Fundo, Conselho, Plano, Relatórios de Gestão, contrapartida e comissão de PCCS."
+    ],
+    "legal_refs": [
+      "Lei nº 8.080/1990 (Lei Orgânica da Saúde), arts. 2º, 3º, 7º, 9º, 15 a 18, 24 a 26 e 31 a 35.",
+      "Lei nº 8.142/1990, arts. 1º a 4º (participação da comunidade e transferências intergovernamentais).",
+      "Constituição Federal de 1988, arts. 198 e 199 (organização do SUS e iniciativa privada).",
+      "Resolução CNS nº 453/2012 (diretrizes para instituição, reformulação e funcionamento dos Conselhos de Saúde)."
+    ],
+    "vunesp_traps": [
+      "Atribuir caráter deliberativo ou permanente à Conferência de Saúde (ela é quadrienal e propositiva; permanente e deliberativo é o Conselho).",
+      "Trocar a paridade dos Conselhos para um terço de cada segmento em vez de 50% usuários, 25% trabalhadores e 25% gestores/prestadores.",
+      "Afirmar que a iniciativa privada tem participação substitutiva ou que empresas com fins lucrativos têm preferência no SUS.",
+      "Dizer que o Conselho de Saúde prescinde da homologação do chefe do Poder Executivo ou que o Estado executa prioritariamente a atenção local (quem executa prioritariamente é o Município)."
+    ],
+    "quick_tables": [
+      {
+        "title": "Instâncias colegiadas do SUS (Lei 8.142/1990)",
+        "headers": [
+          "Instância",
+          "Periodicidade / Caráter",
+          "Função principal",
+          "Composição"
+        ],
+        "rows": [
+          [
+            "Conferência de Saúde",
+            "A cada 4 anos (ordinária)",
+            "Avaliar a situação de saúde e propor diretrizes da política",
+            "Representação dos vários segmentos sociais (paritária)"
+          ],
+          [
+            "Conselho de Saúde",
+            "Permanente e deliberativo",
+            "Formular estratégias e controlar execução (inclusive finanças)",
+            "50% usuários, 25% trabalhadores, 25% gestores/prestadores"
+          ]
+        ]
+      },
+      {
+        "title": "Divisão de competências no SUS (Lei 8.080/1990)",
+        "headers": [
+          "Esfera",
+          "Direção única",
+          "Papel central"
+        ],
+        "rows": [
+          [
+            "União",
+            "Ministério da Saúde",
+            "Formular políticas nacionais, normatizar e coordenar sistemas e redes"
+          ],
+          [
+            "Estados / DF",
+            "Secretaria Estadual de Saúde",
+            "Promover descentralização, apoiar municípios e executar supletivamente"
+          ],
+          [
+            "Municípios",
+            "Secretaria Municipal de Saúde",
+            "Planejar, gerir e executar serviços públicos de saúde locais"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-04",
+    "discipline": "PS",
+    "order_index": 4,
+    "title": "Decreto 7.508/2011 e regulação assistencial",
+    "priority": 1,
+    "summary_md": "### Região de Saúde e Portas de Entrada\nO Decreto 7.508/2011 regulamenta a Lei 8.080/1990 quanto à organização do SUS, planejamento, assistência e articulação interfederativa. A **Região de Saúde** é o espaço geográfico contínuo formado por municípios limítrofes com identidades culturais, econômicas e sociais e redes compartilhadas de comunicação e transporte, instituída pelo Estado com os municípios. Para instituí-la (art. 5º), exigem-se cinco ações e serviços mínimos: **atenção primária**, **urgência e emergência**, **atenção psicossocial**, **atenção ambulatorial especializada e hospitalar** e **vigilância em saúde**.\n\nO acesso universal, igualitário e ordenado inicia-se pelas **Portas de Entrada do SUS** (art. 9º): **atenção primária**, **urgência e emergência**, **atenção psicossocial** e **serviços especiais de acesso aberto**. A atenção especializada e a hospitalar são referenciadas por essas portas, sendo o acesso **ordenado pela atenção primária**, conforme risco individual/coletivo e critério cronológico.\n\n### Planejamento, Mapa da Saúde, RENASES e RENAME\nO planejamento é **ascendente e integrado** (local ao federal), obrigatório para entes públicos e **indutor para a iniciativa privada**. O **Mapa da Saúde** descreve recursos humanos, ações e serviços ofertados pelo SUS e pela **iniciativa privada**, orientando metas. A **RENASES** (ações e serviços do SUS) e a **RENAME** (medicamentos essenciais, com o Formulário Terapêutico Nacional) são atualizadas pelo MS **a cada 2 anos**, admitindo relações complementares.\n\n### Comissões Intergestores e COAP\nAs **Comissões Intergestores** pactuam consensualmente a gestão entre gestores (sem usuários): **CIT** (União/MS), **CIB** (Estado/SES) e **CIR** (Regional/SES). O **COAP** (Contrato Organizativo da Ação Pública da Saúde) formaliza a colaboração entre entes na Região de Saúde, com responsabilidades, metas, recursos e controle pelo Sistema Nacional de Auditoria.",
+    "key_points": [
+      "Região de Saúde (art. 5º): exige 5 mínimos — atenção primária, urgência/emergência, atenção psicossocial, ambulatorial especializada/hospitalar e vigilância em saúde.",
+      "Portas de Entrada (art. 9º): são 4 — atenção primária, urgência/emergência, atenção psicossocial e serviços especiais de acesso aberto.",
+      "Atenção ambulatorial especializada/hospitalar e vigilância em saúde são requisitos da Região de Saúde, mas NÃO são Portas de Entrada.",
+      "O acesso é ordenado pela Atenção Primária, fundado na avaliação de risco individual/coletivo e no critério cronológico.",
+      "Mapa da Saúde inclui recursos e serviços do SUS E da iniciativa privada; o planejamento é ascendente, obrigatório para o setor público e indutor para o privado.",
+      "RENASES (ações e serviços) e RENAME (medicamentos essenciais) são atualizadas pelo Ministério da Saúde a cada 2 anos.",
+      "Comissões Intergestores (CIT, CIB e CIR) são espaços de pactuação consensual entre gestores; não substituem os Conselhos de Saúde."
+    ],
+    "legal_refs": [
+      "Decreto nº 7.508/2011, arts. 2º, 4º a 13 (Região de Saúde e Portas de Entrada).",
+      "Decreto nº 7.508/2011, arts. 15 a 29 (Planejamento, Mapa da Saúde, RENASES, RENAME e Assistência Farmacêutica).",
+      "Decreto nº 7.508/2011, arts. 30 a 41 (Comissões Intergestores CIT/CIB/CIR e COAP)."
+    ],
+    "vunesp_traps": [
+      "Incluir atenção ambulatorial especializada, atenção hospitalar ou vigilância em saúde como Portas de Entrada do SUS (art. 9º).",
+      "Afirmar que o Mapa da Saúde mapeia apenas serviços públicos, omitindo a iniciativa privada.",
+      "Dizer que o planejamento em saúde é descendente (da União para o município) ou obrigatório para a iniciativa privada (para ela é apenas indutor).",
+      "Inserir representantes de usuários nas Comissões Intergestores (CIT, CIB ou CIR) ou confundir prazo de atualização da RENAME/RENASES (2 anos, não anual)."
+    ],
+    "quick_tables": [
+      {
+        "title": "Região de Saúde (art. 5º) vs Portas de Entrada (art. 9º)",
+        "headers": [
+          "Serviço / Ação",
+          "Requisito da Região de Saúde",
+          "Porta de Entrada do SUS"
+        ],
+        "rows": [
+          [
+            "Atenção primária",
+            "Sim",
+            "Sim"
+          ],
+          [
+            "Urgência e emergência",
+            "Sim",
+            "Sim"
+          ],
+          [
+            "Atenção psicossocial",
+            "Sim",
+            "Sim"
+          ],
+          [
+            "Ambulatorial especializada e hospitalar",
+            "Sim",
+            "Não (é referenciada)"
+          ],
+          [
+            "Vigilância em saúde",
+            "Sim",
+            "Não"
+          ],
+          [
+            "Serviços especiais de acesso aberto",
+            "Não consta no art. 5º",
+            "Sim"
+          ]
+        ]
+      },
+      {
+        "title": "Comissões Intergestores (art. 30)",
+        "headers": [
+          "Sigla",
+          "Âmbito",
+          "Vinculação administrativa",
+          "Entes pactuantes"
+        ],
+        "rows": [
+          [
+            "CIT",
+            "Nacional",
+            "Ministério da Saúde",
+            "União, Estados (CONASS) e Municípios (CONASEMS)"
+          ],
+          [
+            "CIB",
+            "Estadual",
+            "Secretaria Estadual de Saúde",
+            "Estado e Municípios (COSEMS)"
+          ],
+          [
+            "CIR",
+            "Regional",
+            "Secretaria Estadual de Saúde",
+            "Estado e Municípios da Região de Saúde"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-05",
+    "discipline": "PS",
+    "order_index": 5,
+    "title": "Atenção Primária à Saúde, PNAB e Estratégia Saúde da Família",
+    "priority": 1,
+    "summary_md": "### Princípios, diretrizes e atributos da APS na PNAB\nA Política Nacional de Atenção Básica (Portaria GM/MS 2.436/2017; Anexo XXII da PRC 2/2017) considera **Atenção Básica (AB)** e **Atenção Primária à Saúde (APS)** termos equivalentes. Reúne ações individuais, familiares e coletivas de promoção, prevenção, proteção, diagnóstico, tratamento, reabilitação, redução de danos, cuidados paliativos e vigilância em território definido, com responsabilidade sanitária. A **Estratégia Saúde da Família (ESF)** é a estratégia prioritária de expansão e consolidação.\n\nA PNAB fixa **3 princípios** (universalidade, equidade e integralidade) e **9 diretrizes**: regionalização e hierarquização, territorialização, população adscrita, cuidado centrado na pessoa, resolutividade, longitudinalidade, coordenação do cuidado, ordenação da rede e participação social. Os atributos de Starfield somam **4 essenciais** (primeiro contato, longitudinalidade, integralidade e coordenação) e **3 derivados** (orientação familiar, orientação comunitária e competência cultural).\n\n### Equipes, parâmetros, território e acolhimento\nA **Equipe de Saúde da Família (eSF)** tem composição mínima de médico, enfermeiro, auxiliar/técnico de enfermagem e Agente Comunitário de Saúde (ACS), em jornada padrão de 40h semanais, podendo integrar saúde bucal e ACE. A população adscrita recomendada é de **2.000 a 3.500 pessoas por equipe**, com teto de **750 pessoas por ACS** em áreas vulneráveis. A **Equipe de Atenção Primária (eAP)** (Portaria GM/MS 2.539/2019) exige minimamente médico e enfermeiro (20h ou 30h), sem obrigatoriedade de ACS. O **território** é espaço vivo e dinâmico; o **acolhimento** é escuta qualificada com avaliação de risco por toda a equipe, jamais triagem excludente.\n\n### Atribuições específicas do enfermeiro na AB\nRealizar consulta de enfermagem, procedimentos, solicitar exames complementares e prescrever medicações conforme protocolos; realizar ou supervisionar acolhimento com classificação de risco; estratificar risco e planejar cuidados; e **planejar, gerenciar, avaliar e supervisionar** técnicos/auxiliares de enfermagem e ACS.",
+    "key_points": [
+      "PNAB 2017 (Anexo XXII da PRC 2/2017): AB e APS são termos equivalentes; a ESF é a estratégia prioritária de expansão e consolidação.",
+      "Princípios da AB (3): universalidade, equidade e integralidade. Diretrizes (9): regionalização/hierarquização, territorialização, população adscrita, cuidado centrado na pessoa, resolutividade, longitudinalidade, coordenação, ordenação da rede e participação social.",
+      "Atributos de Starfield: 4 essenciais (primeiro contato, longitudinalidade, integralidade, coordenação) e 3 derivados (orientação familiar, orientação comunitária, competência cultural).",
+      "Composição mínima da eSF: médico, enfermeiro, auxiliar/técnico de enfermagem e ACS (40h semanais); eAP: minimamente médico e enfermeiro (20h ou 30h).",
+      "População adscrita recomendada: 2.000 a 3.500 pessoas por equipe; teto de 750 pessoas por ACS em áreas vulneráveis.",
+      "Enfermeiro na AB: consulta de enfermagem, solicitação de exames e prescrição conforme protocolos, classificação de risco e supervisão de técnicos/auxiliares e ACS.",
+      "Acolhimento não é senha nem triagem excludente: é postura ética e prática de escuta qualificada de toda a equipe na demanda espontânea e programada."
+    ],
+    "legal_refs": [
+      "Portaria GM/MS nº 2.436/2017 (Política Nacional de Atenção Básica — PNAB), consolidada no Anexo XXII da Portaria de Consolidação GM/MS nº 2/2017.",
+      "Portaria GM/MS nº 2.539/2019 (institui a Equipe de Atenção Primária — eAP e altera a PRC nº 2/2017).",
+      "Lei nº 7.498/1986, arts. 11 e 15 (consulta de enfermagem, prescrição em programas/rotinas e supervisão da equipe).",
+      "Starfield, B. Atenção Primária: equilíbrio entre necessidades de saúde, serviços e tecnologia (UNESCO / Ministério da Saúde, 2002)."
+    ],
+    "vunesp_traps": [
+      "Misturar os 3 princípios da PNAB (universalidade, equidade, integralidade) com as 9 diretrizes (como longitudinalidade e territorialização).",
+      "Classificar orientação familiar, orientação comunitária ou competência cultural como atributos essenciais da APS (são derivados).",
+      "Errar a faixa populacional recomendada por eSF (2.000 a 3.500 pessoas) ou omitir o ACS da composição mínima da eSF.",
+      "Afirmar que o enfermeiro na AB não pode solicitar exames nem prescrever medicamentos (pode, conforme protocolos e rotinas aprovadas) ou que o acolhimento é função exclusiva da recepção."
+    ],
+    "quick_tables": [
+      {
+        "title": "Atributos da Atenção Primária à Saúde (Starfield / MS)",
+        "headers": [
+          "Categoria",
+          "Atributos",
+          "Significado prático na UBS"
+        ],
+        "rows": [
+          [
+            "Essenciais (4)",
+            "Primeiro contato, longitudinalidade, integralidade e coordenação",
+            "Porta aberta, vínculo contínuo, cuidado amplo e articulação na RAS"
+          ],
+          [
+            "Derivados (3)",
+            "Orientação familiar, orientação comunitária e competência cultural",
+            "Contexto da família, diagnóstico do território e respeito à cultura"
+          ]
+        ]
+      },
+      {
+        "title": "Parâmetros-chave da PNAB",
+        "headers": [
+          "Item",
+          "Referência normativa"
+        ],
+        "rows": [
+          [
+            "População adscrita por eSF",
+            "2.000 a 3.500 pessoas"
+          ],
+          [
+            "Cobertura máxima por ACS (áreas de risco)",
+            "Até 750 pessoas por ACS (meta de 100% da área)"
+          ],
+          [
+            "Composição mínima da eSF",
+            "Médico, enfermeiro, auxiliar/técnico de enfermagem e ACS"
+          ],
+          [
+            "Composição mínima da eAP",
+            "Médico e enfermeiro (20h ou 30h semanais)"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-06",
+    "discipline": "PS",
+    "order_index": 6,
+    "title": "Redes de Atenção à Saúde (Portaria GM/MS 3/2017)",
+    "priority": 1,
+    "summary_md": "### Conceito de RAS e arquitetura poliárquica\nA Portaria de Consolidação GM/MS 3/2017 (Anexo I, originária da Portaria 4.279/2010) define as **Redes de Atenção à Saúde (RAS)** como arranjos organizativos de ações e serviços de diferentes densidades tecnológicas, integrados por sistemas de apoio técnico, logístico e de gestão para garantir a **integralidade do cuidado**. A RAS rompe com o modelo fragmentado, reativo e piramidal — voltado apenas a eventos agudos — adotando uma organização **poliárquica**, e **não hierárquica verticalizada**. Nela, os pontos de atenção estabelecem relações horizontais de igual importância, diferenciando-se apenas pela densidade tecnológica. A **Atenção Primária à Saúde (APS)** funciona como **centro de comunicação**, ordenando os fluxos e coordenando o cuidado.\n\n### Elementos constitutivos da RAS\nToda RAS possui **três elementos constitutivos**:\n1. **População** (em região de saúde definida), exigindo cadastramento, estratificação por riscos e responsabilização sanitária.\n2. **Estrutura operacional**, com cinco componentes: **APS como centro de comunicação**; **pontos de atenção secundários e terciários**; **sistemas de apoio** (apoio diagnóstico e terapêutico, assistência farmacêutica e sistemas de informação); **sistemas logísticos** (cartão de identificação do usuário, prontuário eletrônico, acesso regulado e transporte sanitário); e **sistema de governança**.\n3. **Modelos de atenção à saúde**, que organizam intervenções distintas para **condições agudas** e **condições crônicas**.\n\n### Redes temáticas prioritárias\nOs anexos da PRC 3/2017 consolidam redes temáticas: **RUE** (Urgências e Emergências — AB, SAMU 192, UPA 24h, Sala de Estabilização, hospitais e atenção domiciliar), **RAPS** (Atenção Psicossocial — UBS, CAPS, SRT e leitos em hospital geral), **Rede Cegonha**, reestruturada em 2024 como **Rede Alyne** (Portaria GM/MS 5.350/2024, focada no cuidado materno-infantil e redução da mortalidade materna e desigualdades raciais), **Doenças Crônicas** e **Pessoa com Deficiência**.",
+    "key_points": [
+      "RAS (Anexo I da PRC GM/MS 3/2017): arranjos de serviços de diferentes densidades tecnológicas integrados por sistemas de apoio técnico, logístico e de gestão.",
+      "A RAS é poliárquica (relações horizontais, sem subordinação), superando o modelo fragmentado e piramidal verticalizado.",
+      "A APS não é a base inferior da pirâmide: ela é o centro de comunicação, ordenadora dos fluxos e coordenadora do cuidado.",
+      "Três elementos constitutivos: 1) População; 2) Estrutura operacional (5 componentes); 3) Modelos de atenção à saúde (agudas e crônicas).",
+      "Sistemas de apoio (SADT, assistência farmacêutica, informação) diferem dos sistemas logísticos (prontuário eletrônico, regulação, transporte, cartão SUS).",
+      "Redes temáticas da PRC 3/2017: RUE, RAPS, Doenças Crônicas, Pessoa com Deficiência e Rede Cegonha (reestruturada em 2024 como Rede Alyne)."
+    ],
+    "legal_refs": [
+      "Portaria de Consolidação GM/MS nº 3/2017, Anexo I (Diretrizes para organização das Redes de Atenção à Saúde — antiga Portaria 4.279/2010).",
+      "Portaria de Consolidação GM/MS nº 3/2017, Anexos II a VI (Redes temáticas: Cegonha, RUE, Doenças Crônicas, RAPS e Pessoa com Deficiência).",
+      "Portaria GM/MS nº 5.350/2024 (institui a Rede Alyne em atualização ao Anexo II da PRC nº 3/2017).",
+      "Mendes, E. V. As Redes de Atenção à Saúde (OPAS/MS, 2011)."
+    ],
+    "vunesp_traps": [
+      "Descrever a RAS como estrutura piramidal rígida na qual o hospital comanda a APS ou há subordinação hierárquica verticalizada.",
+      "Confundir sistemas de apoio (exames laboratoriais, assistência farmacêutica) com sistemas logísticos (prontuário eletrônico, regulação de acesso, transporte em saúde).",
+      "Citar a APS apenas como porta de entrada sem reconhecer sua função de centro de comunicação e coordenação do cuidado.",
+      "Apontar hospitais psiquiátricos especializados como eixo central da RAPS (a RAPS privilegia base comunitária e territorial, como CAPS e UBS)."
+    ],
+    "quick_tables": [
+      {
+        "title": "Os 5 componentes da estrutura operacional da RAS",
+        "headers": [
+          "Componente",
+          "Exemplos práticos no SUS"
+        ],
+        "rows": [
+          [
+            "Centro de comunicação",
+            "Atenção Primária à Saúde (UBS / eSF)"
+          ],
+          [
+            "Pontos de atenção secundários e terciários",
+            "Ambulatórios especializados, UPA, hospitais gerais e especializados"
+          ],
+          [
+            "Sistemas de apoio",
+            "Apoio diagnóstico/terapêutico (SADT), assistência farmacêutica, informação em saúde"
+          ],
+          [
+            "Sistemas logísticos",
+            "Cartão SUS, prontuário eletrônico, regulação de acesso, transporte sanitário"
+          ],
+          [
+            "Sistema de governança",
+            "CIT, CIB, CIR, planos de saúde e contratos de gestão/COAP"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "PS-08",
+    "discipline": "PS",
+    "order_index": 8,
+    "title": "Epidemiologia e indicadores em saúde",
+    "priority": 1,
+    "summary_md": "### Incidência, prevalência, mortalidade e letalidade\nA **incidência** mede **casos novos** em dado período divididos pela população exposta ao risco, expressando a velocidade de adoecimento. A **prevalência** mede o total de **casos existentes (novos + antigos)** sobre a população total; em situação estável, **Prevalência ≈ Incidência × Duração média**. Terapias que prolongam a sobrevida sem curar aumentam a prevalência sem elevar a incidência.\n\nA **mortalidade** divide óbitos pela **população exposta**, medindo o risco de morrer na comunidade. A **letalidade** divide óbitos pela doença pelo **total de casos dessa doença** (× 100%), expressando sua gravidade entre acometidos. A **mortalidade proporcional** usa o total de óbitos no denominador e mede peso relativo, não risco.\n\n### Indicadores materno-infantis e padrões de ocorrência\nA **Taxa de Mortalidade Infantil (TMI)** divide óbitos em menores de 1 ano por **1.000 nascidos vivos (NV)**, subdividida em **neonatal precoce** (0 a 6 dias, sensível ao pré-natal e parto), **neonatal tardia** (7 a 27 dias) e **pós-neonatal** (28 a 364 dias, ligada a fatores socioambientais). A **Razão de Mortalidade Materna (RMM)** divide óbitos maternos (gestação, parto ou até 42 dias pós-parto) por **100.000 NV**. Quanto à ocorrência: **endemia** é a frequência dentro do esperado em área definida; **epidemia** é o excesso significativo acima do esperado; **surto** é epidemia restrita a local ou grupo delimitado; e **pandemia** é a epidemia de alcance multicontinental.\n\n### Níveis de prevenção e validade de testes\nEm **Leavell & Clark**: a **prevenção primária** (pré-patogênico) inclui promoção da saúde e proteção específica (vacinas); a **secundária** engloba diagnóstico precoce/rastreamento, tratamento imediato e limitação da incapacidade; a **terciária** envolve reabilitação. A **prevenção quaternária** (Jamoulle) protege o usuário contra hipermedicalização e intervenções iatrogênicas. Nos testes diagnósticos, **sensibilidade** detecta verdadeiros positivos entre doentes (poucos falsos-negativos → triagem), e **especificidade** detecta verdadeiros negativos entre sadios (poucos falsos-positivos → confirmação).",
+    "key_points": [
+      "Incidência = casos novos / população exposta (mede risco); Prevalência = casos novos + antigos / população total (P ≈ I × Duração).",
+      "Mortalidade usa população exposta no denominador; Letalidade usa total de casos da doença (mede gravidade/virulência).",
+      "Mortalidade Infantil (por 1.000 NV): neonatal precoce (0-6 dias), neonatal tardia (7-27 dias) e pós-neonatal (28-364 dias).",
+      "Razão de Mortalidade Materna: óbitos maternos (até 42 dias após o término da gestação) por 100.000 nascidos vivos.",
+      "Endemia = casos dentro do esperado (independente de ser número alto ou baixo); Epidemia = acima do esperado; Surto = epidemia localizada; Pandemia = alcance multicontinental.",
+      "Prevenção: Primária (vacina/promoção), Secundária (rastreamento/tratamento precoce), Terciária (reabilitação) e Quaternária (evitar iatrogenia e excesso de intervenções).",
+      "Sensibilidade (VP entre doentes) evita falsos-negativos e serve para triagem; Especificidade (VN entre sadios) evita falsos-positivos e serve para confirmação."
+    ],
+    "legal_refs": [
+      "Ministério da Saúde / SVS. Guia de Vigilância em Saúde (6ª edição revisada, 2024).",
+      "RIPSA — Rede Interagencial de Informação para a Saúde. Indicadores Básicos para a Saúde no Brasil: conceitos e aplicações (OPAS/MS).",
+      "Leavell, H. R.; Clark, E. G. Medicina Preventiva (McGraw-Hill, 1976) e Jamoulle, M. (Prevenção Quaternária na APS)."
+    ],
+    "vunesp_traps": [
+      "Trocar o denominador da Mortalidade Infantil ou da Razão de Mortalidade Materna para população total ou mulheres em idade fértil (o denominador de ambas é nascidos vivos).",
+      "Confundir coeficiente de mortalidade com taxa de letalidade ou interpretar mortalidade proporcional como medida de risco.",
+      "Achar que vacinação é prevenção secundária ou que rastreamento (Papanicolau/mamografia) é prevenção primária (vacina = primária; rastreamento = secundária).",
+      "Dizer que teste de alta especificidade é o melhor para triagem inicial ou que sensibilidade e especificidade variam diretamente com a prevalência."
+    ],
+    "quick_tables": [
+      {
+        "title": "Indicadores epidemiológicos essenciais",
+        "headers": [
+          "Indicador",
+          "Numerador",
+          "Denominador",
+          "Base / O que mede"
+        ],
+        "rows": [
+          [
+            "Incidência",
+            "Casos novos no período",
+            "População exposta ao risco",
+            "10^n — risco de adoecer"
+          ],
+          [
+            "Prevalência",
+            "Casos novos + antigos",
+            "População total",
+            "10^n — magnitude/carga atual"
+          ],
+          [
+            "Letalidade",
+            "Óbitos pela doença X",
+            "Total de casos da doença X",
+            "100% — gravidade da doença"
+          ],
+          [
+            "Mortalidade Infantil",
+            "Óbitos < 1 ano",
+            "Nascidos vivos (NV)",
+            "1.000 NV (0-6d, 7-27d, 28-364d)"
+          ],
+          [
+            "Razão Mort. Materna",
+            "Óbitos maternos (até 42d pós-parto)",
+            "Nascidos vivos (NV)",
+            "100.000 NV"
+          ]
+        ]
+      },
+      {
+        "title": "Sensibilidade vs Especificidade",
+        "headers": [
+          "Propriedade",
+          "Foco",
+          "Erro minimizado",
+          "Uso prioritário"
+        ],
+        "rows": [
+          [
+            "Sensibilidade",
+            "Verdadeiros positivos entre doentes",
+            "Falso-negativo",
+            "Triagem / rastreamento"
+          ],
+          [
+            "Especificidade",
+            "Verdadeiros negativos entre sadios",
+            "Falso-positivo",
+            "Confirmação diagnóstica"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-01",
+    "discipline": "LP",
+    "order_index": 1,
+    "title": "Leitura e interpretação de textos literários e não literários",
+    "priority": 1,
+    "summary_md": "### Compreensão explícita e inferência no padrão VUNESP\nLer com precisão exige distinguir **informação explícita** (compreensão literal e paráfrase fiel) de **informação implícita** (interpretação por inferência). Toda inferência legítima apoia-se em marcas do texto: **pressupostos** possuem gatilhos linguísticos (*ainda*, *deixou de*, *finalmente*, *também*), enquanto **subentendidos** nascem da situação comunicativa. Conhecimento externo jamais substitui o que o texto realmente autoriza concluir.\n\n### Extrapolação, redução e contradição\nA VUNESP elabora distratores por três desvios típicos: **extrapolação** (ir além do texto, trazer fatos externos ou absolutizar ideias com *sempre*, *todos*, *nunca*, *unicamente*); **redução** (elevar um detalhe ou exemplo isolado à condição de ideia central); e **contradição** (afirmar o oposto do texto, inverter causa e consequência ou ignorar ressalvas marcadas por *embora*, *porém* ou *nem sempre*). Confronte cada opção diretamente com o trecho de origem.\n\n### Tese, argumentos, ironia e humor\nEm artigos de opinião e editoriais, separe a **tese** (ponto de vista central defendido pelo autor) dos **argumentos** (dados, exemplos, autoridade, relações de causa/efeito e concessões). Em crônicas e tirinhas, identifique a **ironia** — afirmar o oposto do que se pensa com pistas contextuais críticas — e o **humor**, frequentemente construído por quebra de expectativa, duplo sentido ou leitura literal de expressões figuradas.\n\n### Texto literário versus texto não literário\nO **texto não literário** (notícia, reportagem, manual, artigo, norma) privilegia a função **referencial**, linguagem **denotativa** (literal) e objetividade informativa ou persuasiva. O **texto literário** (conto, poema, crônica poética, romance) prioriza a função **poética/estética**, linguagem **conotativa** (figurada), subjetividade e plurissignificação, demandando atenção às escolhas expressivas.",
+    "key_points": [
+      "Compreensão localiza informações explícitas (paráfrase); interpretação deduz informações implícitas (pressupostos e subentendidos) com base em pistas textuais.",
+      "Pressuposto tem marca linguística explícita (ex.: 'deixou de fumar' pressupõe que fumava antes); subentendido decorre do contexto comunicativo.",
+      "Três armadilhas clássicas nos distratores VUNESP: extrapolação (ir além/generalizar), redução (parcialidade) e contradição (inversão ou desprezo a ressalvas).",
+      "Tese é a opinião/ponto de vista central do autor; argumentos são as provas, exemplos, dados e razões usados para defendê-la.",
+      "Ironia expressa o oposto do sentido literal com intenção crítica; humor costuma nascer de quebra de expectativa ou ambiguidade.",
+      "Texto literário privilegia linguagem conotativa, plurissignificação e função estética; texto não literário privilegia função referencial e linguagem denotativa."
+    ],
+    "legal_refs": [
+      "Fiorin, J. L.; Savioli, F. P. Para entender o texto: leitura e redação (Ática).",
+      "Koch, I. V.; Elias, V. M. Ler e compreender: os sentidos do texto (Contexto).",
+      "Platão & Fiorin. Lições de texto: leitura e redação (Ática)."
+    ],
+    "vunesp_traps": [
+      "Marcar alternativa verdadeira na vida real, mas não sustentada pelo texto-base (extrapolação).",
+      "Aceitar generalizações absolutas ('todos', 'sempre', 'exclusivamente') quando o texto apresenta tendência, exceção ou ressalva.",
+      "Ler literalmente uma passagem irônica ou atribuir ao autor a opinião de um interlocutor citado apenas para ser refutado.",
+      "Confundir um exemplo ilustrativo (argumento secundário) com a tese global do texto."
+    ],
+    "quick_tables": [
+      {
+        "title": "Texto literário vs Texto não literário",
+        "headers": [
+          "Critério",
+          "Texto literário",
+          "Texto não literário"
+        ],
+        "rows": [
+          [
+            "Linguagem predominante",
+            "Conotativa (figurada) e polissêmica",
+            "Denotativa (literal) e objetiva"
+          ],
+          [
+            "Função predominante",
+            "Poética / expressiva (estética)",
+            "Referencial / informativa ou conativa"
+          ],
+          [
+            "Exemplos comuns na VUNESP",
+            "Conto, poema, crônica poética, romance",
+            "Notícia, reportagem, editorial, artigo de opinião, lei"
+          ]
+        ]
+      },
+      {
+        "title": "Diagnóstico rápido dos distratores VUNESP",
+        "headers": [
+          "Erro do distrator",
+          "Como identificar"
+        ],
+        "rows": [
+          [
+            "Extrapolação",
+            "Traz conclusões externas ou palavras absolutas ('sempre', 'nunca', 'todos')"
+          ],
+          [
+            "Redução",
+            "Restringe o texto inteiro a um detalhe ou exemplo pontual"
+          ],
+          [
+            "Contradição",
+            "Nega o texto, inverte causa/efeito ou ignora ressalvas ('embora', 'porém')"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-04",
+    "discipline": "LP",
+    "order_index": 4,
+    "title": "Pontuação",
+    "priority": 1,
+    "summary_md": "### A regra de ouro da vírgula na VUNESP\nA pontuação segue a **estrutura sintática**, e não pausas aleatórias da fala. A regra de ouro da VUNESP proíbe separar por vírgula única termos diretamente ligados na ordem direta: **nunca separe o sujeito do verbo**, o **verbo de seus complementos** (objeto direto, indireto ou predicativo) nem o **nome de seu complemento ou adjunto restritivo**. Mesmo sujeitos longos não admitem vírgula antes do verbo (*\"Os enfermeiros da rede municipal aprovaram o protocolo\"*). Pausa nesse ponto só existe com termo intercalado entre **duas vírgulas**.\n\n### Usos obrigatórios da vírgula e efeitos de sentido\nIsolam-se por vírgula o **vocativo** (*\"Colegas, revisem a escala\"*), o **aposto explicativo** (*\"Jandira, município paulista, ampliou as UBS\"*) e o **adjunto adverbial deslocado** longo (*\"Durante a campanha de inverno, cresceu a procura\"*; se curto, é facultativo, mas intercalado exige par de vírgulas). A vírgula marca ainda elipse verbal (*\"Uns fazem triagem; outros, vacinação\"*) e separa **orações coordenadas** assindéticas ou iniciadas por conjunções adversativas (*mas, porém, contudo, todavia, entretanto*), conclusivas (*logo, portanto*) e explicativas (*pois, porque*). Conjunções deslocadas no interior da oração (*\"A equipe, porém, seguiu\"*) ficam entre duas vírgulas. Antes de **e**, usa-se vírgula com sujeitos diferentes ou valor adversativo.\n\nNas **orações subordinadas adjetivas**, as **explicativas** (com vírgulas) abrangem todo o conjunto (*\"Os pacientes, que aguardavam na sala, foram atendidos\"* = todos); as **restritivas** (sem vírgulas) delimitam parte dele (= só os da sala). Orações adverbiais antepostas ou intercaladas também pedem vírgula.\n\n### Dois-pontos, travessão e ponto e vírgula\nOs **dois-pontos** introduzem enumeração, explicação ou fala direta. O **travessão** marca diálogos ou substitui vírgulas/parênteses em apostos e intercalações (em par no meio da frase). O **ponto e vírgula** separa itens de listas, orações extensas que já contêm vírgulas ou orações com conjunção deslocada.",
+    "key_points": [
+      "Regra de ouro: nunca separar por vírgula única sujeito de verbo, verbo de complemento ou nome de adjunto restritivo.",
+      "Vocativo e aposto explicativo vêm sempre isolados por pontuação (vírgulas, travessões ou parênteses no caso do aposto).",
+      "Adjunto adverbial deslocado longo exige vírgula; se intercalado no meio da frase, exige par de vírgulas (nunca apenas uma).",
+      "Conjunções adversativas e conclusivas deslocadas (porém, contudo, portanto, pois posposto) ficam obrigatoriamente entre vírgulas.",
+      "Oração adjetiva explicativa (com vírgulas) generaliza para todo o conjunto; restritiva (sem vírgulas) limita a apenas parte dele.",
+      "Dois-pontos anunciam explicação, enumeração ou fala; ponto e vírgula separa orações extensas já com vírgulas ou itens de lista; travessão destaca intercalações ou diálogos."
+    ],
+    "legal_refs": [
+      "Bechara, E. Moderna Gramática Portuguesa (Nova Fronteira).",
+      "Cunha, C.; Cintra, L. Nova Gramática do Português Contemporâneo (Lexikon).",
+      "Rocha Lima, C. H. Gramática Normativa da Língua Portuguesa (José Olympio)."
+    ],
+    "vunesp_traps": [
+      "Colocar vírgula após sujeito longo imaginando que a pausa respiratória justifica o sinal.",
+      "Abrir intercalação com uma vírgula (antes de aposto ou adjunto adverbial no meio da frase) e esquecer a segunda vírgula de fechamento.",
+      "Afirmar que retirar ou colocar vírgulas em oração adjetiva mantém o mesmo sentido (muda de restritiva para explicativa ou vice-versa).",
+      "Inserir vírgula imediatamente após 'mas' ou 'e' sem que haja expressão intercalada (ex.: 'estudou, mas, não revisou' está errado)."
+    ],
+    "quick_tables": [
+      {
+        "title": "Vírgula: pode vs não pode",
+        "headers": [
+          "Situação sintática",
+          "Regra normativa",
+          "Exemplo"
+        ],
+        "rows": [
+          [
+            "Sujeito + Verbo",
+            "Proibida vírgula única",
+            "A equipe da unidade concluiu a visita."
+          ],
+          [
+            "Verbo + Objeto",
+            "Proibida vírgula única",
+            "O enfermeiro registrou os sinais vitais."
+          ],
+          [
+            "Aposto explicativo / intercalação",
+            "Obrigatório par de vírgulas",
+            "O SAMU, serviço móvel, chegou cedo."
+          ],
+          [
+            "Adjetiva explicativa vs restritiva",
+            "Com vírgula generaliza; sem vírgula restringe",
+            "As vacinas, que estavam no lote, venceram (todas)."
+          ],
+          [
+            "Conjunção adversativa deslocada",
+            "Obrigatório par de vírgulas",
+            "O estoque acabou; a sala, porém, reagendou."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-06",
+    "discipline": "LP",
+    "order_index": 6,
+    "title": "Concordância verbal e nominal",
+    "priority": 1,
+    "summary_md": "### Concordância verbal: impessoais e partícula SE\nO verbo concorda em número e pessoa com o **núcleo do sujeito**, mesmo posposto (*\"Faltaram insumos\"*). Na VUNESP, destacam-se os **verbos impessoais** (sem sujeito), sempre na **3ª pessoa do singular**: **haver** no sentido de existir, ocorrer ou tempo decorrido (*\"Havia vagas\"*, *\"Há dois meses\"*) e **fazer** indicando tempo decorrido ou clima (*\"Faz três anos\"*, *\"Fez tardes frias\"*). Em locução verbal, a impessoalidade estende-se ao auxiliar (*\"Deve haver protocolos\"*, *\"Vai fazer cinco dias\"*). Já **existir**, **ocorrer** e **acontecer** são pessoais e flexionam (*\"Devem existir protocolos\"*).\n\nCom o pronome **se**: em **verbo transitivo direto ou direto e indireto (VTD/VTDI)**, é **partícula apassivadora**, e o verbo concorda com o sujeito paciente (*\"Aplicaram-se vacinas\"*). Em **verbo transitivo indireto, intransitivo ou de ligação (VTI/VI/VL)**, é **índice de indeterminação do sujeito**, mantendo o verbo na **3ª pessoa do singular** (*\"Precisa-se de técnicos\"*, *\"Trata-se de casos graves\"*).\n\n### Sujeito composto e expressões partitivas\nCom **sujeito composto anteposto**, o verbo vai ao plural (*\"O médico e a enfermeira chegaram\"*); se **posposto**, admite plural ou concordância com o núcleo mais próximo (*\"Chegou / Chegaram o médico e a enfermeira\"*). Com **expressões partitivas** seguidas de plural (*a maioria dos, grande parte das*), aceitam-se singular ou plural (*\"A maioria dos usuários compareceu / compareceram\"*).\n\n### Concordância nominal: vocábulos críticos\n**Anexo, incluso, obrigado, mesmo, próprio e quite** variam em gênero e número (*\"Seguem anexas as guias\"*, *\"Elas mesmas disseram obrigadas\"*; mas **em anexo** é invariável). **Bastante** varia como pronome/adjetivo (*\"bastantes doses\"*, = muitas) e fica invariável como advérbio (*\"bastante cansadas\"*, = muito). **Meio** varia como numeral (*\"meia hora\"*) e fica invariável como advérbio (*\"meio tonta\"*). **Menos** e **alerta** são sempre invariáveis. **É proibido / é necessário** variam apenas com determinante (*\"É proibido entrada\"* vs *\"É proibida a entrada\"*).",
+    "key_points": [
+      "Haver (existir/tempo decorrido) e Fazer (tempo/clima) são impessoais: 3ª pessoa do singular, inclusive no auxiliar ('Deve haver soluções'; 'Faz dois anos').",
+      "Existir, ocorrer e acontecer são pessoais e concordam com o sujeito ('Devem existir soluções').",
+      "VTD/VTDI + SE = partícula apassivadora -> verbo concorda com o sujeito paciente ('Divulgaram-se os resultados').",
+      "VTI/VI/VL + SE = índice de indeterminação -> verbo obrigatoriamente na 3ª pessoa do singular ('Necessita-se de enfermeiros'; 'Trata-se de urgências').",
+      "Sujeito composto anteposto exige plural; posposto admite plural ou concordância atrativa com o núcleo mais próximo; expressões partitivas admitem singular ou plural.",
+      "Anexo, incluso, obrigado, mesmo, próprio e quite variam; 'em anexo', 'menos' e 'alerta' são invariáveis.",
+      "Bastante (= muitas) e Meio (= metade) variam; Bastante (= muito) e Meio (= um pouco) são advérbios invariáveis."
+    ],
+    "legal_refs": [
+      "Bechara, E. Moderna Gramática Portuguesa (Nova Fronteira).",
+      "Cunha, C.; Cintra, L. Nova Gramática do Português Contemporâneo (Lexikon).",
+      "Cegalla, D. P. Novíssima Gramática da Língua Portuguesa (Companhia Editora Nacional)."
+    ],
+    "vunesp_traps": [
+      "Flexionar o auxiliar de 'haver' impessoal no plural ('Devem haver mudanças' ou 'Podem haver erros' — o correto é 'Deve haver' e 'Pode haver').",
+      "Colocar 'trata-se' ou 'precisa-se' no plural diante de complemento plural preposicionado ('Tratam-se de doenças' está errado).",
+      "Deixar no singular verbo transitivo direto com partícula apassivadora e sujeito plural ('Aluga-se salas' ou 'Realiza-se exames' — erro clássico).",
+      "Flexionar 'meio' advérbio ('meia cansada'), 'menos' ('menas') ou 'bastante' advérbio ('bastantes preocupados')."
+    ],
+    "quick_tables": [
+      {
+        "title": "Partícula apassivadora vs Índice de indeterminação (SE)",
+        "headers": [
+          "Tipo de verbo",
+          "Função do SE",
+          "Concordância",
+          "Exemplo correto"
+        ],
+        "rows": [
+          [
+            "VTD / VTDI",
+            "Partícula apassivadora",
+            "Verbo concorda com sujeito paciente",
+            "Aplicam-se vacinas nesta sala."
+          ],
+          [
+            "VTI / VI / VL",
+            "Índice de indeterminação",
+            "Sempre 3ª pessoa do singular",
+            "Confia-se nos profissionais."
+          ]
+        ]
+      },
+      {
+        "title": "Palavras campeãs em concordância nominal",
+        "headers": [
+          "Vocábulo",
+          "Quando varia",
+          "Quando fica invariável"
+        ],
+        "rows": [
+          [
+            "Anexo / Mesmo / Obrigado",
+            "Sempre (como adjetivo/pronome)",
+            "Apenas na locução 'em anexo' (ou 'mesmo' = realmente)"
+          ],
+          [
+            "Bastante",
+            "Antes de substantivo (= muitos/muitas)",
+            "Modificando adjetivo/verbo/advérbio (= muito)"
+          ],
+          [
+            "Meio",
+            "Como numeral (= metade: meia dose)",
+            "Como advérbio (= um pouco: meio nervosa)"
+          ],
+          [
+            "Menos / Alerta",
+            "Nunca varia",
+            "Sempre invariável ('menos filas'; 'ficaram alerta')"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-07",
+    "discipline": "LP",
+    "order_index": 7,
+    "title": "Regência verbal e nominal",
+    "priority": 1,
+    "summary_md": "### Regência verbal: verbos clássicos na VUNESP\nA regência define a preposição exigida (ou dispensada) por verbos e nomes. Os verbos mais cobrados pela VUNESP são:\n\n- **Assistir**: *ver/presenciar* = **VTI com a** (*\"Assistiu à palestra\"*, sem aceitar *lhe*, usando *a ela*); *prestar assistência/cuidar* = **VTD** (*\"Assistiu o paciente\"*); *caber direito* = VTI com *a* (*\"Esse direito assiste ao usuário\"*); *morar* = *em*.\n- **Visar**: *objetivar/almejar* = **VTI com a** (*\"O plano visa à prevenção\"*); *mirar/rubricar* = **VTD** (*\"Visou o laudo\"*).\n- **Implicar**: *acarretar* = **VTD sem preposição em** (*\"O atraso implicou risco adicional\"*, jamais *\"implicou em\"*).\n- **Preferir**: **VTDI com a** (*\"Prefere consulta presencial a teleatendimento\"*), rejeitando *\"do que\"* e intensificadores (*\"mais\"*, *\"muito mais\"*).\n- **Chegar e ir**: exigem preposição **a** para destino (*\"Chegou ao hospital\"*, *\"Foi à UBS\"*), e não *em*.\n- **Obedecer e desobedecer**: sempre **VTI com a** (*\"Obedeceu às normas\"*).\n- **Esquecer e lembrar**: **sem pronome**, são VTD (*\"Esqueceu o exame\"*); **com pronome**, são VTI com *de* (*\"Esqueceu-se do exame\"*).\n- **Aspirar**: *inalar* = VTD; *almejar* = VTI com *a* (sem *lhe*). **Simpatizar** não é pronominal e rege *com*.\n\n### Regência nominal e pronomes relativos\nNa regência nominal, destaque para: **acessível a**, **compatível com**, **apto a/para**, **favorável a**, **residente/situado em**, **alheio a**, **equivalente a**, **sensível a** e **aversão a/por**. Quando o complemento é introduzido por **pronome relativo** (*que, qual, onde, cujo*), a preposição migra obrigatoriamente para **antes do relativo**: *\"O protocolo **a que** obedecemos\"*, *\"A unidade **aonde** fomos\"*, *\"A norma **com a qual** a prática é compatível\"*.",
+    "key_points": [
+      "Assistir (ver/presenciar) = VTI com 'a' ('assistiu ao curso'); Assistir (prestar cuidado) = VTD ('assistiu o idoso').",
+      "Visar (objetivar) = VTI com 'a' ('visa à melhoria'); Visar (rubricar/mirar) = VTD ('visou o prontuário').",
+      "Implicar (acarretar) = VTD sem preposição 'em' ('A falta implicou atrasos').",
+      "Preferir = VTDI com 'a', sem 'do que' nem intensificadores ('Prefiro prevenção a remediação').",
+      "Chegar e ir exigem preposição 'a' ('chegou ao hospital'), enquanto residir e situar-se exigem 'em' ('reside em Jandira').",
+      "Obedecer/desobedecer exigem 'a'; Esquecer/lembrar funcionam como VTD sem pronome ou VTI com 'de' quando pronominais ('esquecer o dado' / 'esquecer-se do dado').",
+      "A preposição exigida pelo verbo ou nome antecede obrigatoriamente o pronome relativo ('o plano a que aderimos', 'a norma com que é compatível')."
+    ],
+    "legal_refs": [
+      "Luft, C. P. Dicionário Prático de Regência Verbal e Dicionário Prático de Regência Nominal (Ática).",
+      "Bechara, E. Moderna Gramática Portuguesa (Nova Fronteira).",
+      "Cunha, C.; Cintra, L. Nova Gramática do Português Contemporâneo (Lexikon)."
+    ],
+    "vunesp_traps": [
+      "Usar 'chegar em' ('chegou no hospital') ou 'implicar em' ('implicou em gastos') em vez de 'chegar a' e 'implicar' (VTD).",
+      "Aceitar 'preferir mais X do que Y' ou 'esquecer de X' sem o pronome reflexivo ('esqueci do exame').",
+      "Suprimir a preposição antes do pronome relativo ('o regulamento que obedecemos' em vez de 'o regulamento a que obedecemos').",
+      "Empregar o pronome 'lhe' com 'assistir' no sentido de ver ou 'aspirar' no sentido de almejar (ambos exigem 'a ele/a ela', nunca 'lhe')."
+    ],
+    "quick_tables": [
+      {
+        "title": "Verbos mais cobrados em regência na VUNESP",
+        "headers": [
+          "Verbo",
+          "Sentido",
+          "Regência normativa",
+          "Exemplo correto"
+        ],
+        "rows": [
+          [
+            "Assistir",
+            "Ver / presenciar",
+            "VTI (a)",
+            "Assistiram à reunião."
+          ],
+          [
+            "Assistir",
+            "Socorrer / cuidar",
+            "VTD",
+            "Assistiram o paciente."
+          ],
+          [
+            "Visar",
+            "Objetivar / almejar",
+            "VTI (a)",
+            "O plano visa à equidade."
+          ],
+          [
+            "Implicar",
+            "Acarretar",
+            "VTD (sem 'em')",
+            "A medida implicou economia."
+          ],
+          [
+            "Preferir",
+            "Escolher entre dois",
+            "VTDI (X a Y)",
+            "Prefiro diálogo a conflito."
+          ],
+          [
+            "Esquecer / Lembrar",
+            "Sem / com pronome",
+            "VTD / VTI (de)",
+            "Esqueci o dado / Esqueci-me do dado."
+          ]
+        ]
+      },
+      {
+        "title": "Regência nominal essencial",
+        "headers": [
+          "Nome",
+          "Preposição exigida",
+          "Exemplo"
+        ],
+        "rows": [
+          [
+            "Acessível / Favorável / Fiel",
+            "a",
+            "Serviço acessível à comunidade"
+          ],
+          [
+            "Compatível / Coerente",
+            "com",
+            "Conduta compatível com o protocolo"
+          ],
+          [
+            "Apto / Capaz",
+            "a, para / de, para",
+            "Profissional apto ao trabalho"
+          ],
+          [
+            "Residente / Situado",
+            "em",
+            "Família residente em Jandira"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "LP-09",
+    "discipline": "LP",
+    "order_index": 9,
+    "title": "Crase",
+    "priority": 1,
+    "summary_md": "### Conceito e teste prático da crase\nCrase é a fusão da **preposição `a`** com o **artigo definido feminino `a(s)`**, com o `a` inicial dos demonstrativos **`aquele(s), aquela(s), aquilo`**, com o pronome `a(s)` (= aquela[s]) ou com **`a qual / as quais`**, indicada pelo acento grave (`à`). Para conferir, troque o termo feminino por um masculino equivalente: se exigir **`ao(s)`**, ocorre crase (*\"Foi à consulta\"* → *\"Foi ao exame\"*). Diante de *aquele(s)/aquela(s)/aquilo*, teste com *a este(s)/a esta(s)/a isto*: havendo preposição *a*, há crase (*\"Refiro-me àquele laudo\"*).\n\n### Casos proibidos\nNunca se usa crase: antes de **palavras masculinas** (*a prazo, a pé*, salvo *à moda de* subentendida); antes de **verbos** (*começou a atender*); antes de **pronomes pessoais, indefinidos, demonstrativos *esta/essa* e pronomes de tratamento** (*a ela, a você, a qualquer, a Vossa Senhoria* — **exceto** *senhora, senhorita e dona*); com **`a` no singular antes de plural** (*acesso a vacinas*, sem artigo); entre **palavras repetidas** (*frente a frente, dia a dia*); antes do artigo *uma* (exceto *à uma hora*); e antes de *casa* (lar), *terra* (oposição a bordo) e *distância* sem especificador (*ensino a distância*, mas *à distância de dois metros*). Com nomes de lugares: *volto de* → sem crase (*vou a Jandira*); *volto da* → com crase (*vou à Bahia*).\n\n### Casos obrigatórios e facultativos\nA crase é **obrigatória** em **locuções adverbiais, prepositivas e conjuntivas femininas** (*às vezes, à tarde, à vista, à medida que, à proporção que, à espera de, à disposição de*) e na indicação de **horas exatas** (*às 8h, à meia-noite*; mas sem crase após *para, desde, após, entre*: *para as 8h*). É **facultativa** em três casos clássicos: antes de **nome próprio feminino** (*a/à Carla*), antes de **pronome possessivo feminino singular adjetivo** (*a/à sua equipe*) e após a **preposição `até`** (*até a/à UBS*).",
+    "key_points": [
+      "Crase = preposição 'a' + artigo feminino 'a(s)' OU pronome 'aquele(s)/aquela(s)/aquilo' OU 'a qual/as quais'.",
+      "Teste do masculino: troque a palavra feminina por masculina; se virar 'ao(s)', há crase ('obedece à norma' -> 'obedece ao protocolo').",
+      "Proibida antes de masculino, verbo, pronome pessoal/indefinido/tratamento (exceto senhora, senhorita, dona), palavras repetidas ('dia a dia') e 'a' singular + plural ('a enfermeiras').",
+      "Obrigatória em locuções femininas ('às vezes', 'à noite', 'à medida que', 'à espera de') e horas determinadas ('às 14h', mas sem crase após 'para/desde/após').",
+      "Facultativa em 3 casos clássicos: antes de nome próprio feminino, antes de pronome possessivo feminino singular adjetivo ('a/à minha chefe') e após 'até' ('até a/à UBS').",
+      "Casa, terra e distância sem especificador não levam crase ('voltou a casa', 'ensino a distância'); se especificadas, exigem crase ('voltou à casa da mãe', 'à distância de 5 m')."
+    ],
+    "legal_refs": [
+      "Bechara, E. Moderna Gramática Portuguesa (Nova Fronteira).",
+      "Cunha, C.; Cintra, L. Nova Gramática do Português Contemporâneo (Lexikon).",
+      "Rocha Lima, C. H. Gramática Normativa da Língua Portuguesa (José Olympio)."
+    ],
+    "vunesp_traps": [
+      "Colocar acento grave em 'a' singular antes de substantivo feminino plural ('referiu-se à pessoas' — deve ser 'a pessoas' ou 'às pessoas').",
+      "Usar crase antes de verbo ('disposto à colaborar') ou em expressões com palavras repetidas ('frente à frente', 'gota à gota').",
+      "Empregar crase após 'para', 'desde' ou 'após' antes de horas ('para às 9h' está errado; correto é 'para as 9h').",
+      "Esquecer a crase em 'àquele(s)/àquela(s)/àquilo' quando há preposição ('refiro-me àquele setor') ou colocá-la sem preposição ('vi àquela enfermeira')."
+    ],
+    "quick_tables": [
+      {
+        "title": "Mapa rápido da crase na VUNESP",
+        "headers": [
+          "Regra",
+          "Situações principais",
+          "Exemplo"
+        ],
+        "rows": [
+          [
+            "Obrigatória",
+            "Preposição 'a' + artigo 'a(s)'; locuções femininas; horas exatas; àquele(s)",
+            "Atende às 8h; à medida que; refere-se àquela norma."
+          ],
+          [
+            "Proibida",
+            "Antes de verbo, masculino, 'a' + plural, palavras repetidas, pronomes pessoais/indefinidos",
+            "Passou a atuar; a prazo; a famílias; dia a dia; a ela."
+          ],
+          [
+            "Facultativa",
+            "Nome próprio feminino; possessivo feminino singular; após 'até'",
+            "Entregou a/à Ana; a/à sua equipe; até a/à UBS."
+          ]
+        ]
+      }
+    ]
+  }
+]

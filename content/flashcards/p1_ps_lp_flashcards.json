@@ -1,0 +1,362 @@
+[
+  {
+    "id": "FC3-PS-03-01",
+    "topic_id": "PS-03",
+    "front": "No art. 7º da Lei nº 8.080/1990, qual termo aparece expressamente no lugar de 'equidade', e qual a função atribuída à epidemiologia?",
+    "back": "O art. 7º traz expressamente 'igualdade da assistência à saúde, sem preconceitos ou privilégios' (equidade é princípio doutrinário). A epidemiologia é utilizada para estabelecer prioridades, alocar recursos e orientar programas (inciso VII).",
+    "hint": "Art. 7º, incisos IV e VII da LOS.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-03-02",
+    "topic_id": "PS-03",
+    "front": "Como a Lei nº 8.080/1990 divide o papel central de União, Estados e Municípios na gestão do SUS?",
+    "back": "União (MS): formula políticas nacionais, normatiza e coordena sistemas/redes. Estados (SES): promovem a descentralização, apoiam técnica e financeiramente os municípios e executam ações de forma supletiva. Municípios (SMS): planejam, gerem e executam os serviços públicos locais.",
+    "hint": "Arts. 16, 17 e 18: União coordena, Estado apoia/supletivo, Município executa.",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-03-03",
+    "topic_id": "PS-03",
+    "front": "Quando o SUS pode contratar serviços privados, quem tem preferência e o que é vedado aos dirigentes desses serviços?",
+    "back": "Quando a rede pública for insuficiente (caráter complementar, por contrato ou convênio), com preferência às entidades filantrópicas e sem fins lucrativos. É vedado aos dirigentes de serviços contratados exercer cargo de chefia ou função de confiança no SUS.",
+    "hint": "Arts. 24, 25 e 26 § 4º da Lei 8.080/1990.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-03-04",
+    "topic_id": "PS-03",
+    "front": "Quais são os 6 requisitos do art. 4º da Lei nº 8.142/1990 para o ente receber recursos fundo a fundo, e qual a paridade do Conselho de Saúde?",
+    "back": "Requisitos: Fundo de Saúde, Conselho de Saúde paritário, Plano de Saúde, Relatórios de Gestão, contrapartida orçamentária e comissão de PCCS. Paridade: 50% usuários, 25% trabalhadores da saúde e 25% gestores e prestadores.",
+    "hint": "Sem esses requisitos no Município, o Estado administra os recursos.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-04-01",
+    "topic_id": "PS-04",
+    "front": "Quais são as 5 ações e serviços mínimos para instituir uma Região de Saúde (art. 5º do Decreto 7.508/2011), e quais deles NÃO são Portas de Entrada?",
+    "back": "Mínimos da Região: atenção primária, urgência e emergência, atenção psicossocial, atenção ambulatorial especializada/hospitalar e vigilância em saúde. NÃO são Portas de Entrada: ambulatorial especializada/hospitalar e vigilância em saúde.",
+    "hint": "Portas de Entrada (art. 9º) trocam esses dois por 'serviços especiais de acesso aberto'.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-04-02",
+    "topic_id": "PS-04",
+    "front": "Como funciona o planejamento da saúde e o que abrange o Mapa da Saúde no Decreto nº 7.508/2011?",
+    "back": "O planejamento é ascendente e integrado (local ao federal), obrigatório para entes públicos e indutor de políticas para a iniciativa privada. O Mapa da Saúde descreve recursos humanos, ações e serviços ofertados tanto pelo SUS quanto pela iniciativa privada.",
+    "hint": "Pegadinha clássica: o Mapa da Saúde inclui a rede privada!",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-04-03",
+    "topic_id": "PS-04",
+    "front": "O que são RENASES e RENAME e de quanto em quanto tempo o Ministério da Saúde deve atualizá-las?",
+    "back": "RENASES reúne todas as ações e serviços oferecidos pelo SUS; RENAME seleciona e padroniza os medicamentos essenciais (com o Formulário Terapêutico Nacional). Ambas são atualizadas pelo Ministério da Saúde a cada 2 anos, admitindo relações complementares.",
+    "hint": "Arts. 21 a 27 do Decreto 7.508/2011: atualização bienal.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-04-04",
+    "topic_id": "PS-04",
+    "front": "Qual a diferença entre CIT, CIB e CIR e quem fiscaliza o cumprimento do COAP no Decreto nº 7.508/2011?",
+    "back": "São Comissões Intergestores de pactuação consensual entre gestores (sem usuários): CIT (União/MS), CIB (Estado/SES) e CIR (Regional, vinculada à SES). O COAP é o acordo interfederativo na Região de Saúde, controlado e fiscalizado pelo Sistema Nacional de Auditoria (SNA).",
+    "hint": "Intergestores = apenas gestores; controle social = Conselhos de Saúde.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-05-01",
+    "topic_id": "PS-05",
+    "front": "Na PNAB 2017 (Anexo XXII da PRC 2/2017), quais são os 3 Princípios e quais são as 9 Diretrizes da Atenção Básica?",
+    "back": "Princípios (3): universalidade, equidade e integralidade. Diretrizes (9): regionalização e hierarquização, territorialização, população adscrita, cuidado centrado na pessoa, resolutividade, longitudinalidade, coordenação do cuidado, ordenação da rede e participação da comunidade.",
+    "hint": "Memorize os 3 princípios (UEI); todo o resto no art. 3º é diretriz.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-05-02",
+    "topic_id": "PS-05",
+    "front": "Quais são os 4 atributos essenciais e os 3 atributos derivados da Atenção Primária à Saúde segundo Barbara Starfield?",
+    "back": "Essenciais (4): acesso de primeiro contato, longitudinalidade, integralidade e coordenação do cuidado. Derivados (3): orientação familiar, orientação comunitária e competência cultural.",
+    "hint": "Os derivados envolvem Família, Comunidade e Cultura (FCC).",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-05-03",
+    "topic_id": "PS-05",
+    "front": "Qual a composição mínima e a população adscrita recomendada para uma Equipe de Saúde da Família (eSF) e como ela difere da eAP?",
+    "back": "eSF: mínimo de médico, enfermeiro, auxiliar/técnico de enfermagem e ACS (40h/semana), com 2.000 a 3.500 pessoas por equipe (e teto de 750 pessoas por ACS em áreas vulneráveis). eAP: mínimo de médico e enfermeiro (20h ou 30h), sem obrigatoriedade de ACS.",
+    "hint": "ESF é a estratégia prioritária na PNAB.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-05-04",
+    "topic_id": "PS-05",
+    "front": "Cite as atribuições específicas centrais do enfermeiro na Atenção Básica (PNAB 2017) e defina acolhimento.",
+    "back": "Enfermeiro: consulta de enfermagem, procedimentos, solicitação de exames e prescrição conforme protocolos, acolhimento/classificação de risco e planejamento/gerência/supervisão de técnicos/auxiliares de enfermagem e ACS. Acolhimento é escuta qualificada com avaliação de risco por toda a equipe, não triagem excludente por senhas.",
+    "hint": "Item 4.2.1 da PNAB 2017 + Lei 7.498/1986.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-06-01",
+    "topic_id": "PS-06",
+    "front": "Por que as Redes de Atenção à Saúde (PRC GM/MS 3/2017) adotam modelo poliárquico em vez de piramidal hierárquico?",
+    "back": "Porque todos os pontos de atenção estabelecem relações horizontais de igual importância, diferenciando-se apenas pela densidade tecnológica (sem subordinação vertical ao hospital), com a APS atuando como centro de comunicação e coordenadora do cuidado.",
+    "hint": "Poliarquia = múltiplos pontos horizontais articulados em torno da APS.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-06-02",
+    "topic_id": "PS-06",
+    "front": "Quais são os 3 elementos constitutivos de qualquer Rede de Atenção à Saúde segundo o Anexo I da PRC GM/MS nº 3/2017?",
+    "back": "1) População (cadastrada e estratificada por risco em região definida); 2) Estrutura operacional (composta por 5 componentes); 3) Modelos de atenção à saúde (organizados para condições agudas e condições crônicas).",
+    "hint": "PEM: População, Estrutura operacional e Modelos de atenção.",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-06-03",
+    "topic_id": "PS-06",
+    "front": "Na estrutura operacional da RAS, o que diferencia sistemas de apoio de sistemas logísticos?",
+    "back": "Sistemas de apoio: apoio diagnóstico e terapêutico (SADT), assistência farmacêutica e sistemas de informação em saúde. Sistemas logísticos: cartão de identificação do usuário do SUS, prontuário clínico eletrônico, sistemas de acesso regulado e transporte sanitário.",
+    "hint": "Logístico = circulação e registro (cartão, prontuário, regulação, transporte).",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-06-04",
+    "topic_id": "PS-06",
+    "front": "Quais são as principais redes temáticas da PRC GM/MS 3/2017 e qual portaria de 2024 reestruturou a Rede Cegonha?",
+    "back": "RUE (Urgências — inclui AB, SAMU, UPA, hospitais e Atenção Domiciliar), RAPS (Atenção Psicossocial — base comunitária/CAPS), Doenças Crônicas, Pessoa com Deficiência e Rede Cegonha, reestruturada em 2024 como Rede Alyne (Portaria GM/MS 5.350/2024).",
+    "hint": "Rede Alyne prioriza redução da mortalidade materna e desigualdades raciais.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-08-01",
+    "topic_id": "PS-08",
+    "front": "Qual a diferença entre Incidência e Prevalência, e o que ocorre com a Prevalência se um tratamento prolonga a sobrevida sem curar?",
+    "back": "Incidência = casos novos / população exposta (mede risco). Prevalência = casos novos + antigos / população total (P ≈ I × Duração). Um tratamento que prolonga a sobrevida sem curar aumenta a duração e, portanto, AUMENTA a prevalência sem alterar a incidência.",
+    "hint": "P ≈ I × D: mais duração = mais prevalência.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-08-02",
+    "topic_id": "PS-08",
+    "front": "Diferencie Mortalidade de Letalidade e dê os períodos e denominadores da Mortalidade Infantil e da Razão de Mortalidade Materna.",
+    "back": "Mortalidade divide óbitos pela população exposta (risco); Letalidade divide óbitos da doença pelo total de casos da doença × 100% (gravidade). TMI (por 1.000 NV): neonatal precoce (0-6d), tardia (7-27d) e pós-neonatal (28-364d). RMM: óbitos maternos até 42 dias pós-parto por 100.000 NV.",
+    "hint": "TMI e RMM usam nascidos vivos (NV) no denominador.",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-08-03",
+    "topic_id": "PS-08",
+    "front": "Diferencie endemia, epidemia, surto e pandemia na vigilância epidemiológica.",
+    "back": "Endemia: ocorrência dentro do esperado em área definida (não depende de ser número baixo). Epidemia: excesso significativo acima do esperado. Surto: epidemia restrita a local ou grupo delimitado (escola, creche, hospital). Pandemia: epidemia de amplo alcance multicontinental.",
+    "hint": "Surto = epidemia localizada; endemia = padrão habitual esperado.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-PS-08-04",
+    "topic_id": "PS-08",
+    "front": "Quais são os 4 níveis de prevenção (Leavell & Clark + Jamoulle) e qual propriedade de teste priorizar na triagem vs confirmação?",
+    "back": "Primária: promoção e proteção específica (vacinas). Secundária: rastreamento/diagnóstico precoce e tratamento imediato. Terciária: reabilitação. Quaternária: evitar hipermedicalização e iatrogenia. Triagem exige alta SENSIBILIDADE (menos falsos-negativos); confirmação exige alta ESPECIFICIDADE (menos falsos-positivos).",
+    "hint": "Sensibilidade = triagem (doentes); Especificidade = confirmação (sadios).",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-01-01",
+    "topic_id": "LP-01",
+    "front": "Qual a diferença entre compreensão explícita, pressuposto e subentendido na leitura de textos da VUNESP?",
+    "back": "Compreensão identifica informações ditas explicitamente no texto. Pressuposto é um implícito sinalizado por marcas linguísticas ('ainda', 'deixou de', 'finalmente'). Subentendido é uma insinuação que depende do contexto comunicativo.",
+    "hint": "Inferência correta sempre se ancora em pistas do próprio texto.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-01-02",
+    "topic_id": "LP-01",
+    "front": "Como reconhecer os 3 erros clássicos dos distratores de interpretação da VUNESP: extrapolação, redução e contradição?",
+    "back": "Extrapolação: vai além do texto ou generaliza ('sempre', 'todos', 'nunca'). Redução: toma um detalhe/exemplo como ideia central do todo. Contradição: nega o texto, inverte causa/efeito ou ignora ressalvas ('embora', 'porém').",
+    "hint": "Desconfie sempre de advérbios absolutos e de ressalvas apagadas.",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-01-03",
+    "topic_id": "LP-01",
+    "front": "Em artigos de opinião e crônicas, como distinguir tese de argumentos e como identificar a ironia?",
+    "back": "Tese é o ponto de vista central defendido pelo autor; argumentos são dados, exemplos, comparações e concessões que sustentam a tese. Ironia consiste em afirmar o contrário do sentido pretendido com pistas contextuais críticas.",
+    "hint": "Não confunda uma oração concessiva ('embora...') com a tese do autor.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-01-04",
+    "topic_id": "LP-01",
+    "front": "O que distingue essencialmente um texto literário de um texto não literário?",
+    "back": "O texto literário (conto, poema, crônica poética) prioriza função poética/estética, linguagem conotativa (figurada) e plurissignificação. O texto não literário (notícia, manual, artigo técnico, lei) prioriza função referencial, objetividade e linguagem denotativa (literal).",
+    "hint": "Literário = conotação e estética; não literário = denotação e informação.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-04-01",
+    "topic_id": "LP-04",
+    "front": "Qual é a regra de ouro da vírgula mais cobrada pela VUNESP?",
+    "back": "Nunca se separa por vírgula única o sujeito do verbo (mesmo quando o sujeito é longo), o verbo de seus complementos (objeto direto, indireto ou predicativo) nem o nome de seu complemento ou adjunto restritivo.",
+    "hint": "Entre sujeito e verbo só cabem DUAS vírgulas isolando termo intercalado.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-04-02",
+    "topic_id": "LP-04",
+    "front": "Como pontuar vocativo, aposto explicativo, adjunto adverbial deslocado e conjunção adversativa deslocada?",
+    "back": "Vocativo e aposto explicativo vêm sempre isolados por vírgulas (aposto admite travessões/parênteses). Adjunto adverbial deslocado longo exige vírgula (e par de vírgulas se intercalado). Conjunções adversativas/conclusivas deslocadas ('porém', 'contudo', 'portanto') ficam entre duas vírgulas.",
+    "hint": "Intercalou no meio da frase? Use sempre o par de vírgulas!",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-04-03",
+    "topic_id": "LP-04",
+    "front": "Qual a diferença de sentido entre colocar ou retirar vírgulas em uma oração subordinada adjetiva?",
+    "back": "Com vírgulas (explicativa): a característica vale para TODOS os elementos do conjunto ('Os frascos, que estavam abertos, foram descartados' = todos). Sem vírgulas (restritiva): limita a característica a APENAS UMA PARTE do conjunto (= apenas os abertos).",
+    "hint": "Explicativa = generaliza (com vírgula); Restritiva = recorta (sem vírgula).",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-04-04",
+    "topic_id": "LP-04",
+    "front": "Quais são os empregos normativos dos dois-pontos, do travessão e do ponto e vírgula?",
+    "back": "Dois-pontos: introduzem enumeração, explicação ou fala direta. Travessão: marca diálogo ou destaca aposto/comentário intercalado (em par no meio da frase). Ponto e vírgula: separa itens enumerados, orações extensas que já contêm vírgulas ou orações com conjunção deslocada.",
+    "hint": "Travessão em par no meio da frase equivale a par de vírgulas ou parênteses.",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-06-01",
+    "topic_id": "LP-06",
+    "front": "Como concordam as locuções verbais com HAVER (existir) e FAZER (tempo decorrido), em comparação com EXISTIR?",
+    "back": "Haver (existir/ocorrer/tempo) e Fazer (tempo/clima) são impessoais e transmitem a impessoalidade ao verbo auxiliar: sempre 3ª pessoa do singular ('Deve haver vagas', 'Vai fazer dois anos'). Já 'existir' é pessoal e flexiona ('Devem existir vagas').",
+    "hint": "Nunca use 'devem haver' ou 'podem haver'!",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-06-02",
+    "topic_id": "LP-06",
+    "front": "Como distinguir a concordância da partícula apassivadora 'se' da do índice de indeterminação do sujeito 'se'?",
+    "back": "VTD/VTDI + SE = partícula apassivadora -> verbo concorda com o sujeito paciente ('Aplicaram-se doses'; 'Doses foram aplicadas'). VTI/VI/VL + SE = índice de indeterminação -> verbo obrigatoriamente na 3ª pessoa do singular ('Precisa-se de enfermeiros'; 'Trata-se de urgências').",
+    "hint": "Tem preposição depois do verbo? É índice -> sempre singular!",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-06-03",
+    "topic_id": "LP-06",
+    "front": "Qual a regra de concordância para sujeito composto (anteposto e posposto) e para expressões partitivas ('a maioria dos...')?",
+    "back": "Sujeito composto anteposto vai ao plural ('O médico e a enfermeira chegaram'). Posposto admite plural ou concordância com o núcleo mais próximo ('Chegou/Chegaram o médico e a enfermeira'). Expressões partitivas + plural admitem singular ou plural ('A maioria dos usuários compareceu/compareceram').",
+    "hint": "Antes do verbo = plural; depois do verbo = plural ou mais próximo.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-06-04",
+    "topic_id": "LP-06",
+    "front": "Como concordam anexo/em anexo, obrigado, mesmo, bastante, meio, menos e alerta?",
+    "back": "Anexo, incluso, obrigado e mesmo variam ('anexas', 'obrigadas', 'nós mesmas'), mas 'em anexo', 'menos' e 'alerta' são invariáveis. 'Bastante' varia antes de substantivo (= muitas) e é invariável como advérbio (= muito). 'Meio' varia como numeral ('meia hora') e é invariável como advérbio ('meio cansada').",
+    "hint": "Teste: 'bastante' = muitas (varia) vs muito (invariável); 'meio' = metade (varia) vs um pouco (invariável).",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-07-01",
+    "topic_id": "LP-07",
+    "front": "Qual a regência normativa de ASSISTIR e VISAR conforme cada sentido?",
+    "back": "Assistir: ver/presenciar = VTI com 'a' ('assistiu à aula'; não aceita 'lhe'); cuidar/socorrer = VTD ('assistiu o paciente'); caber direito = VTI com 'a'. Visar: almejar/objetivar = VTI com 'a' ('visa à equidade'); mirar/rubricar = VTD ('visou o prontuário').",
+    "hint": "Ver e almejar exigem preposição 'a'!",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-07-02",
+    "topic_id": "LP-07",
+    "front": "Qual a regência padrão de IMPLICAR (acarretar), PREFERIR e CHEGAR/IR na VUNESP?",
+    "back": "Implicar (acarretar) é VTD sem preposição 'em' ('implicou gastos'). Preferir é VTDI com 'a', sem 'do que' nem 'mais' ('prefiro prevenção a tratamento'). Chegar e ir exigem preposição 'a' para destino ('chegou ao hospital', jamais 'no hospital').",
+    "hint": "Corte 'implicar em', 'chegar em' e 'preferir mais do que'!",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-07-03",
+    "topic_id": "LP-07",
+    "front": "Qual a regência normativa de OBEDECER/DESOBEDECER e de ESQUECER/LEMBRAR?",
+    "back": "Obedecer e desobedecer são VTI com preposição 'a' ('obedeceu às normas'). Esquecer e lembrar são VTD sem pronome ('esqueci o dado') ou VTI com preposição 'de' quando pronominais ('esqueci-me do dado').",
+    "hint": "Esquecer/lembrar: ou usa OS DOIS (pronome + de) ou NENHUM dos dois.",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-07-04",
+    "topic_id": "LP-07",
+    "front": "Qual preposição regem acessível, compatível, apto, favorável e residente, e onde vai a preposição com pronome relativo?",
+    "back": "Acessível a; compatível com; apto a/para; favorável a; residente em. Diante de pronome relativo ('que', 'qual', 'onde'), a preposição exigida pelo verbo ou nome desloca-se obrigatoriamente para ANTES do relativo ('o protocolo a que obedecemos'; 'a norma com a qual é compatível').",
+    "hint": "Verbo de destino + relativo = 'aonde' ('a unidade aonde fomos').",
+    "order_index": 4,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-09-01",
+    "topic_id": "LP-09",
+    "front": "O que é crase e quais testes práticos confirmam o acento grave antes de substantivo feminino e de 'aquele(s)/aquela(s)/aquilo'?",
+    "back": "É a fusão da preposição 'a' com o artigo feminino 'a(s)' ou com o 'a' inicial de 'aquele(s)/aquela(s)/aquilo' (ou 'a qual/as quais'). Troque o feminino por masculino: se virar 'ao(s)', há crase. Com 'aquele/aquilo', troque por 'a este/a isto': havendo preposição 'a', há crase ('àquele').",
+    "hint": "'Foi à UBS' -> 'Foi ao posto'; 'Refere-se àquilo' -> 'Refere-se a isto'.",
+    "order_index": 1,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-09-02",
+    "topic_id": "LP-09",
+    "front": "Cite 5 proibições absolutas de crase e a exceção entre os pronomes de tratamento.",
+    "back": "Proibida antes de: 1) palavra masculina ('a prazo'); 2) verbo ('a atuar'); 3) palavras repetidas ('dia a dia'); 4) 'a' no singular antes de plural ('a enfermeiras'); 5) pronomes pessoais, indefinidos e de tratamento ('a ela', 'a qualquer', 'a Vossa Senhoria'), EXCETO senhora, senhorita e dona.",
+    "hint": "'a' no singular + palavra no plural = crase nem a pau!",
+    "order_index": 2,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-09-03",
+    "topic_id": "LP-09",
+    "front": "Quando a crase é obrigatória em locuções e horas, e quando NÃO ocorre antes de horas?",
+    "back": "Obrigatória em locuções adverbiais, prepositivas e conjuntivas femininas ('à noite', 'às vezes', 'à medida que', 'à espera de') e em horas exatas ('às 8h', 'das 8h às 17h'). NÃO ocorre quando houver outra preposição antes da hora ('para as 8h', 'desde as 8h', 'após as 8h').",
+    "hint": "Exceção: após 'até' a crase antes de horas é facultativa ('até as/às 18h').",
+    "order_index": 3,
+    "active": true
+  },
+  {
+    "id": "FC3-LP-09-04",
+    "topic_id": "LP-09",
+    "front": "Quais são os 3 casos facultativos de crase e qual a regra para 'casa', 'terra', 'distância' e topônimos?",
+    "back": "Facultativa: 1) antes de nome próprio feminino ('a/à Ana'); 2) antes de pronome possessivo feminino singular adjetivo ('a/à minha equipe'); 3) após 'até' ('até a/à sala'). 'Casa', 'terra' e 'distância' sem especificador não levam crase; se especificadas, exigem ('à casa dos pais', 'à distância de 5 m'). Topônimos: 'volto de' = sem crase; 'volto da' = com crase.",
+    "hint": "FAP: Feminino próprio, Até, Possessivo feminino singular.",
+    "order_index": 4,
+    "active": true
+  }
+]

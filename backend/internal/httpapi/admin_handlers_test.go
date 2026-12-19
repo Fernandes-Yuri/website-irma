@@ -23,3 +23,14 @@ func TestRequireAdmin(t *testing.T) {
 		}
 	}
 }
+
+func TestGenerateReadableTempPassword(t *testing.T) {
+	p1, err := generateReadableTempPassword(8)
+	if err != nil || len(p1) != 8 {
+		t.Fatalf("expected 8-char temp password, got %q (err=%v)", p1, err)
+	}
+	p2, err := generateReadableTempPassword(8)
+	if err != nil || p1 == p2 {
+		t.Fatalf("expected distinct random temp passwords, got %q and %q", p1, p2)
+	}
+}

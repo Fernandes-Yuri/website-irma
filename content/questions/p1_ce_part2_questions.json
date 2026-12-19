@@ -1,0 +1,602 @@
+[
+  {
+    "id": "CE-331",
+    "discipline": "CE",
+    "topic_id": "CE-09",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na consulta de enfermagem na UBS, uma adulta com circunferência braquial de 38 cm tem a pressão arterial aferida com manguito padrão adulto (bolsa de 12 × 23 cm), sem estimação palpatória prévia da pressão sistólica. Em relação às repercussões técnicas desses desvios, assinale a alternativa correta.",
+    "options": [
+      "O manguito estreito subestima a pressão arterial, exigindo somar 10 mmHg à leitura obtida.",
+      "O manguito estreito superestima a PA, e omitir o método palpatório pode subestimar a sistólica quando há hiato auscultatório.",
+      "O método palpatório é dispensável em adultos assintomáticos, bastando insuflar diretamente até 160 mmHg.",
+      "A largura ideal da bolsa inflável deve corresponder a 80% da circunferência braquial, enquanto o comprimento deve envolver cerca de 40%.",
+      "Na técnica auscultatória em adultos sem arritmia, a pressão diastólica é definida rotineiramente pelo abafamento dos sons na fase IV de Korotkoff."
+    ],
+    "correct_index": 1,
+    "explanation": "A bolsa do manguito deve ter largura de cerca de 40% e comprimento de 80% a 100% da circunferência braquial; manguito estreito demais superestima a PA. Além disso, o método palpatório prévio (insuflando 20 a 30 mmHg acima do desaparecimento do pulso radial) evita subestimar a PAS quando há hiato auscultatório. A PAD em adultos corresponde em regra à fase V (desaparecimento dos sons).",
+    "legal_ref": "Ministério da Saúde, Caderno de Atenção Básica nº 37 (HAS), e SBC, Diretrizes Brasileiras de Hipertensão Arterial.",
+    "active": true
+  },
+  {
+    "id": "CE-332",
+    "discipline": "CE",
+    "topic_id": "CE-09",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um usuário com diabetes mellitus tipo 2 utiliza insulina NPH e insulina Regular no mesmo horário matinal, em seringa única. Ao orientar o preparo seguro dessa associação na Atenção Básica, a enfermeira deve instruir o paciente a",
+    "options": [
+      "agitar vigorosamente o frasco de insulina NPH até formar espuma, garantindo completa suspensão da protamina antes da aspiração.",
+      "aspirar inicialmente a insulina NPH e depois a Regular, preservando o aspecto límpido da seringa.",
+      "manter os frascos fechados de reserva congelados no freezer para prolongar a estabilidade.",
+      "homogeneizar a NPH por rolamento suave entre as mãos e aspirar primeiro a Regular e depois a NPH.",
+      "misturar as duas insulinas no mesmo frasco semanalmente para reduzir punções no frasco-ampola."
+    ],
+    "correct_index": 3,
+    "explanation": "A insulina NPH tem aspecto leitoso e deve ser homogeneizada por rolamento suave entre as palmas (sem agitar vigorosamente, o que gera bolhas e desnaturação). Ao combinar na mesma seringa, aspira-se primeiro a Regular (límpida) e depois a NPH para evitar contaminar o frasco de ação rápida com NPH. Frascos fechados ficam sob refrigeração (+2 a +8 °C), nunca congelados.",
+    "legal_ref": "Ministério da Saúde, Caderno de Atenção Básica nº 36 (Diabetes Mellitus), e SBD, Diretriz Oficial.",
+    "active": true
+  },
+  {
+    "id": "CE-333",
+    "discipline": "CE",
+    "topic_id": "CE-09",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Durante acompanhamento de pessoa com diabetes mellitus tipo 1 em uso crônico de insulina subcutânea, a enfermeira identifica nódulos indolores e endurecidos na região periumbilical, local em que o usuário aplica quase todas as doses, acompanhados de oscilações glicêmicas inexplicadas. Essa alteração e a conduta educativa prioritária correspondem, respectivamente, a",
+    "options": [
+      "lipohipertrofia; orientar rodízio dos pontos com espaçamento de 2 a 3 cm e evitar áreas endurecidas.",
+      "celulite infecciosa; manter o mesmo sítio de aplicação após antissepsia com álcool 70% e compressa morna.",
+      "reação alérgica imediata; substituir a via subcutânea pela via intramuscular profunda na região glútea.",
+      "lipoatrofia aguda; orientar massagem vigorosa após cada aplicação para acelerar a dispersão da insulina.",
+      "fibrose isquêmica; concentrar todas as aplicações matinais na coxa e suspender a monitorização domiciliar da glicemia capilar."
+    ],
+    "correct_index": 0,
+    "explanation": "Aplicações repetidas no mesmo ponto subcutâneo causam lipohipertrofia, tecido endurecido que retarda e torna errática a absorção da insulina, gerando variações glicêmicas. A prevenção e o manejo incluem rodízio sistemático com distância mínima de 2 a 3 cm entre pontos e suspensão de aplicações nas áreas afetadas até sua regressão.",
+    "legal_ref": "Ministério da Saúde, Caderno de Atenção Básica nº 36 (Diabetes Mellitus), e SBD, Diretriz Oficial.",
+    "active": true
+  },
+  {
+    "id": "CE-334",
+    "discipline": "CE",
+    "topic_id": "CE-09",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na sala de espera da UBS, um adulto com diabetes em uso de insulina apresenta sudorese fria, tremores e glicemia capilar de 54 mg/dL, permanecendo lúcido, orientado e capaz de deglutir. Segundo as diretrizes vigentes, a conduta imediata mais adequada é",
+    "options": [
+      "administrar alimento rico em gordura e fibra, como chocolate ao leite, e reavaliar a glicemia após 60 minutos.",
+      "aplicar dose corretiva de insulina Regular e manter o paciente em jejum por duas horas.",
+      "oferecer água pura sem açúcar e liberar o paciente caso os tremores diminuam.",
+      "encaminhar para jejum hospitalar prolongado, pois açúcar simples agrava a cetose.",
+      "oferecer 15 g de carboidrato de absorção rápida via oral e repetir a glicemia após 15 minutos."
+    ],
+    "correct_index": 4,
+    "explanation": "Em paciente consciente com hipoglicemia (< 70 mg/dL), aplica-se a regra dos 15: ofertar 15 g de carboidrato de rápida absorção (ex.: 1 colher de sopa de açúcar em água ou 150 mL de suco/refrigerante comum) e reavaliar a glicemia após 15 minutos, repetindo o ciclo se persistir < 70 mg/dL. Alimentos gordurosos retardam a absorção da glicose; já em pacientes inconscientes, a via oral é contraindicada.",
+    "legal_ref": "Ministério da Saúde, Caderno de Atenção Básica nº 36 (Diabetes Mellitus), e SBD, Diretriz Oficial.",
+    "active": true
+  },
+  {
+    "id": "CE-335",
+    "discipline": "CE",
+    "topic_id": "CE-09",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na consulta de enfermagem voltada à prevenção do pé diabético em um usuário com neuropatia periférica detectada pelo monofilamento de 10 g, qual orientação de autocuidado está correta?",
+    "options": [
+      "Realizar escalda-pés diário em água quente para melhorar a perfusão distal e aliviar parestesias.",
+      "Cortar unhas em formato arredondado rente à pele e remover calosidades com lixas ou lâminas.",
+      "Inspecionar os pés diariamente, secar bem entre os dedos, cortar unhas retas e não passar creme interdigital.",
+      "Aplicar creme hidratante espesso entre os pododáctilos após o banho e caminhar descalço em casa para fortalecer a musculatura plantar.",
+      "Usar bolsa de água quente nos pés durante o inverno e escolher calçados abertos com tiras finas para facilitar a ventilação."
+    ],
+    "correct_index": 2,
+    "explanation": "Na perda da sensibilidade protetora, o autocuidado seguro inclui inspeção diária dos pés (com espelho se necessário) e do interior dos calçados, secagem cuidadosa entre os dedos, corte reto das unhas e hidratação da pele sem aplicar creme nos espaços interdigitais (evita maceração e micoses). Escalda-pés, bolsas térmicas, andar descalço e remover calos com lâminas aumentam drasticamente o risco de queimaduras e úlceras.",
+    "legal_ref": "Ministério da Saúde, Caderno de Atenção Básica nº 36 (Diabetes Mellitus), e SBD, Diretriz Oficial.",
+    "active": true
+  },
+  {
+    "id": "CE-336",
+    "discipline": "CE",
+    "topic_id": "CE-10",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um adulto de 70 kg sofre queimaduras de 2º e 3º graus comprometendo 30% da superfície corporal queimada (SCQ) e dá entrada no pronto-socorro exatamente 2 horas após o acidente, sem ter recebido hidratação venosa prévia. Utilizando a Fórmula de Parkland (4 mL × kg × %SCQ) com Ringer com Lactato, o volume total estimado para 24 horas e a taxa horária para completar a primeira metade nas horas restantes são, respectivamente:",
+    "options": [
+      "8.400 mL em 24 horas; 525 mL/h nas próximas 8 horas contadas da admissão hospitalar.",
+      "4.200 mL em 24 horas; 350 mL/h nas próximas 6 horas restantes.",
+      "8.400 mL em 24 horas; 700 mL/h nas próximas 6 horas restantes.",
+      "6.300 mL em 24 horas; 525 mL/h nas próximas 6 horas restantes.",
+      "8.400 mL em 24 horas; 420 mL/h nas próximas 10 horas restantes."
+    ],
+    "correct_index": 2,
+    "explanation": "Pela Fórmula de Parkland: 4 mL × 70 kg × 30% = 8.400 mL em 24 horas. Metade desse volume (4.200 mL) deve ser infundida nas primeiras 8 horas contadas a partir do MOMENTO DA QUEIMADURA (e não da admissão). Como já se passaram 2 horas desde o acidente, restam 6 horas para administrar 4.200 mL, resultando em 700 mL/h (4.200 ÷ 6), ajustando-se conforme a diurese.",
+    "legal_ref": "Ministério da Saúde, Cartilha para Tratamento de Emergência das Queimaduras (2012).",
+    "active": true
+  },
+  {
+    "id": "CE-337",
+    "discipline": "CE",
+    "topic_id": "CE-10",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma vítima resgatada de incêndio em residência fechada chega ao serviço de urgência consciente, porém com queimadura facial, vibrissas nasais chamuscadas, rouquidão progressiva e escarro carbonáceo. Diante desses achados, qual deve ser a prioridade imediata da equipe?",
+    "options": [
+      "Avaliar e proteger precocemente a via aérea, ofertando oxigênio em alto fluxo por suspeita de lesão inalatória.",
+      "Priorizar curativo oclusivo das lesões faciais com pomada antimicrobiana antes da avaliação respiratória.",
+      "Aguardar queda da saturação abaixo de 85% na oximetria para então considerar suporte ventilatório.",
+      "Realizar lavagem nasal com solução gelada e manter decúbito dorsal horizontal sem oxigenoterapia.",
+      "Calcular primeiramente a extensão corporal em membros inferiores, pois a rouquidão costuma regredir espontaneamente em minutos."
+    ],
+    "correct_index": 0,
+    "explanation": "Queimadura em ambiente fechado, lesão facial, chamuscamento de vibrissas, escarro carbonáceo e rouquidão são sinais clássicos de lesão inalatória. O edema de via aérea pode progredir rapidamente para obstrução total, tornando a avaliação/proteção precoce da via aérea e a oferta de oxigênio em alto fluxo prioridades absolutas (antes mesmo de alterações tardias na oximetria).",
+    "legal_ref": "Ministério da Saúde, Cartilha para Tratamento de Emergência das Queimaduras (2012).",
+    "active": true
+  },
+  {
+    "id": "CE-338",
+    "discipline": "CE",
+    "topic_id": "CE-10",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Sobre a avaliação da profundidade e da extensão das queimaduras em adultos e crianças, assinale a alternativa correta.",
+    "options": [
+      "Queimaduras de 1º grau apresentam bolhas extensas e entram obrigatoriamente na Fórmula de Parkland.",
+      "Queimaduras de 3º grau causam dor intensa no centro pela exposição das terminações nervosas dérmicas.",
+      "Em lactentes e crianças, a Regra dos 9 de Wallace substitui com maior precisão a Tabela de Lund-Browder.",
+      "Nos primeiros socorros imediatos, recomenda-se aplicar gelo diretamente sobre áreas de 2º grau e romper prontamente as flictenas íntegras.",
+      "Queimaduras de 3º grau são secas, coriáceas e indolores no centro, e em crianças prefere-se a Tabela de Lund-Browder."
+    ],
+    "correct_index": 4,
+    "explanation": "Queimaduras de 3º grau acometem toda a espessura da pele, gerando tecido seco, inelástico/coriáceo e indolor no centro por destruição das terminações nervosas. Em crianças, a Tabela de Lund-Browder corrige a maior proporção da cabeça e menor proporção dos membros inferiores conforme a idade. Queimaduras de 1º grau não têm bolhas e não entram no cálculo de Parkland; gelo e rompimento de bolhas são contraindicados.",
+    "legal_ref": "Ministério da Saúde, Cartilha para Tratamento de Emergência das Queimaduras (2012).",
+    "active": true
+  },
+  {
+    "id": "CE-339",
+    "discipline": "CE",
+    "topic_id": "CE-10",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um adulto dá entrada na emergência 30 minutos após ingestão acidental de soda cáustica (substância corrosiva), referindo dor retroesternal e sialorreia intensa. Em relação à descontaminação gastrintestinal nesse cenário, assinale a conduta correta.",
+    "options": [
+      "Realizar lavagem gástrica imediata com sonda calibrosa para remover a base forte ingerida.",
+      "Contraindicar lavagem gástrica, indução de vômito e carvão ativado, priorizando suporte ABCDE e via aérea.",
+      "Induzir vômito mecanicamente e oferecer solução ácida diluída para neutralizar a soda cáustica.",
+      "Administrar carvão ativado em dose dobrada por via oral para impedir a absorção sistêmica do produto corrosivo ingerido.",
+      "Passar sonda nasogástrica às cegas para aspirar o conteúdo gástrico antes mesmo de avaliar a permeabilidade da via aérea."
+    ],
+    "correct_index": 1,
+    "explanation": "Na ingestão de substâncias cáusticas/corrosivas (assim como de hidrocarbonetos), são contraindicados lavagem gástrica, passagem de sonda às cegas, indução de vômito, agentes neutralizantes (que geram reação exotérmica) e carvão ativado (não adsorve cáusticos e prejudica a endoscopia). A prioridade absoluta é o suporte ABCDE e proteção de via aérea.",
+    "legal_ref": "Ministério da Saúde, Guia de Vigilância em Saúde — Intoxicações Exógenas e protocolos de urgência toxicológica.",
+    "active": true
+  },
+  {
+    "id": "CE-340",
+    "discipline": "CE",
+    "topic_id": "CE-10",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um trabalhador rural é admitido na unidade de urgência após exposição intensa a inseticida organofosforado, apresentando miose puntiforme, sialorreia abundante, broncorreia, sudorese profusa e bradicardia. Além do suporte de vida e da descontaminação cutânea segura, qual antídoto específico e qual ação de vigilância epidemiológica são indicados?",
+    "options": [
+      "Naloxona; notificação restrita a casos com dosagem laboratorial de colinesterase.",
+      "Flumazenil; registro apenas em prontuário, sem notificação em sistemas nacionais.",
+      "N-acetilcisteína; notificação exclusiva no Sistema de Informações sobre Mortalidade.",
+      "Atropina; notificação compulsória do caso suspeito ou confirmado no SINAN.",
+      "Gluconato de cálcio; notificação obrigatória apenas quando há internação em UTI."
+    ],
+    "correct_index": 3,
+    "explanation": "O quadro descrito é a síndrome colinérgica típica da intoxicação por organofosforados/carbamatos, cujo antídoto antimuscarínico de primeira linha é a atropina (titulada especialmente para reversão da broncorreia e controle das secreções). Além disso, intoxicação exógena (suspeita ou confirmada) é agravo de notificação compulsória no SINAN. Naloxona reverte opioides, flumazenil benzodiazepínicos e N-acetilcisteína paracetamol.",
+    "legal_ref": "Portaria de Consolidação GM/MS nº 4/2017 e Ministério da Saúde, Guia de Vigilância em Saúde — Intoxicações Exógenas.",
+    "active": true
+  },
+  {
+    "id": "CE-341",
+    "discipline": "CE",
+    "topic_id": "CE-11",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um trabalhador florestal sofre picada de serpente de grande porte em área de mata, evoluindo com dor e edema intensos no local, gengivorragia, tempo de coagulação prolongado e, concomitantemente, bradicardia, hipotensão arterial, cólicas abdominais, diarreia e sudorese profusa. Esse conjunto clínico sugere acidente ofídico e soroterapia específica correspondentes a:",
+    "options": [
+      "Acidente laquético (Lachesis); Soro Antibotrópico-Laquético (SABL).",
+      "Acidente crotálico (Crotalus); Soro Anticrotálico específico (SAC).",
+      "Acidente elapídico (Micrurus); Soro Antielapídico bivalente (SAELa).",
+      "Acidente botrópico puro (Bothrops); Soro Antiescorpiônico (SAEEs).",
+      "Acidente fonêutrico (Phoneutria); Soro Antiloxoscélico específico (SALox)."
+    ],
+    "correct_index": 0,
+    "explanation": "O acidente laquético (surucucu — Lachesis) apresenta ações proteolítica, coagulante e hemorrágica semelhantes às do acidente botrópico, diferenciando-se clinicamente pela associação de manifestações vagais/neurotóxicas (bradicardia, hipotensão, cólicas abdominais, diarreia e sudorese). O tratamento específico é feito com Soro Antibotrópico-Laquético (SABL) ou Antilaquético.",
+    "legal_ref": "Ministério da Saúde, Manual de Diagnóstico e Tratamento de Acidentes por Animais Peçonhentos e Guia de Vigilância em Saúde.",
+    "active": true
+  },
+  {
+    "id": "CE-342",
+    "discipline": "CE",
+    "topic_id": "CE-11",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma adulta refere picada quase indolor na coxa ao vestir uma calça guardada no armário. Após 24 horas, procura a unidade de saúde com lesão cutânea endurecida apresentando áreas violáceas entremeadas por áreas pálidas isquêmicas (aspecto em placa marmórea), bolha hemorrágica, mal-estar e febre. Esse quadro é característico de araneísmo por",
+    "options": [
+      "Phoneutria (aranha-armadeira), marcada pela ausência de dor local nas primeiras horas.",
+      "Tityus serrulatus (escorpião-amarelo), que causa necrose cutânea tardia sem dor imediata.",
+      "Bothrops (jararaca), que raramente provoca dor ou edema na primeira hora após a picada.",
+      "Latrodectus (viúva-negra), cuja complicação específica é úlcera necrótica indolor isolada sem sintomas musculares.",
+      "Loxosceles (aranha-marrom), com risco de úlcera necrótica e, na forma grave, hemólise intravascular."
+    ],
+    "correct_index": 4,
+    "explanation": "O loxoscelismo (aranha-marrom — Loxosceles) caracteriza-se por picada inicialmente pouco dolorosa ou despercebida que, em 12 a 24 horas ou mais, evolui com placa marmórea (áreas isquêmicas pálidas e áreas violáceas/hemorrágicas), evoluindo para úlcera necrótica de difícil cicatrização. Na forma cutâneo-hemolítica, associa-se hemólise intravascular e risco de lesão renal aguda; casos moderados/graves requerem Soro Antiaracnídico ou Antiloxoscélico.",
+    "legal_ref": "Ministério da Saúde, Manual de Diagnóstico e Tratamento de Acidentes por Animais Peçonhentos e Guia de Vigilância em Saúde.",
+    "active": true
+  },
+  {
+    "id": "CE-343",
+    "discipline": "CE",
+    "topic_id": "CE-11",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em relação ao acidente elapídico (causado por serpentes corais-verdadeiras do gênero Micrurus), assinale a afirmação correta quanto à clínica e ao manejo de enfermagem.",
+    "options": [
+      "Cursa com extensa necrose muscular no local da picada e baixo risco de comprometimento respiratório agudo.",
+      "Classifica-se como leve quando não há edema local nas primeiras duas horas, dispensando soroterapia específica.",
+      "Todo caso é potencialmente grave pelo risco de insuficiência respiratória aguda, exigindo vigilância ventilatória e Soro Antielapídico.",
+      "Requer aplicação imediata de torniquete proximal ao membro acometido para impedir a neurotoxicidade sistêmica.",
+      "Tem como principal complicação precoce a coagulação intravascular disseminada com hemorragia digestiva maciça."
+    ],
+    "correct_index": 2,
+    "explanation": "O veneno elapídico tem ação puramente neurotóxica (bloqueio neuromuscular), com pouca ou nenhuma manifestação local, evoluindo rapidamente com ptose palpebral, oftalmoplegia, disfagia e risco de parada respiratória por paralisia diafragmática. Por isso, todo acidente elapídico é considerado potencialmente grave e exige monitorização respiratória rigorosa e Soro Antielapídico (SAELa). Torniquetes são sempre proibidos.",
+    "legal_ref": "Ministério da Saúde, Manual de Diagnóstico e Tratamento de Acidentes por Animais Peçonhentos e Guia de Vigilância em Saúde.",
+    "active": true
+  },
+  {
+    "id": "CE-344",
+    "discipline": "CE",
+    "topic_id": "CE-11",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Um adulto procura a UBS após mordedura superficial única na panturrilha causada pelo cão domiciliado do vizinho, animal vacinado, sem sinais clínicos sugestivos de raiva e passível de observação. De acordo com a Nota Técnica nº 8/2022 do Ministério da Saúde sobre profilaxia da raiva humana, a conduta correta é:",
+    "options": [
+      "Iniciar imediatamente 4 doses de vacina antirrábica na região glútea, sem observar o cão.",
+      "Lavar com água e sabão, avaliar profilaxia antitetânica e observar o cão por 10 dias, sem vacinar de imediato.",
+      "Administrar Soro Antirrábico infiltrado na lesão e aplicar 2 doses de vacina durante a observação.",
+      "Suturar firmemente a ferida sob anestesia local e iniciar esquema de 5 doses (dias 0, 3, 7, 14 e 28).",
+      "Solicitar eutanásia imediata do cão para exame laboratorial antes de decidir pela lavagem local e pela conduta vacinal."
+    ],
+    "correct_index": 1,
+    "explanation": "Pela Nota Técnica nº 8/2022 do MS, em acidentes por cães e gatos saudáveis e passíveis de observação, não se inicia vacina antirrábica de imediato: lava-se abundantemente com água e sabão, avalia-se profilaxia antitetânica e observa-se o animal por 10 dias. Se permanecer sadio, encerra-se o caso; se morrer, desaparecer ou adoecer, inicia-se o esquema de 4 doses (dias 0, 3, 7 e 14) no deltoide (nunca no glúteo!).",
+    "legal_ref": "Ministério da Saúde, Nota Técnica nº 8/2022-CGZV/DEIDT/SVS/MS (Protocolo de Profilaxia da Raiva Humana).",
+    "active": true
+  },
+  {
+    "id": "CE-345",
+    "discipline": "CE",
+    "topic_id": "CE-11",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma adolescente é trazida à unidade de saúde após sofrer arranhadura e mordedura na mão direita ao tentar retirar um morcego caído no quintal de casa. Conforme o protocolo vigente do Ministério da Saúde para profilaxia pós-exposição da raiva humana, a conduta adequada consiste em:",
+    "options": [
+      "Lavar o local com água e sabão e apenas observar a evolução clínica da paciente por 10 dias, pois morcegos urbanos não transmitem raiva.",
+      "Aplicar apenas 2 doses de vacina antirrábica nos dias 0 e 3, dispensando soro ou imunoglobulina por tratar-se de ferimento pequeno.",
+      "Realizar sutura hermética imediata da mão e aplicar a vacina antirrábica na região glútea para garantir melhor absorção muscular.",
+      "Lavar com água e sabão, infiltrar SAR ou IGHAR na lesão e aplicar 4 doses de vacina (dias 0, 3, 7 e 14) em sítio distinto.",
+      "Aguardar 7 dias para aplicar a primeira dose de vacina associada ao soro antirrábico no mesmo músculo deltoide direito."
+    ],
+    "correct_index": 3,
+    "explanation": "Qualquer acidente ou contato com morcego (além de ferimentos nas mãos) é classificado como grave e exige profilaxia completa imediata: lavagem com água e sabão, Soro Antirrábico (40 UI/kg) ou IGHAR (20 UI/kg) infiltrado ao máximo ao redor da ferida (restante IM em sítio diferente da vacina) e 4 doses de vacina nos dias 0, 3, 7 e 14 no deltoide (jamais no glúteo).",
+    "legal_ref": "Ministério da Saúde, Nota Técnica nº 8/2022-CGZV/DEIDT/SVS/MS (Protocolo de Profilaxia da Raiva Humana).",
+    "active": true
+  },
+  {
+    "id": "CE-346",
+    "discipline": "CE",
+    "topic_id": "CE-15",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na rotina do Centro de Material e Esterilização (CME) que opera autoclaves a vapor assistidas por bomba de vácuo, o Art. 93 da RDC ANVISA nº 15/2012 estabelece a obrigatoriedade do Teste de Bowie-Dick. Sobre esse teste, assinale a alternativa correta.",
+    "options": [
+      "Trata-se de indicador biológico com esporos, realizado semanalmente no último ciclo do dia.",
+      "É indicador químico Classe 2 que avalia remoção de ar, obrigatório diariamente no primeiro ciclo do dia.",
+      "É indicador químico Classe 1 afixado na face externa para comprovar esterilidade interna.",
+      "Substitui integralmente o monitoramento com indicador biológico nas cargas contendo produtos para saúde implantáveis.",
+      "Deve ser executado obrigatoriamente com a câmara totalmente carregada de caixas cirúrgicas para simular o pior cenário."
+    ],
+    "correct_index": 1,
+    "explanation": "O Teste de Bowie-Dick é um indicador químico Classe 2 (teste específico) destinado a avaliar o desempenho do sistema de remoção de ar (bomba de vácuo) em autoclaves pré-vácuo. Pelo Art. 93 da RDC ANVISA nº 15/2012, sua realização é obrigatória diariamente, no primeiro ciclo do dia, em câmara vazia (sem carga). Ele não comprova esterilidade nem substitui o indicador biológico.",
+    "legal_ref": "ANVISA, Resolução RDC nº 15/2012, Art. 93, e ABNT NBR ISO 11140-1.",
+    "active": true
+  },
+  {
+    "id": "CE-347",
+    "discipline": "CE",
+    "topic_id": "CE-15",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em um hospital que processa parafusos e placas ortopédicas (produtos implantáveis) em autoclave a vapor saturado sob pressão, qual exigência da RDC ANVISA nº 15/2012 rege o monitoramento biológico e a liberação da carga?",
+    "options": [
+      "Utilizar esporos de Bacillus atrophaeus uma vez por semana, liberando os implantes logo após leitura favorável do painel físico.",
+      "Utilizar indicador biológico mensalmente, liberando implantes com fita externa virada.",
+      "Dispensar indicador biológico quando há integrador químico Classe 5 aprovado na caixa.",
+      "Aguardar 7 dias de quarentena após leitura negativa do indicador biológico antes do uso.",
+      "Usar indicador biológico (Geobacillus stearothermophilus) a cada carga e liberar somente após leitura negativa."
+    ],
+    "correct_index": 4,
+    "explanation": "Para esterilização a vapor sob pressão, utiliza-se indicador biológico com esporos de Geobacillus stearothermophilus. A RDC ANVISA nº 15/2012 determina monitoramento biológico diário na rotina (Art. 99) e obrigatório a cada carga contendo produtos implantáveis, sendo expressamente proibida a liberação da carga antes da leitura negativa do indicador biológico (Art. 98, parágrafo único).",
+    "legal_ref": "ANVISA, Resolução RDC nº 15/2012, Arts. 98 e 99.",
+    "active": true
+  },
+  {
+    "id": "CE-348",
+    "discipline": "CE",
+    "topic_id": "CE-15",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Durante auditoria interna no CME, um técnico afirma que a viragem de cor da fita zebrada externa (indicador químico Classe 1) garante que os instrumentais no interior do pacote estão estéreis, tornando desnecessário o pacote-desafio em cada ciclo. À luz da RDC ANVISA nº 15/2012, a avaliação correta da enfermeira responsável é que",
+    "options": [
+      "a Classe 1 indica apenas exposição ao processo, exigindo pacote-desafio com integrador Classe 5 ou 6 em cada carga.",
+      "a fita zebrada externa comprova esterilidade interna quando combinada ao registro térmico.",
+      "os integradores Classe 5 e 6 são exigidos somente uma vez por mês na qualificação anual.",
+      "o indicador químico Classe 3 é o único exigido pelo Art. 96 para liberação de todas as cargas de esterilização a vapor.",
+      "os parâmetros físicos registrados a cada ciclo dispensam o uso de qualquer indicador químico interno no pacote-desafio."
+    ],
+    "correct_index": 0,
+    "explanation": "Indicadores químicos Classe 1 (indicadores de processo, como a fita externa) servem apenas para diferenciar pacotes que passaram pelo equipamento daqueles que não passaram — não garantem esterilidade. Pela RDC 15/2012, além do registro físico a cada ciclo (Art. 97), é obrigatório monitorar cada carga com pacote-desafio contendo integradores químicos Classe 5 ou 6 (Art. 96).",
+    "legal_ref": "ANVISA, Resolução RDC nº 15/2012, Arts. 96 e 97, e ABNT NBR ISO 11140-1.",
+    "active": true
+  },
+  {
+    "id": "CE-349",
+    "discipline": "CE",
+    "topic_id": "CE-15",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Na reorganização estrutural de um CME que atende centro cirúrgico e unidades básicas vinculadas, qual diretriz está em estrita conformidade com a RDC ANVISA nº 15/2012?",
+    "options": [
+      "Manter estufa de calor seco como método alternativo regulamentado para esterilização de pinças de aço inoxidável.",
+      "Integrar a bancada de preparo e embalagem dentro da sala de expurgo para otimizar o deslocamento dos trabalhadores.",
+      "Permitir o retorno de pacotes estéreis pela área de recepção e limpeza quando houver necessidade de conferência de inventário.",
+      "Manter fluxo unidirecional da área suja para área limpa, esterilização e armazenamento, proibindo o uso de estufas.",
+      "Substituir a limpeza mecânica por imersão direta em glutaraldeído como método padrão de esterilização de materiais críticos."
+    ],
+    "correct_index": 3,
+    "explanation": "A RDC ANVISA nº 15/2012 impõe fluxo unidirecional rigoroso sem cruzamento entre áreas sujas e limpas (recepção/limpeza → preparo/acondicionamento → esterilização → armazenamento/distribuição), torna a limpeza prévia obrigatória e proíbe expressamente o uso de estufas (calor seco) para esterilização de produtos para saúde (Art. 92).",
+    "legal_ref": "ANVISA, Resolução RDC nº 15/2012, Arts. 4º, 44-48 e 92.",
+    "active": true
+  },
+  {
+    "id": "CE-350",
+    "discipline": "CE",
+    "topic_id": "CE-15",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Considerando a Classificação de Spaulding adotada pela RDC ANVISA nº 15/2012, associe corretamente os produtos para saúde à sua categoria de risco e ao processamento mínimo exigido após limpeza eficaz:",
+    "options": [
+      "Estetoscópio: semicrítico (esterilização); laringoscópio: não crítico (limpeza); pinça cirúrgica: crítico (médio nível).",
+      "Esfigmomanômetro: crítico (esterilização); endoscópio: não crítico (baixo nível); tesoura de sutura: semicrítico (alto nível).",
+      "Pinça de biópsia: crítico (esterilização); lâmina de laringoscópio: semicrítico (alto nível); estetoscópio: não crítico (baixo/médio nível).",
+      "Espéculo vaginal reutilizável: não crítico (apenas água e sabão); termômetro axilar: semicrítico (desinfecção de alto nível); implante ortopédico: crítico (desinfecção de alto nível).",
+      "Endoscópio flexível: não crítico (álcool 70% em superfície); pinça hemostática: semicrítico (desinfecção de alto nível); comadre: crítico (esterilização a vapor)."
+    ],
+    "correct_index": 2,
+    "explanation": "Pela Classificação de Spaulding: pinça de biópsia penetra tecido estéril/vascular -> produto crítico, exige limpeza + esterilização; lâmina de laringoscópio contata mucosa íntegra -> produto semicrítico, exige limpeza + no mínimo desinfecção de alto nível (ou esterilização); estetoscópio toca apenas pele íntegra -> produto não crítico, exige limpeza e desinfecção de baixo ou médio nível.",
+    "legal_ref": "ANVISA, Resolução RDC nº 15/2012, Arts. 4º e 11 a 13.",
+    "active": true
+  },
+  {
+    "id": "CE-351",
+    "discipline": "CE",
+    "topic_id": "CE-18",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "De acordo com os Arts. 108 e 109 da Resolução COFEN nº 564/2017 (Código de Ética dos Profissionais de Enfermagem), sobre as penalidades ético-disciplinares e a competência para aplicá-las, assinale a alternativa correta.",
+    "options": [
+      "A suspensão do exercício profissional tem prazo máximo de 30 dias e é de competência exclusiva do Conselho Federal de Enfermagem.",
+      "A cassação do direito ao exercício profissional possui caráter perpétuo e pode ser aplicada diretamente pelo Conselho Regional.",
+      "A multa varia de 1 a 5 vezes o valor da anuidade da categoria, e a advertência verbal é publicada em jornal de grande circulação.",
+      "Advertência verbal, multa (1-10 anuidades), censura e suspensão (até 90 dias) cabem ao COREN; cassação (até 30 anos) é exclusiva do COFEN.",
+      "Censura e suspensão são aplicadas exclusivamente pelo COFEN, cabendo ao COREN apenas aplicar advertência verbal e multa."
+    ],
+    "correct_index": 3,
+    "explanation": "Segundo os Arts. 108 e 109 da Resolução COFEN nº 564/2017, o COREN aplica advertência verbal (reservada, com duas testemunhas), multa (1 a 10 vezes a anuidade), censura (divulgada em publicações oficiais e jornais) e suspensão do exercício profissional (até 90 dias). Já a cassação (perda do direito ao exercício por até 30 anos) é competência exclusiva do COFEN.",
+    "legal_ref": "Resolução COFEN nº 564/2017, Arts. 108 e 109.",
+    "active": true
+  },
+  {
+    "id": "CE-352",
+    "discipline": "CE",
+    "topic_id": "CE-18",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "À luz dos Arts. 11 e 15 da Lei nº 7.498/1986 (Lei do Exercício Profissional da Enfermagem), assinale a alternativa correta sobre a divisão de atribuições da equipe de enfermagem.",
+    "options": [
+      "Consulta de enfermagem e cuidados diretos a pacientes graves são privativos do Enfermeiro; prescrever medicamentos em programas de saúde pública integra o Art. 11, II.",
+      "A prescrição de medicamentos em programas de saúde pública é atividade privativa do Enfermeiro (Art. 11, I), enquanto a consulta pode ser delegada ao Técnico experiente.",
+      "Técnicos de Enfermagem podem exercer plenamente suas atividades em unidades básicas sem supervisão de Enfermeiro, desde que haja médico responsável técnico no turno.",
+      "Cuidados de enfermagem de maior complexidade técnica que exijam conhecimentos de base científica são compartilhados indistintamente entre Enfermeiros e Auxiliares.",
+      "O planejamento, a organização e a avaliação dos serviços de assistência de enfermagem são atribuições exclusivas da direção administrativa da unidade de saúde."
+    ],
+    "correct_index": 0,
+    "explanation": "Pelo Art. 11, I da Lei 7.498/1986, são privativas do Enfermeiro a consulta de enfermagem, a prescrição da assistência de enfermagem, a direção/planejamento dos serviços e os cuidados diretos a pacientes graves com risco de vida ou de maior complexidade técnica. A prescrição de medicamentos em programas de saúde pública e rotina aprovada pela instituição consta no Art. 11, II (integrante da equipe de saúde). Pelo Art. 15, Técnicos e Auxiliares só atuam sob orientação e supervisão de Enfermeiro.",
+    "legal_ref": "Lei nº 7.498/1986, Arts. 11, 12, 13 e 15, e Decreto nº 94.406/1987.",
+    "active": true
+  },
+  {
+    "id": "CE-353",
+    "discipline": "CE",
+    "topic_id": "CE-18",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Segundo o Art. 111 da Resolução COFEN nº 564/2017, as infrações éticas são graduadas conforme a natureza do ato e suas circunstâncias. Assinale a alternativa que apresenta uma classificação correta prevista na norma.",
+    "options": [
+      "Consideram-se infrações leves aquelas que provocam debilidade temporária de membro ou função.",
+      "Consideram-se infrações moderadas aquelas que provocam perigo de morte ou dano moral irremediável.",
+      "Consideram-se infrações graves aquelas que ofendem a integridade física sem causar debilidade.",
+      "Consideram-se infrações gravíssimas apenas as que causam danos patrimoniais à instituição.",
+      "Consideram-se infrações graves as que provocam perigo de morte, e gravíssimas as que provocam a morte."
+    ],
+    "correct_index": 4,
+    "explanation": "O Art. 111 da Resolução COFEN nº 564/2017 estabelece: leves (§1º) — ofendem integridade sem causar debilidade (ou difamação/dano patrimonial); moderadas (§2º) — provocam debilidade temporária de membro, sentido ou função; graves (§3º) — provocam perigo de morte, debilidade permanente ou dano moral irremediável; gravíssimas (§4º) — provocam a morte, debilidade permanente ou dano moral irremediável.",
+    "legal_ref": "Resolução COFEN nº 564/2017, Art. 111, §§ 1º a 4º.",
+    "active": true
+  },
+  {
+    "id": "CE-354",
+    "discipline": "CE",
+    "topic_id": "CE-18",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "No que se refere à organização e às competências do Sistema COFEN/COREN instituído pela Lei nº 5.905/1973, assinale a alternativa correta.",
+    "options": [
+      "Compete ao COFEN expedir diretamente as carteiras profissionais e cadastrar profissionais nos municípios.",
+      "Compete aos CORENs elaborar e alterar autonomamente o Código de Ética de cada estado.",
+      "Ao COFEN cabe elaborar o Código de Ética e julgar recursos; ao COREN cabe inscrever, expedir carteira com fé pública e fiscalizar.",
+      "A carteira profissional expedida pelo COREN tem validade restrita ao estado emissor, exigindo nova expedição federal para fé pública nacional.",
+      "O Sistema COFEN/COREN tem natureza de sindicato trabalhista voltado prioritariamente à negociação de piso salarial e acordos coletivos."
+    ],
+    "correct_index": 2,
+    "explanation": "Pela Lei nº 5.905/1973, o COFEN e os CORENs formam uma autarquia federal disciplinadora e fiscalizadora (não sindicato). Ao COFEN (Art. 8º) cabe normatizar, aprovar regimentos, elaborar/alterar o Código de Ética e julgar recursos. Ao COREN (Art. 15) cabe deliberar sobre inscrições, disciplinar e fiscalizar o exercício e expedir a carteira profissional, que possui fé pública em todo o território nacional.",
+    "legal_ref": "Lei nº 5.905/1973, Arts. 1º, 8º e 15.",
+    "active": true
+  },
+  {
+    "id": "CE-355",
+    "discipline": "CE",
+    "topic_id": "CE-18",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Durante plantão sobrecarregado, um profissional de enfermagem pede à colega que assine a checagem de medicamentos que ele mesmo administrou e que também aplique um fármaco desconhecido por ela sem acesso à bula, à indicação ou à via correta. Conforme a Resolução COFEN nº 564/2017, a colega",
+    "options": [
+      "deve atender aos pedidos por solidariedade entre pares, justificando verbalmente depois à chefia.",
+      "é proibida de assinar ações não executadas e de medicar sem conhecer indicação, via e riscos, tendo direito de recusa.",
+      "pode assinar as medicações do colega se o paciente estiver estável, recusando apenas o fármaco desconhecido.",
+      "deve administrar o medicamento desconhecido por força de subordinação hierárquica, respondendo pelo dano apenas quem assinou a prescrição.",
+      "somente pode exercer o direito de recusa diante de falta de segurança técnica após receber autorização prévia por escrito do COREN."
+    ],
+    "correct_index": 1,
+    "explanation": "A Resolução COFEN nº 564/2017 assegura o direito de recusar atividades fora da competência técnica, científica, ética e legal ou sem segurança (Art. 22), exige assistência livre de imperícia, negligência e imprudência (Art. 45) e proíbe expressamente administrar medicamentos sem conhecer indicação, ação, via e potenciais riscos (Art. 78), bem como registrar e assinar ações que não executou (Art. 88).",
+    "legal_ref": "Resolução COFEN nº 564/2017, Arts. 22, 45, 78 e 88.",
+    "active": true
+  },
+  {
+    "id": "CE-356",
+    "discipline": "CE",
+    "topic_id": "CE-19",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em um hospital com Núcleo de Segurança do Paciente (NSP) implantado, ocorreram no mesmo mês uma queda com fratura (sem óbito) e um erro grave de medicação que evoluiu para óbito do paciente. Segundo o Art. 10 da RDC ANVISA nº 36/2013, os prazos obrigatórios para notificação desses eventos adversos no Notivisa são, respectivamente:",
+    "options": [
+      "Em até 7 dias úteis para ambos os eventos, por envolverem dano moderado ou grave.",
+      "Até o último dia do mês para a queda e em até 24 horas para o evento com óbito.",
+      "Trimestralmente para eventos sem óbito e até o 15º dia útil para casos de óbito.",
+      "Em até 72 horas para a queda com fratura e em até 15 dias úteis para o óbito após conclusão da sindicância.",
+      "Até o 15º dia útil do mês subsequente para a queda e em até 72 horas da ocorrência para o óbito."
+    ],
+    "correct_index": 4,
+    "explanation": "O Art. 10 da RDC ANVISA nº 36/2013 determina que a notificação dos eventos adversos no Notivisa pelo NSP deve ocorrer mensalmente, até o 15º dia útil do mês subsequente ao mês de vigilância (caput), enquanto os eventos adversos que evoluírem para óbito devem ser notificados em até 72 horas a partir do ocorrido (parágrafo único).",
+    "legal_ref": "ANVISA, Resolução RDC nº 36/2013, Art. 10, caput e parágrafo único.",
+    "active": true
+  },
+  {
+    "id": "CE-357",
+    "discipline": "CE",
+    "topic_id": "CE-19",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "No Protocolo para Cirurgia Segura do PNSP, baseado no Checklist da Organização Mundial da Saúde (3 fases), em qual momento a equipe deve confirmar verbalmente a contagem final de compressas, agulhas e instrumentais e a correta rotulagem das amostras/espécimes cirúrgicos?",
+    "options": [
+      "Na fase de entrada (Sign In), antes da indução anestésica.",
+      "Na fase de saída (Sign Out), antes de o paciente sair da sala cirúrgica.",
+      "Na fase de pausa cirúrgica (Time Out), imediatamente antes da incisão da pele.",
+      "Somente na sala de recuperação pós-anestésica, após o despertar completo do paciente.",
+      "Na admissão ambulatorial pré-operatória, durante a assinatura do termo de consentimento."
+    ],
+    "correct_index": 1,
+    "explanation": "O Checklist de Cirurgia Segura da OMS divide-se em 3 fases: (1) Antes da indução anestésica (Sign In — identidade, sítio demarcado, consentimento, alergias, via aérea); (2) Antes da incisão cirúrgica (Time Out — apresentação da equipe, confirmação verbal, antibioticoprofilaxia nos últimos 60 min); e (3) Antes de o paciente sair da sala cirúrgica (Sign Out — registro do procedimento, contagem de compressas/agulhas/instrumentais e rotulagem de amostras).",
+    "legal_ref": "Portaria GM/MS nº 529/2013, Portaria GM/MS nº 1.377/2013 (Protocolo para Cirurgia Segura) e OMS.",
+    "active": true
+  },
+  {
+    "id": "CE-358",
+    "discipline": "CE",
+    "topic_id": "CE-19",
+    "difficulty": 1,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Uma técnica de enfermagem prepara uma dose dez vezes maior de anticoagulante por erro de leitura da prescrição, porém a enfermeira realiza a dupla checagem antes de entrar no quarto e impede a administração ao paciente. Na taxonomia da Portaria GM/MS nº 529/2013 (PNSP), essa ocorrência é classificada como",
+    "options": [
+      "near miss (quase erro), pois o incidente foi interceptado antes de atingir o paciente.",
+      "evento adverso, pois envolveu um medicamento de alta vigilância com alto potencial lesivo.",
+      "incidente sem dano, uma vez que a prescrição já estava registrada no prontuário eletrônico.",
+      "evento sentinela consumado, exigindo notificação obrigatória em até 72 horas no Notivisa.",
+      "dano leve previsível, dispensando notificação interna ao Núcleo de Segurança do Paciente."
+    ],
+    "correct_index": 0,
+    "explanation": "Na taxonomia do PNSP/OMS: near miss (quase erro) é o incidente que NÃO atingiu o paciente por ter sido interceptado a tempo; incidente sem dano é aquele que atingiu o paciente, mas sem causar dano discernível; e evento adverso é o incidente que resulta em dano ao paciente. Todos devem subsidiar o aprendizado organizacional pelo NSP.",
+    "legal_ref": "Ministério da Saúde, Portaria GM/MS nº 529/2013 (PNSP) e RDC ANVISA nº 36/2013.",
+    "active": true
+  },
+  {
+    "id": "CE-359",
+    "discipline": "CE",
+    "topic_id": "CE-19",
+    "difficulty": 2,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Em relação à Meta Internacional de melhoria na segurança de Medicamentos de Alta Vigilância (MAV), como cloreto de potássio concentrado (KCl 19,1%), heparina e insulinas, qual conjunto de barreiras de segurança está correto?",
+    "options": [
+      "Manter ampolas de KCl concentrado junto às de água destilada para agilizar urgências.",
+      "Adotar a sigla 'U' para unidades de insulina e dispensar dupla checagem por experiência.",
+      "Restringir acesso assistencial, armazenar separadamente com alerta visual e realizar dupla checagem independente.",
+      "Administrar eletrólitos concentrados em bolus intravenoso direto sempre que houver hipocalemia sintomática no pronto-socorro.",
+      "Confirmar a medicação utilizando exclusivamente o número do leito do paciente como identificador único na beira do leito."
+    ],
+    "correct_index": 2,
+    "explanation": "Medicamentos de Alta Vigilância (potencialmente perigosos) têm risco elevado de causar danos graves se usados incorretamente. As barreiras recomendadas incluem restrição/retirada de estoques livres de eletrólitos concentrados nas unidades, armazenamento segregado com alertas visuais, eliminação de abreviaturas ambíguas (como 'U'), identificação do paciente com mínimo de 2 identificadores (nunca o número do leito) e dupla checagem independente.",
+    "legal_ref": "MS/ANVISA, Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (Portaria GM/MS nº 2.095/2013).",
+    "active": true
+  },
+  {
+    "id": "CE-360",
+    "discipline": "CE",
+    "topic_id": "CE-19",
+    "difficulty": 3,
+    "source": "autoral",
+    "context_text": "",
+    "stem": "Após um erro de administração de antibiótico sem intenção maliciosa ocorrido em um plantão com embalagens semelhantes e sobrecarga de trabalho, a equipe teme sofrer sanções se relatar o fato. Conforme os princípios de cultura de segurança da Portaria GM/MS nº 529/2013 e da RDC ANVISA nº 36/2013, qual conduta do Núcleo de Segurança do Paciente e da enfermeira gestora está alinhada à cultura justa?",
+    "options": [
+      "Arquivar o episódio sem registro no Notivisa para proteger a imagem da instituição.",
+      "Aplicar advertência imediata ao profissional e encerrar o caso sem revisar o fluxo de farmácia.",
+      "Proibir notificações de quase erros, restringindo os registros apenas aos casos com óbito.",
+      "Estimular a notificação sem punição automática, investigar causas sistêmicas e redesenhar barreiras organizacionais.",
+      "Divulgar o nome do profissional envolvido no mural da unidade como medida pedagógica para inibir novos erros assistenciais."
+    ],
+    "correct_index": 3,
+    "explanation": "A cultura de segurança justa e não punitiva preconizada pelo PNSP (Portaria 529/2013) e pela RDC 36/2013 encoraja a notificação de incidentes e eventos adversos sem culpabilização automática por erros humanos não intencionais, direcionando a investigação para falhas sistêmicas (embalagens semelhantes, fluxo, dimensionamento, barreiras de checagem) e melhoria contínua dos processos.",
+    "legal_ref": "Portaria GM/MS nº 529/2013 (PNSP) e ANVISA, Resolução RDC nº 36/2013.",
+    "active": true
+  }
+]
