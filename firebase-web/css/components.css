@@ -230,93 +230,119 @@ input:focus, textarea:focus, .select-input:focus {
   color: rgba(236, 253, 245, 0.84);
 }
 
-/* Next-gen Frosted Glass Live Countdown */
+/* Next-gen Hierarchical Countdown (Apple / Linear Style) */
 .countdown-stage {
   width: 100%;
-  max-width: 440px;
+  max-width: 420px;
   margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 0.72rem;
 }
-.countdown-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.45rem;
-  width: 100%;
-}
-.cd-unit {
-  position: relative;
+.cd-card {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  padding: 0.68rem 0.2rem 0.56rem;
-  border-radius: 15px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.06) 100%);
+  gap: 0.78rem;
+  padding: 1rem 1rem 0.9rem;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.05) 100%);
   border: 1px solid rgba(255, 255, 255, 0.18);
   box-shadow:
-    0 8px 20px -8px rgba(0, 0, 0, 0.32),
-    inset 0 1px 0 rgba(255, 255, 255, 0.28);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  overflow: hidden;
+    0 12px 28px -12px rgba(0, 0, 0, 0.36),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
-.cd-unit::after {
-  content: "";
-  position: absolute;
-  left: 10%;
-  right: 10%;
-  top: 50%;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.12), transparent);
-  pointer-events: none;
+.cd-hero-days {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.55rem;
 }
-.cd-unit--days {
-  background: linear-gradient(180deg, rgba(253, 230, 138, 0.22) 0%, rgba(245, 158, 11, 0.08) 100%);
-  border-color: rgba(253, 230, 138, 0.36);
-}
-.cd-unit__num {
-  display: block;
-  font-size: clamp(1.38rem, 6.2vw, 1.95rem);
+.cd-hero-days__num {
+  font-size: clamp(2.85rem, 13vw, 3.85rem);
   font-weight: 900;
-  line-height: 1;
-  letter-spacing: -0.03em;
+  line-height: 0.92;
+  letter-spacing: -0.04em;
   font-variant-numeric: tabular-nums;
-  color: #ffffff;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.22);
-  transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s ease;
-}
-.cd-unit--days .cd-unit__num {
   color: #fde68a;
-  text-shadow: 0 0 18px rgba(253, 230, 138, 0.38);
+  text-shadow: 0 4px 22px rgba(253, 230, 138, 0.34);
 }
-.cd-unit--secs .cd-unit__num {
-  color: #99f6e4;
+.cd-hero-days__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.12;
+  transform: translateY(-2px);
 }
-.cd-unit__num.is-tick {
-  transform: translateY(-1px) scale(1.04);
-}
-.cd-unit__lbl {
-  margin-top: 0.3rem;
-  font-size: 0.62rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: rgba(236, 253, 245, 0.78);
-}
-.cd-unit--days .cd-unit__lbl {
+.cd-hero-days__meta strong {
+  font-size: 0.92rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
   color: #fef3c7;
+}
+.cd-hero-days__meta span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: rgba(236, 253, 245, 0.8);
+}
+
+/* Unified Dark Glass Clock Pill (Hours : Min : Sec) */
+.cd-clock-pill {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.38rem;
+  padding: 0.42rem 0.95rem;
+  border-radius: 999px;
+  background: rgba(2, 24, 22, 0.42);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.25);
+  font-variant-numeric: tabular-nums;
+}
+.cd-seg {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.08rem;
+}
+.cd-seg b {
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+  transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.16s ease;
+}
+.cd-seg small {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: rgba(204, 251, 241, 0.65);
+}
+.cd-seg--sec b {
+  color: #5eead4;
+}
+.cd-seg b.is-tick {
+  transform: translateY(-1px);
+  opacity: 0.85;
+}
+.cd-sep {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.42);
+  animation: cd-blink 2s ease-in-out infinite;
+}
+@keyframes cd-blink {
+  0%, 100% { opacity: 0.85; }
+  50% { opacity: 0.25; }
 }
 
 .cd-journey {
+  width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 0.36rem;
+  gap: 0.34rem;
+  padding-top: 0.15rem;
 }
 .cd-journey__track {
   position: relative;
-  height: 6px;
+  height: 5px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.14);
   overflow: hidden;
@@ -334,8 +360,9 @@ input:focus, textarea:focus, .select-input:focus {
   justify-content: space-between;
   align-items: center;
   gap: 0.5rem;
-  font-size: 0.72rem;
-  color: rgba(236, 253, 245, 0.8);
+  flex-wrap: wrap;
+  font-size: 0.7rem;
+  color: rgba(236, 253, 245, 0.78);
 }
 .cd-journey__meta strong {
   color: #ffffff;
@@ -349,7 +376,7 @@ input:focus, textarea:focus, .select-input:focus {
   }
   .hero-banner__body {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(300px, 390px);
+    grid-template-columns: minmax(0, 1fr) minmax(290px, 360px);
     align-items: center;
     gap: 1.5rem;
   }
@@ -359,11 +386,43 @@ input:focus, textarea:focus, .select-input:focus {
   .countdown-stage {
     margin: 0 0 0 auto;
   }
-  .countdown-grid {
-    gap: 0.6rem;
+}
+
+/* Responsive Export Promo Card (stacked mobile, horizontal desktop) */
+.export-promo {
+  margin-top: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.85rem;
+}
+.export-promo__copy strong {
+  display: block;
+  font-size: 0.96rem;
+  line-height: 1.3;
+  margin-bottom: 0.2rem;
+}
+.export-promo__copy p {
+  margin: 0;
+  line-height: 1.45;
+}
+.export-promo__btn {
+  width: 100%;
+}
+@media (min-width: 560px) {
+  .export-promo {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
   }
-  .cd-unit {
-    padding: 0.8rem 0.35rem 0.66rem;
+  .export-promo__copy {
+    flex: 1;
+    min-width: 0;
+  }
+  .export-promo__btn {
+    width: auto;
+    flex-shrink: 0;
   }
 }
 
@@ -657,6 +716,12 @@ input:focus, textarea:focus, .select-input:focus {
   padding: 0.85rem 1rem;
   margin-bottom: 1rem;
 }
+@media (max-width: 440px) {
+  .install-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
 .toast {
   position: fixed;
   left: 50%;
@@ -681,6 +746,15 @@ input:focus, textarea:focus, .select-input:focus {
 .list-stack { display: flex; flex-direction: column; gap: 0.6rem; }
 .list-row { display: flex; justify-content: space-between; align-items: center; gap: 0.65rem; padding: 0.72rem 0.85rem; border: 1px solid var(--border); border-radius: 12px; }
 .list-row strong { display: block; font-size: 0.9rem; }
+@media (max-width: 380px) {
+  .list-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .list-row .btn {
+    width: 100%;
+  }
+}
 .doc-link { display: block; padding: 0.9rem 1rem; border: 1.5px solid var(--border); border-radius: 12px; text-decoration: none; color: inherit; }
 .doc-link:hover { border-color: var(--primary); background: var(--primary-soft); }
 .review-item { border: 1px solid var(--border); border-radius: 12px; padding: 0.85rem 0.95rem; }
