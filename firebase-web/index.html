@@ -358,8 +358,8 @@
           </section>
           <div class="preset-grid">
             <button type="button" class="preset-btn" data-quick-preset="rapido">
-              <strong>Treino rápido · 10q</strong>
-              <small>Corrige na hora, todas as matérias</small>
+              <strong>Treino rápido · 5 a 20q</strong>
+              <small>Escolha 5, 10, 15 ou 20 questões antes de iniciar</small>
             </button>
             <button type="button" class="preset-btn" data-quick-preset="erros">
               <strong>Só as que errei</strong>
@@ -402,7 +402,9 @@
                 <div class="field">
                   <span>Quantidade</span>
                   <div class="chips" id="quiz-count-chips">
+                    <button type="button" class="chip" data-count="5">5</button>
                     <button type="button" class="chip" data-count="10">10</button>
+                    <button type="button" class="chip" data-count="15">15</button>
                     <button type="button" class="chip is-active" data-count="20">20</button>
                     <button type="button" class="chip" data-count="50">50</button>
                   </div>
@@ -800,6 +802,52 @@
           <p class="alert alert--ok" id="pw-ok" role="status" hidden></p>
           <button type="submit" class="btn btn--primary btn--lg btn--block" id="pw-submit">Salvar nova senha</button>
         </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM SHEET: CONFIRMAÇÃO DO SIMULADO RÁPIDO -->
+  <div class="sheet-backdrop" id="quick-quiz-sheet" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="qq-title">
+      <div class="sheet__head">
+        <div>
+          <strong id="qq-title">Simulado rápido</strong>
+          <div class="small muted">Escolha a quantidade e confirme antes de começar</div>
+        </div>
+        <button type="button" class="icon-btn icon-btn--ghost" id="qq-close" aria-label="Fechar"><svg class="icon"><use href="#i-x"/></svg></button>
+      </div>
+      <div class="sheet__body form-stack">
+        <div class="field">
+          <span>Quantas questões?</span>
+          <div class="qq-grid" id="qq-count-grid">
+            <button type="button" class="qq-opt" data-qq-count="5"><strong>5</strong><small>~5 min · expresso</small></button>
+            <button type="button" class="qq-opt is-active" data-qq-count="10"><strong>10</strong><small>~10 min · ideal</small></button>
+            <button type="button" class="qq-opt" data-qq-count="15"><strong>15</strong><small>~15 min · firme</small></button>
+            <button type="button" class="qq-opt" data-qq-count="20"><strong>20</strong><small>~20 min · completo</small></button>
+          </div>
+        </div>
+        <div class="field">
+          <span>Disciplina</span>
+          <div class="chips" id="qq-disc-chips">
+            <button type="button" class="chip is-active" data-qq-disc="todas">Todas</button>
+            <button type="button" class="chip" data-qq-disc="CE">Enfermagem</button>
+            <button type="button" class="chip" data-qq-disc="PS">Política de Saúde</button>
+            <button type="button" class="chip" data-qq-disc="LP">Português</button>
+          </div>
+        </div>
+        <div class="field">
+          <span>Formato da correção</span>
+          <div class="chips" id="qq-mode-chips">
+            <button type="button" class="chip is-active" data-qq-mode="estudo">Corrige na hora</button>
+            <button type="button" class="chip" data-qq-mode="ineditas">Só inéditas</button>
+            <button type="button" class="chip" data-qq-mode="prova">Gabarito só no fim</button>
+          </div>
+        </div>
+        <p class="qq-summary small" id="qq-summary">10 questões · Todas as matérias · Corrige na hora (~10 min)</p>
+        <div style="display:flex;flex-direction:column;gap:0.5rem;">
+          <button type="button" class="btn btn--primary btn--lg btn--block" id="qq-start">Começar agora (10 questões)</button>
+          <button type="button" class="btn btn--outline btn--block" id="qq-cancel">Cancelar</button>
+        </div>
       </div>
     </div>
   </div>

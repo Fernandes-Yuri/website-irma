@@ -255,6 +255,7 @@
     $('#account-sheet').hidden = true;
     $('#export-sheet').hidden = true;
     $('#password-sheet').hidden = true;
+    $('#quick-quiz-sheet').hidden = true;
     document.documentElement.classList.remove('has-session');
     $('#view-login').hidden = false;
     $('#view-app').hidden = true;
@@ -804,9 +805,78 @@
     $$('#quiz-count-chips .chip').forEach((c) => c.classList.toggle('is-active', c === b));
   });
 
+  // Quick Quiz confirmation sheet (5 / 10 / 15 / 20 questões)
+  const QQ_COUNT_KEY = 'estudos_enf_qq_count';
+  const qqState = {
+    count: [5, 10, 15, 20].includes(Number(localStorage.getItem(QQ_COUNT_KEY))) ? Number(localStorage.getItem(QQ_COUNT_KEY)) : 10,
+    disc: 'todas',
+    mode: 'estudo'
+  };
+  const QQ_DISC_LABELS = { todas: 'Todas as matérias', CE: 'Enfermagem', PS: 'Política de Saúde', LP: 'Português' };
+  const QQ_MODE_LABELS = { estudo: 'Corrige na hora', ineditas: 'Só inéditas', prova: 'Gabarito só no fim' };
+
+  function syncQuickQuizUI() {
+    $$('#qq-count-grid .qq-opt').forEach((b) => b.classList.toggle('is-active', Number(b.dataset.qqCount) === qqState.count));
+    $$('#qq-disc-chips .chip').forEach((b) => b.classList.toggle('is-active', b.dataset.qqDisc === qqState.disc));
+    $$('#qq-mode-chips .chip').forEach((b) => b.classList.toggle('is-active', b.dataset.qqMode === qqState.mode));
+    const sumEl = $('#qq-summary');
+    if (sumEl) {
+      sumEl.textContent = `${qqState.count} questões · ${QQ_DISC_LABELS[qqState.disc] || 'Todas'} · ${QQ_MODE_LABELS[qqState.mode] || 'Corrige na hora'} (~${qqState.count} min)`;
+    }
+    const startBtn = $('#qq-start');
+    if (startBtn) startBtn.textContent = `Começar agora (${qqState.count} questões)`;
+  }
+
+  function openQuickQuizSheet() {
+    syncQuickQuizUI();
+    $('#quick-quiz-sheet').hidden = false;
+  }
+
+  function closeQuickQuizSheet() {
+    $('#quick-quiz-sheet').hidden = true;
+  }
+
+  $('#qq-close').addEventListener('click', closeQuickQuizSheet);
+  $('#qq-cancel').addEventListener('click', closeQuickQuizSheet);
+  $('#quick-quiz-sheet').addEventListener('click', (e) => {
+    if (e.target.id === 'quick-quiz-sheet') closeQuickQuizSheet();
+  });
+  $('#qq-count-grid').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-qq-count]');
+    if (!b) return;
+    qqState.count = Number(b.dataset.qqCount);
+    try { localStorage.setItem(QQ_COUNT_KEY, String(qqState.count)); } catch (_) {}
+    vibrate(8);
+    syncQuickQuizUI();
+  });
+  $('#qq-disc-chips').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-qq-disc]');
+    if (!b) return;
+    qqState.disc = b.dataset.qqDisc;
+    syncQuickQuizUI();
+  });
+  $('#qq-mode-chips').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-qq-mode]');
+    if (!b) return;
+    qqState.mode = b.dataset.qqMode;
+    syncQuickQuizUI();
+  });
+  $('#qq-start').addEventListener('click', () => {
+    closeQuickQuizSheet();
+    state.quizConfig = { mode: qqState.mode, disc: qqState.disc, topicId: '', count: qqState.count };
+    setQuizMode(state.quizConfig.mode);
+    $$('#quiz-disc-chips .chip').forEach((c) => c.classList.toggle('is-active', c.dataset.disc === qqState.disc));
+    $$('#quiz-count-chips .chip').forEach((c) => c.classList.toggle('is-active', Number(c.dataset.count) === qqState.count));
+    switchTab('simulado');
+    startQuiz();
+  });
+
   $$('[data-quick-preset]').forEach((b) => b.addEventListener('click', () => {
     const p = b.dataset.quickPreset;
-    if (p === 'rapido') state.quizConfig = { mode: 'estudo', disc: 'todas', topicId: '', count: 10 };
+    if (p === 'rapido') {
+      openQuickQuizSheet();
+      return;
+    }
     if (p === 'erros') state.quizConfig = { mode: 'erros', disc: 'todas', topicId: '', count: 20 };
     if (p === 'prova50') state.quizConfig = { mode: 'prova', disc: 'todas', topicId: '', count: 50 };
     setQuizMode(state.quizConfig.mode);
