@@ -1,6 +1,7 @@
 package auth
 
 import (
+	"context"
 	"crypto/rand"
 	"crypto/sha256"
 	"crypto/subtle"
@@ -19,7 +20,36 @@ import (
 	"golang.org/x/text/unicode/norm"
 )
 
-const bcryptCost = 12
+const (
+	bcryptCost          = 12
+	defaultMaxKeys      = 10000
+	defaultMaxHashSlots = 3
+	defaultHashWait     = 250 * time.Millisecond
+)
+
+var hashSem = make(chan struct{}, defaultMaxHashSlots)
+
+// AcquireHashSlot limits concurrent bcrypt operations so auth floods cannot
+// saturate all CPU cores on small instances (e.g. t4g.micro).
+func AcquireHashSlot(ctx context.Context) (func(), bool) {
+	select {
+	case hashSem <- struct{}{}:
+		return func() { <-hashSem }, true
+	default:
+	}
+
+	timer := time.NewTimer(defaultHashWait)
+	defer timer.Stop()
+
+	select {
+	case hashSem <- struct{}{}:
+		return func() { <-hashSem }, true
+	case <-timer.C:
+		return nil, false
+	case <-ctx.Done():
+		return nil, false
+	}
+}
 
 // HashAccessCode hashes a password/access code using bcrypt (cost 12).
 func HashAccessCode(code string) (string, error) {
@@ -94,20 +124,58 @@ func NormalizeSlug(raw string) string {
 	return strings.TrimRight(b.String(), "-")
 }
 
-// RateLimiter limits login attempts per IP within a rolling window.
+// RateLimiter limits requests per key within a rolling window with bounded memory.
 type RateLimiter struct {
-	mu      sync.Mutex
-	max     int
-	window  time.Duration
-	buckets map[string][]time.Time
+	mu        sync.Mutex
+	max       int
+	maxKeys   int
+	window    time.Duration
+	sweepEver time.Duration
+	lastSweep time.Time
+	buckets   map[string][]time.Time
 }
 
 func NewRateLimiter(max int, window time.Duration) *RateLimiter {
-	return &RateLimiter{
-		max:     max,
-		window:  window,
-		buckets: make(map[string][]time.Time),
+	return NewRateLimiterWithMaxKeys(max, window, defaultMaxKeys)
+}
+
+func NewRateLimiterWithMaxKeys(max int, window time.Duration, maxKeys int) *RateLimiter {
+	if maxKeys < 1 {
+		maxKeys = defaultMaxKeys
 	}
+	sweepEvery := window
+	if sweepEvery > time.Minute {
+		sweepEvery = time.Minute
+	}
+	if sweepEvery < time.Second {
+		sweepEvery = time.Second
+	}
+	return &RateLimiter{
+		max:       max,
+		maxKeys:   maxKeys,
+		window:    window,
+		sweepEver: sweepEvery,
+		lastSweep: time.Now(),
+		buckets:   make(map[string][]time.Time),
+	}
+}
+
+func (rl *RateLimiter) pruneLocked(now time.Time) {
+	cutoff := now.Add(-rl.window)
+	for k, hits := range rl.buckets {
+		kept := hits[:0]
+		for _, ts := range hits {
+			if ts.After(cutoff) {
+				kept = append(kept, ts)
+			}
+		}
+		if len(kept) == 0 {
+			delete(rl.buckets, k)
+		} else {
+			rl.buckets[k] = kept
+		}
+	}
+	rl.lastSweep = now
 }
 
 func (rl *RateLimiter) Allow(key string) bool {
@@ -115,8 +183,20 @@ func (rl *RateLimiter) Allow(key string) bool {
 	defer rl.mu.Unlock()
 
 	now := time.Now()
+	if now.Sub(rl.lastSweep) >= rl.sweepEver {
+		rl.pruneLocked(now)
+	}
+
 	cutoff := now.Add(-rl.window)
-	hits := rl.buckets[key]
+	hits, exists := rl.buckets[key]
+	if !exists && len(rl.buckets) >= rl.maxKeys {
+		// Reclaim expired keys once before failing closed under spoofed-IP floods.
+		rl.pruneLocked(now)
+		if len(rl.buckets) >= rl.maxKeys {
+			return false
+		}
+	}
+
 	kept := hits[:0]
 	for _, ts := range hits {
 		if ts.After(cutoff) {
@@ -129,4 +209,10 @@ func (rl *RateLimiter) Allow(key string) bool {
 	}
 	rl.buckets[key] = append(kept, now)
 	return true
+}
+
+func (rl *RateLimiter) Len() int {
+	rl.mu.Lock()
+	defer rl.mu.Unlock()
+	return len(rl.buckets)
 }

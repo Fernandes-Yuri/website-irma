@@ -65,12 +65,13 @@ type loginRequest struct {
 func (s *Server) handleLogin(w http.ResponseWriter, r *http.Request) {
 	ip := clientIP(r)
 	if !s.loginLim.Allow(ip) {
+		w.Header().Set("Retry-After", "60")
 		s.writeError(w, http.StatusTooManyRequests, "RATE_LIMITED", "Muitas tentativas. Aguarde alguns minutos.")
 		return
 	}
 
 	var req loginRequest
-	if err := s.readJSON(r, &req); err != nil {
+	if err := s.readJSONWithLimit(w, r, &req, authJSONLimit); err != nil {
 		s.writeError(w, http.StatusBadRequest, "INVALID_JSON", "Corpo JSON invalido.")
 		return
 	}
@@ -104,13 +105,25 @@ func (s *Server) handleLogin(w http.ResponseWriter, r *http.Request) {
 		WHERE slug = $1 OR lower(display_name) = lower($2)
 		LIMIT 1
 	`, slug, identifier).Scan(&userID, &userSlug, &displayName, &role, &codeHash, &examDate, &dailyGoal)
-	if errors.Is(err, pgx.ErrNoRows) || (err == nil && !auth.VerifyAccessCode(code, codeHash)) {
+	if errors.Is(err, pgx.ErrNoRows) {
 		s.writeError(w, http.StatusUnauthorized, "INVALID_CREDENTIALS", "Nome ou codigo de acesso incorreto.")
 		return
 	}
 	if err != nil {
 		s.logger.Error("login_db_error", "err", err)
 		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro interno ao autenticar.")
+		return
+	}
+	releaseHash, ok := auth.AcquireHashSlot(r.Context())
+	if !ok {
+		w.Header().Set("Retry-After", "2")
+		s.writeError(w, http.StatusServiceUnavailable, "SERVER_BUSY", "Servidor ocupado no momento. Tente novamente em instantes.")
+		return
+	}
+	verified := auth.VerifyAccessCode(code, codeHash)
+	releaseHash()
+	if !verified {
+		s.writeError(w, http.StatusUnauthorized, "INVALID_CREDENTIALS", "Nome ou codigo de acesso incorreto.")
 		return
 	}
 
@@ -163,12 +176,13 @@ type registerRequest struct {
 func (s *Server) handleRegister(w http.ResponseWriter, r *http.Request) {
 	ip := clientIP(r)
 	if !s.regLim.Allow(ip) {
+		w.Header().Set("Retry-After", "300")
 		s.writeError(w, http.StatusTooManyRequests, "RATE_LIMITED", "Muitos cadastros deste endereço. Tente novamente mais tarde.")
 		return
 	}
 
 	var req registerRequest
-	if err := s.readJSON(r, &req); err != nil {
+	if err := s.readJSONWithLimit(w, r, &req, authJSONLimit); err != nil {
 		s.writeError(w, http.StatusBadRequest, "INVALID_JSON", "Corpo JSON inválido.")
 		return
 	}
@@ -193,7 +207,14 @@ func (s *Server) handleRegister(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
+	releaseHash, ok := auth.AcquireHashSlot(ctx)
+	if !ok {
+		w.Header().Set("Retry-After", "2")
+		s.writeError(w, http.StatusServiceUnavailable, "SERVER_BUSY", "Servidor ocupado no momento. Tente novamente em instantes.")
+		return
+	}
 	hash, err := auth.HashAccessCode(pw)
+	releaseHash()
 	if err != nil {
 		s.logger.Error("register_hash_error", "err", err)
 		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao proteger a senha.")
@@ -260,11 +281,17 @@ type changePasswordRequest struct {
 }
 
 func (s *Server) handleChangePassword(w http.ResponseWriter, r *http.Request) {
+	if !s.pwLim.Allow(clientIP(r)) {
+		w.Header().Set("Retry-After", "60")
+		s.writeError(w, http.StatusTooManyRequests, "RATE_LIMITED", "Muitas tentativas de troca de senha. Aguarde alguns minutos.")
+		return
+	}
+
 	uid := currentUserID(r)
 	sid := currentSessionID(r)
 
 	var req changePasswordRequest
-	if err := s.readJSON(r, &req); err != nil {
+	if err := s.readJSONWithLimit(w, r, &req, authJSONLimit); err != nil {
 		s.writeError(w, http.StatusBadRequest, "INVALID_JSON", "Corpo JSON inválido.")
 		return
 	}
@@ -286,12 +313,27 @@ func (s *Server) handleChangePassword(w http.ResponseWriter, r *http.Request) {
 		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao consultar conta.")
 		return
 	}
-	if !auth.VerifyAccessCode(cur, currentHash) {
+	releaseVerify, ok := auth.AcquireHashSlot(ctx)
+	if !ok {
+		w.Header().Set("Retry-After", "2")
+		s.writeError(w, http.StatusServiceUnavailable, "SERVER_BUSY", "Servidor ocupado no momento. Tente novamente em instantes.")
+		return
+	}
+	curOK := auth.VerifyAccessCode(cur, currentHash)
+	releaseVerify()
+	if !curOK {
 		s.writeError(w, http.StatusBadRequest, "INVALID_CURRENT_PASSWORD", "Senha atual incorreta.")
 		return
 	}
 
+	releaseHash, ok := auth.AcquireHashSlot(ctx)
+	if !ok {
+		w.Header().Set("Retry-After", "2")
+		s.writeError(w, http.StatusServiceUnavailable, "SERVER_BUSY", "Servidor ocupado no momento. Tente novamente em instantes.")
+		return
+	}
 	newHash, err := auth.HashAccessCode(next)
+	releaseHash()
 	if err != nil {
 		s.writeError(w, http.StatusInternalServerError, "INTERNAL_ERROR", "Erro ao atualizar senha.")
 		return

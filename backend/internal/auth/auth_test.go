@@ -1,6 +1,7 @@
 package auth
 
 import (
+	"context"
 	"strings"
 	"testing"
 	"time"
@@ -43,4 +44,51 @@ func TestRateLimiter(t *testing.T) {
 	if rl.Allow("1.2.3.4") {
 		t.Fatal("expected third request to be rate-limited")
 	}
+}
+
+func TestRateLimiterMaxKeysAndPruning(t *testing.T) {
+	rl := NewRateLimiterWithMaxKeys(1, 50*time.Millisecond, 2)
+	if !rl.Allow("10.0.0.1") || !rl.Allow("10.0.0.2") {
+		t.Fatal("expected first two distinct keys to pass")
+	}
+	if rl.Allow("10.0.0.3") {
+		t.Fatal("expected third distinct key to fail closed while bucket map is full")
+	}
+	if rl.Len() != 2 {
+		t.Fatalf("expected 2 tracked keys, got %d", rl.Len())
+	}
+
+	time.Sleep(70 * time.Millisecond)
+	if !rl.Allow("10.0.0.3") {
+		t.Fatal("expected expired keys to be pruned and new key allowed")
+	}
+	if rl.Len() != 1 {
+		t.Fatalf("expected 1 tracked key after pruning, got %d", rl.Len())
+	}
+}
+
+func TestAcquireHashSlot(t *testing.T) {
+	releases := make([]func(), 0, defaultMaxHashSlots)
+	for i := 0; i < defaultMaxHashSlots; i++ {
+		rel, ok := AcquireHashSlot(context.Background())
+		if !ok {
+			t.Fatalf("expected slot %d to be acquired", i)
+		}
+		releases = append(releases, rel)
+	}
+
+	ctx, cancel := context.WithTimeout(context.Background(), 20*time.Millisecond)
+	defer cancel()
+	if _, ok := AcquireHashSlot(ctx); ok {
+		t.Fatal("expected acquire to fail when all hash slots are busy")
+	}
+
+	for _, rel := range releases {
+		rel()
+	}
+	rel, ok := AcquireHashSlot(context.Background())
+	if !ok {
+		t.Fatal("expected slot to be available after release")
+	}
+	rel()
 }
