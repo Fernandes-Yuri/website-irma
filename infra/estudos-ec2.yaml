@@ -68,6 +68,8 @@ Resources:
       GroupName: estudos-irma-sg
       GroupDescription: Apenas HTTP/HTTPS para API e ACME - portas 22 e 5432 fechadas
       VpcId: !Ref VpcId
+      # Para protecao L3/L4 contra DDoS volumetrico, use proxy Cloudflare com dominio proprio
+      # e restrinja este Security Group aos ranges de IP oficiais da Cloudflare.
       SecurityGroupIngress:
         - IpProtocol: tcp
           FromPort: 80
@@ -121,16 +123,24 @@ Resources:
           set -euo pipefail
           export DEBIAN_FRONTEND=noninteractive
 
-          # 1. Swap de 1 GB para estabilidade em instancia de 1 GB RAM
+          # 1. Swap de 1 GB + sysctl conservador anti-SYN-flood para instancia de 1 GB RAM
           if [ ! -f /swapfile ]; then
             fallocate -l 1G /swapfile
             chmod 600 /swapfile
             mkswap /swapfile
             swapon /swapfile
             echo '/swapfile none swap sw 0 0' >> /etc/fstab
-            echo 'vm.swappiness=10' > /etc/sysctl.d/99-estudos-swap.conf
-            sysctl -p /etc/sysctl.d/99-estudos-swap.conf
           fi
+          cat > /etc/sysctl.d/99-estudos-hardening.conf << 'SYSCTL'
+          vm.swappiness = 10
+          net.ipv4.tcp_syncookies = 1
+          net.ipv4.tcp_max_syn_backlog = 2048
+          net.ipv4.tcp_synack_retries = 2
+          net.ipv4.conf.all.rp_filter = 1
+          net.ipv4.conf.default.rp_filter = 1
+          net.core.somaxconn = 1024
+          SYSCTL
+          sysctl -p /etc/sysctl.d/99-estudos-hardening.conf
 
           # 2. Pacotes base: PostgreSQL 16, Caddy (HTTPS automatico), Python venv
           apt-get update
