@@ -4,7 +4,7 @@
  * - Nunca intercepta chamadas cross-origin da API
  */
 
-const CACHE_SHELL = 'enf-pwa-shell-v17';
+const CACHE_SHELL = 'enf-pwa-shell-v18';
 const CACHE_MEDIA = 'enf-pwa-media-v3';
 const EXPECTED_CACHES = new Set([CACHE_SHELL, CACHE_MEDIA]);
 
@@ -27,9 +27,9 @@ const SHELL_ASSETS = [
   '/js/app.js',
   '/assets/icons/favicon-32.png',
   '/assets/icons/apple-touch-icon.png',
-  '/assets/icons/icon-192.png',
-  '/assets/icons/icon-512.png',
-  '/assets/icons/icon-maskable-512.png'
+  '/assets/icons/icon-192.webp',
+  '/assets/icons/icon-512.webp',
+  '/assets/icons/icon-maskable-512.webp'
 ];
 
 self.addEventListener('install', (event) => {
